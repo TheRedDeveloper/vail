@@ -1,0 +1,1 @@
+import{O as e,d as t,p as n}from"../chunks/DdQHt3Qs.js";e();var r=n(`<h1>Hello World!</h1>`);function i(e){var n=r();t(e,n)}export{i as component};

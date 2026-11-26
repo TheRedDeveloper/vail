@@ -1,1 +1,0 @@
-import{N as e}from"./B-Us00Eo.js";var t=e({query:``});export{t};

@@ -1,0 +1,14 @@
+{
+  "https://www.celestegame.com/": {
+    "image": "http://celestegame.com/images/preview.png",
+    "fetchedAt": "2026-11-26T12:25:08.286Z"
+  },
+  "https://discoelysium.com/": {
+    "image": "https://discoelysium.com/og-image.png",
+    "fetchedAt": "2026-11-26T12:25:08.286Z"
+  },
+  "https://tetris.com/": {
+    "image": "https://www.datocms-assets.com/145957/1737126334-kura2-blogroll-688x387-1-688x387_688x387.png?auto=format&fit=max&w=1200",
+    "fetchedAt": "2026-11-26T12:25:08.286Z"
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Celeste",
+    "vail": "V:A1:I!*mk/g:L(10)",
+    "url": "https://www.celestegame.com/",
+    "image": "http://celestegame.com/images/preview.png"
+  },
+  {
+    "title": "Disco Elysium",
+    "vail": "V*:A1:I-mk/g:L!*(13)",
+    "url": "https://discoelysium.com/",
+    "image": "https://discoelysium.com/og-image.png"
+  },
+  {
+    "title": "Tetris",
+    "vail": "V:A1:I!k/g:L0",
+    "url": "https://tetris.com/",
+    "image": "https://www.datocms-assets.com/145957/1737126334-kura2-blogroll-688x387-1-688x387_688x387.png?auto=format&fit=max&w=1200"
+  }
+]

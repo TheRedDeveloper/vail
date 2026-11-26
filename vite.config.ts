@@ -14,6 +14,9 @@ export default defineConfig({
       }),
       paths: {
         relative: true
+      },
+      prerender: {
+        handleMissingId: 'ignore'
       }
     })
   ]

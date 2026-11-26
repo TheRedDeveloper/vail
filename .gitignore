@@ -6,3 +6,6 @@ dist/
 .env.*
 !.env.example
 *.log
+static/registry.json
+static/registry-cache.json
+.registry-cache.json

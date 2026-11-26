@@ -1,0 +1,22 @@
+name: Verify registry.csv
+
+on:
+  pull_request:
+    paths:
+      - registry.csv
+      - scripts/verify-registry.mjs
+      - .github/workflows/verify-registry.yml
+  push:
+    branches: [main]
+    paths:
+      - registry.csv
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/verify-registry.mjs

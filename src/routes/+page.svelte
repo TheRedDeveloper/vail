@@ -1,5 +1,6 @@
 <script lang="ts">
   import { onMount } from 'svelte';
+  import { asset, resolve } from '$app/paths';
   import VailTag from '#lib/components/VailTag.svelte';
   import { OTHER_EXAMPLES, randomVailTag } from '#lib/vail';
 
@@ -14,9 +15,9 @@
     const kind = pick(['g', 's', 't', 'o'] as const);
     if (kind === 'o') {
       const label = pick(OTHER_EXAMPLES).replace(/\s+/g, '+');
-      return `/o/#${label}=${tag}`;
+      return `${resolve('/o')}#${label}=${tag}`;
     }
-    return `/${kind}/#${tag}`;
+    return `${resolve(`/${kind}`)}#${tag}`;
   }
 
   onMount(() => {
@@ -37,7 +38,7 @@
 <div class="page">
   <section class="hero">
     <h1 class="hero-title">
-      <img class="hero-logo" src="/logo.svg" alt="VAIL" />
+      <img class="hero-logo" src={asset('logo.svg')} alt="VAIL" />
     </h1>
     <p class="subtitle">Vision · Audio · Input · Language</p>
     <p class="lead">

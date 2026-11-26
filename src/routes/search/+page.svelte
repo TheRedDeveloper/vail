@@ -1,5 +1,6 @@
 <script lang="ts">
   import { onMount } from 'svelte';
+  import { asset, resolve } from '$app/paths';
   import VailTag from '#lib/components/VailTag.svelte';
   import { searchState } from '#lib/searchState.svelte';
   import type { RegistryEntry } from './+page.server';
@@ -24,7 +25,7 @@
   async function ensureFullRegistry() {
     if (fullLoaded) return;
     try {
-      const res = await fetch('/registry.json');
+      const res = await fetch(asset('registry.json'));
       if (res.ok) {
         loadedAllItems = (await res.json()) as RegistryEntry[];
       }
@@ -109,7 +110,7 @@
                 onerror={() => handleImageError(item.url)}
               />
             {/if}
-            <a class="entry-tag" href={`/g/#${item.vail}`} title="Inspect VAIL tag">
+            <a class="entry-tag" href={`${resolve('/g')}#${item.vail}`} title="Inspect VAIL tag">
               <VailTag tag={item.vail} size="md" />
             </a>
           </div>

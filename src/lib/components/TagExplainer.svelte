@@ -1,5 +1,6 @@
 <script lang="ts">
   import { onMount } from 'svelte';
+  import { resolve } from '$app/paths';
   import { describePillar, OTHER_EXAMPLES, parseVailTag, randomVailTag, TIER_INFO } from '#lib/vail';
   import VailTag from './VailTag.svelte';
 
@@ -25,8 +26,8 @@
 
   const exampleHref = $derived.by(() => {
     if (!exampleTag) return '#';
-    if (categorySlug === 'o') return `/o/#${exampleOtherSlug}=${exampleTag}`;
-    return `/${categorySlug}/#${exampleTag}`;
+    if (categorySlug === 'o') return `${resolve('/o')}#${exampleOtherSlug}=${exampleTag}`;
+    return `${resolve(`/${categorySlug}`)}#${exampleTag}`;
   });
 </script>
 
@@ -76,7 +77,7 @@
             Expected format: <code>V[tier][*]:A[tier][*]:I[tier][*][methods]:L[tier][*][langs]</code>
           </p>
           <p>
-            <a href="/">Read the VAIL overview</a>
+            <a href={resolve('/')}>Read the VAIL overview</a>
           </p>
         </div>
       {:else}

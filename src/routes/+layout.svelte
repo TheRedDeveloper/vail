@@ -3,6 +3,7 @@
   import '@fontsource-variable/geist-mono';
   import '../app.css';
   import { page } from '$app/state';
+  import { asset, resolve } from '$app/paths';
   import { mdiMagnify } from '@mdi/js';
   import { searchState } from '#lib/searchState.svelte';
   import type { Snippet } from 'svelte';
@@ -13,7 +14,7 @@
 
   let { children }: Props = $props();
 
-  const isSearchPage = $derived(page.url.pathname.startsWith('/search'));
+  const isSearchPage = $derived(page.route.id === '/search');
   let searchInput = $state<HTMLInputElement | null>(null);
 
   $effect(() => {
@@ -30,8 +31,8 @@
 <div class="shell">
   <header class="site-header">
     <nav class="nav" aria-label="Primary">
-      <a class="brand" href="/">
-        <img class="brand-logo" src="/logo.svg" alt="VAIL" />
+      <a class="brand" href={resolve('/')}>
+        <img class="brand-logo" src={asset('logo.svg')} alt="VAIL" />
       </a>
       {#if isSearchPage}
         <div class="nav-search">
@@ -49,7 +50,7 @@
         </div>
       {:else}
         <div class="nav-links">
-          <a class="nav-btn" href="/search/" aria-label="Search registry">
+          <a class="nav-btn" href={resolve('/search')} aria-label="Search registry">
             <svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
               <path fill="currentColor" d={mdiMagnify} />
             </svg>

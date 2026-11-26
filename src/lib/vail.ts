@@ -146,8 +146,12 @@ export function parseVailTag(input: string): ParsedVailTag {
 
     let rest = rawPart.slice(1);
     let tier: Tier = '';
+    let inputTierInvalid = false;
     if (rest.length > 0 && ['0', '1', '-', '!'].includes(rest[0])) {
       tier = parseTier(rest[0]) ?? '';
+      if (code === 'I' && (tier === '0' || tier === '1')) {
+        inputTierInvalid = true;
+      }
       rest = rest.slice(1);
     }
 
@@ -162,7 +166,7 @@ export function parseVailTag(input: string): ParsedVailTag {
       if (!valid) allValid = false;
       pillars.push({ raw: rawPart, code, tier, assisted, valid });
     } else if (code === 'I') {
-      let valid = true;
+      let valid = !inputTierInvalid;
       let inputGroups: string[][] | undefined;
       if (rest.length > 0) {
         const groups = rest.split('/');
@@ -202,11 +206,19 @@ export function parseVailTag(input: string): ParsedVailTag {
     }
   }
 
+  const hasInvalidInputTier = pillars.some(
+    (p) => p.code === 'I' && !p.valid && (p.tier === '0' || p.tier === '1')
+  );
+
   return {
     raw: trimmed,
     valid: allValid,
     pillars,
-    error: allValid ? undefined : 'One or more slots do not match the VAIL syntax.'
+    error: allValid
+      ? undefined
+      : hasInvalidInputTier
+        ? 'Input (I) cannot use tier 0 or 1; input is always required.'
+        : 'One or more slots do not match the VAIL syntax.'
   };
 }
 

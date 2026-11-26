@@ -99,6 +99,49 @@ function extractOgImage(html, baseUrl) {
   return fallbackImage;
 }
 
+async function resolveImageUrl(imageUrl) {
+  if (!imageUrl) return null;
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
+  try {
+    let res = await fetch(imageUrl, {
+      method: 'HEAD',
+      signal: controller.signal,
+      redirect: 'follow',
+      headers: { 'user-agent': 'VAIL-Registry-Bot/1.0 (+https://vail.cc.cd)' }
+    });
+    if (res.status === 405 || res.status === 501) {
+      res = await fetch(imageUrl, {
+        method: 'GET',
+        signal: controller.signal,
+        redirect: 'follow',
+        headers: { 'user-agent': 'VAIL-Registry-Bot/1.0 (+https://vail.cc.cd)' }
+      });
+      await res.body?.cancel();
+    }
+    const finalUrl = res.ok ? res.url || imageUrl : imageUrl;
+    if (finalUrl.startsWith('http://')) {
+      const httpsUrl = 'https://' + finalUrl.slice('http://'.length);
+      try {
+        const httpsRes = await fetch(httpsUrl, {
+          method: 'HEAD',
+          signal: controller.signal,
+          redirect: 'follow',
+          headers: { 'user-agent': 'VAIL-Registry-Bot/1.0 (+https://vail.cc.cd)' }
+        });
+        if (httpsRes.ok) return httpsRes.url || httpsUrl;
+      } catch {
+        // keep finalUrl if https probe fails
+      }
+    }
+    return finalUrl;
+  } catch {
+    return imageUrl;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 async function fetchOgImage(url) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
@@ -116,7 +159,8 @@ async function fetchOgImage(url) {
       return null;
     }
     const html = await res.text();
-    return extractOgImage(html, res.url || url);
+    const rawImage = extractOgImage(html, res.url || url);
+    return await resolveImageUrl(rawImage);
   } catch {
     return null;
   } finally {
@@ -175,7 +219,10 @@ async function main() {
 
     const cached = cache[url];
     const fetchedAtMs = cached?.fetchedAt ? Date.parse(cached.fetchedAt) : NaN;
-    const isFresh = Number.isFinite(fetchedAtMs) && now - fetchedAtMs < THIRTY_DAYS_MS;
+    const isFresh =
+      Number.isFinite(fetchedAtMs) &&
+      now - fetchedAtMs < THIRTY_DAYS_MS &&
+      !cached?.image?.startsWith('http://');
 
     let image = cached?.image ?? null;
     if (!isFresh) {

@@ -5,6 +5,7 @@
   "type": "module",
   "imports": {
     "#lib/vail": "./src/lib/vail.ts",
+    "#lib/languages": "./src/lib/languages.ts",
     "#lib/sanitize": "./src/lib/sanitize.ts",
     "#lib/searchState.svelte": "./src/lib/searchState.svelte.ts",
     "#lib/*": "./src/lib/*"

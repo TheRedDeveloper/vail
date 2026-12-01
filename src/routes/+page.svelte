@@ -47,6 +47,7 @@
       understanding.
     </p>
     <div class="hero-actions">
+      <a class="btn" href={resolve('/quiz')}>Create a VAIL Tag</a>
       <span class="muted">Example:</span>
       {#if exampleTag && exampleHref}
         <a href={exampleHref} aria-label={`Inspect example VAIL tag ${exampleTag}`}>

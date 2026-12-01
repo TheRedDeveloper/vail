@@ -52,7 +52,7 @@ export const INPUT_DEVICES: Record<string, { name: string; detail: string }> = {
   o: { name: 'Other input', detail: 'other specialized input method' }
 };
 
-const TIER_DESCRIPTIONS: Record<'V' | 'A' | 'I' | 'L', Record<Tier, string>> = {
+export const TIER_DESCRIPTIONS: Record<'V' | 'A' | 'I' | 'L', Record<Tier, string>> = {
   V: {
     '0': 'No visuals needed for the full experience, or no visuals available. Blind users can experience and discuss everything.',
     '1': 'Visuals exist, but the experience is fully usable without sight.',
@@ -83,7 +83,7 @@ const TIER_DESCRIPTIONS: Record<'V' | 'A' | 'I' | 'L', Record<Tier, string>> = {
   }
 };
 
-const ASSISTED_DESCRIPTIONS: Record<'V' | 'A' | 'I' | 'L', string> = {
+export const ASSISTED_DESCRIPTIONS: Record<'V' | 'A' | 'I' | 'L', string> = {
   V: 'Includes visual accommodations like colorblind modes or scalable UI.',
   A: 'Includes audio accommodations like captions or separate volume sliders.',
   I: 'Includes input accommodations like remappable controls or assist modes.',

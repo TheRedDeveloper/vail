@@ -4,7 +4,7 @@
   import '../app.css';
   import { page } from '$app/state';
   import { asset, resolve } from '$app/paths';
-  import { mdiMagnify } from '@mdi/js';
+  import { mdiFormSelect, mdiMagnify } from '@mdi/js';
   import { searchState } from '#lib/searchState.svelte';
   import type { Snippet } from 'svelte';
 
@@ -15,6 +15,7 @@
   let { children }: Props = $props();
 
   const isSearchPage = $derived(page.route.id === '/search');
+  const isQuizPage = $derived(page.route.id === '/quiz');
   let searchInput = $state<HTMLInputElement | null>(null);
 
   $effect(() => {
@@ -50,6 +51,14 @@
         </div>
       {:else}
         <div class="nav-links">
+          {#if !isQuizPage}
+            <a class="nav-btn" href={resolve('/quiz')} aria-label="Create VAIL tag">
+              <svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                <path fill="currentColor" d={mdiFormSelect} />
+              </svg>
+              <span>Create</span>
+            </a>
+          {/if}
           <a class="nav-btn" href={resolve('/search')} aria-label="Search registry">
             <svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
               <path fill="currentColor" d={mdiMagnify} />

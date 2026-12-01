@@ -31,7 +31,6 @@ lang-empty = No matching languages
 # Home page
 site-title = VAIL - Vision · Audio · Input · Language
 site-description = VAIL is a short, easy-to-read accessibility tag for games, software, and interactive things.
-home-subtitle = Vision · Audio · Input · Language
 home-lead = A short accessibility tag for games, software, and interactive things. A VAIL tag shows what something needs from your sight, hearing, physical input, and reading.
 home-example = Example:
 home-example-aria = Inspect example VAIL tag { $tag }
@@ -85,14 +84,6 @@ device-s-full = Adaptive switch
 device-o = Other
 device-o-full = Other input
 
-# Categories
-cat-g = game
-cat-s = software
-cat-w = website
-cat-v = service
-cat-e = experience
-cat-t = thing
-
 # Tag explainer & parser
 explainer-no-tag = No VAIL tag given
 explainer-hint-default = Put the VAIL tag after `#` in the URL.
@@ -106,8 +97,22 @@ error-slot-count = Expected 4 parts separated by colons (V:A:I:L), found { $coun
 error-invalid-input-tier = Input (I) cannot use 0 or 1; input is always needed.
 error-invalid-syntax = One or more parts do not match the VAIL format.
 
-subject = This { $category }
-subject-mid = this { $category }
+subject = { $categoryType ->
+    [g] This game
+    [s] This software
+    [w] This website
+    [v] This service
+    [e] This experience
+   *[t] This thing
+}
+subject-mid = { $categoryType ->
+    [g] this game
+    [s] this software
+    [w] this website
+    [v] this service
+    [e] this experience
+   *[t] this thing
+}
 
 desc-v-0 = { $subject } needs no sight at all. Blind users can use and talk about everything in it.
 desc-v-1 = { $subject } has visuals that add meaning or feel, but works fully without sight.

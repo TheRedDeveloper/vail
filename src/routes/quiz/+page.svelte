@@ -10,7 +10,6 @@
     describePillar,
     formatSubject,
     getDeviceName,
-    getLocalizedCategory,
     getTierLabel,
     INPUT_DEVICES,
     type CategorySlug,
@@ -82,8 +81,7 @@
     void i18n.locale;
     const categoryType = categoryChoice ?? 't';
     return {
-      subject: formatSubject(categoryLabel, categoryType, 'mid'),
-      category: getLocalizedCategory(categoryLabel),
+      subject: formatSubject(categoryType, 'mid'),
       categoryType
     };
   });

@@ -328,31 +328,19 @@ export function getTierLabel(tier: Tier): string {
   return i18n.t(`tier-${TIER_KEY_SUFFIX[tier]}-label`);
 }
 
-export function getLocalizedCategory(categoryLabel: string): string {
-  if (categoryLabel === 'game') return i18n.t('cat-g');
-  if (categoryLabel === 'software') return i18n.t('cat-s');
-  if (categoryLabel === 'website') return i18n.t('cat-w');
-  if (categoryLabel === 'service') return i18n.t('cat-v');
-  if (categoryLabel === 'experience') return i18n.t('cat-e');
-  if (categoryLabel === 'thing') return i18n.t('cat-t');
-  return categoryLabel;
-}
-
 export function formatSubject(
-  categoryLabel: string,
   categorySlug: CategorySlug = 't',
   position: 'start' | 'mid' = 'start'
 ): string {
   const key = position === 'mid' && i18n.has('subject-mid') ? 'subject-mid' : 'subject';
   return i18n.t(key, {
-    category: getLocalizedCategory(categoryLabel),
     categoryType: categorySlug
   });
 }
 
 export function describePillar(
   pillar: ParsedPillar,
-  categoryLabel: string,
+  _categoryLabel: string,
   categorySlug: CategorySlug = 't'
 ): {
   title: string;
@@ -368,8 +356,7 @@ export function describePillar(
     L: 'pillar-language'
   };
 
-  const localizedCategory = getLocalizedCategory(categoryLabel);
-  const subject = formatSubject(categoryLabel, categorySlug, 'start');
+  const subject = formatSubject(categorySlug, 'start');
   const tierSuffix = TIER_KEY_SUFFIX[pillar.tier];
   const codeLower = pillar.code.toLowerCase();
 
@@ -388,7 +375,6 @@ export function describePillar(
         ? i18n.t('error-invalid-input-tier')
         : i18n.t(`desc-${codeLower}-${tierSuffix}`, {
             subject,
-            category: localizedCategory,
             categoryType: categorySlug
           }),
     assistedText: pillar.assisted ? i18n.t(`assisted-${codeLower}`) : null,

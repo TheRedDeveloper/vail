@@ -1,9 +1,11 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import type { CategorySlug } from '#lib/vail';
 
 export interface RegistryEntry {
   title: string;
   vail: string;
+  category: CategorySlug;
   url: string;
   image: string | null;
 }

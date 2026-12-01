@@ -201,12 +201,14 @@ async function main() {
   const header = rows[0].map((h) => h.trim().toLowerCase());
   const titleIdx = header.indexOf('title');
   const vailIdx = header.indexOf('vail');
+  const categoryIdx = header.indexOf('category');
   const urlIdx = header.indexOf('url');
 
-  if (titleIdx === -1 || vailIdx === -1 || urlIdx === -1) {
-    throw new Error('registry.csv must have title,vail,url,note columns');
+  if (titleIdx === -1 || vailIdx === -1 || categoryIdx === -1 || urlIdx === -1) {
+    throw new Error('registry.csv must have title,vail,category,url,note columns');
   }
 
+  const validCategories = new Set(['g', 's', 'w', 'v', 'e', 't']);
   const cache = await loadCache();
   const now = Date.now();
   const entries = [];
@@ -214,6 +216,8 @@ async function main() {
   for (const cols of rows.slice(1)) {
     const title = (cols[titleIdx] ?? '').trim();
     const vail = (cols[vailIdx] ?? '').trim();
+    const rawCat = (cols[categoryIdx] ?? '').trim().toLowerCase();
+    const category = validCategories.has(rawCat) ? rawCat : 't';
     const url = (cols[urlIdx] ?? '').trim();
     if (!title || !vail || !url) continue;
 
@@ -237,7 +241,7 @@ async function main() {
     }
 
     // Intentionally omit `note` so it is never bundled or shown on the website.
-    entries.push({ title, vail, url, image });
+    entries.push({ title, vail, category, url, image });
   }
 
   const cacheJson = JSON.stringify(cache, null, 2) + '\n';

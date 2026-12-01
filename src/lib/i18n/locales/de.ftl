@@ -31,7 +31,6 @@ lang-empty = Keine passenden Sprachen
 # Home page
 site-title = VAIL - Vision · Audio · Input · Language
 site-description = VAIL ist ein kurzer, leicht lesbarer Tag für Barrierefreiheit bei Spielen, Software und interaktiven Dingen.
-home-subtitle = Vision · Audio · Input · Language
 home-lead = Ein kompakter Tag für Barrierefreiheit bei Spielen, Software und interaktiven Dingen. Ein VAIL-Tag zeigt dir vorab, was etwas von deinem Sehen, Hören, deiner Eingabe und deinem Lesen erwartet.
 home-example = Beispiel:
 home-example-aria = Beispiel-VAIL-Tag { $tag } ansehen
@@ -84,14 +83,6 @@ device-s = Schalter
 device-s-full = Adaptiver Schalter
 device-o = Sonstiges
 device-o-full = Sonstige Eingabe
-
-# Categories
-cat-g = Spiel
-cat-s = Software
-cat-w = Website
-cat-v = Dienst
-cat-e = Erlebnis
-cat-t = Sache
 
 # Tag explainer & parser
 explainer-no-tag = Kein VAIL-Tag angegeben

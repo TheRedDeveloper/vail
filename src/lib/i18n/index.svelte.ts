@@ -5,6 +5,9 @@ import enFtl from './en.ftl?raw';
 export const SUPPORTED_LOCALES = ['en', 'de'] as const;
 export type Locale = (typeof SUPPORTED_LOCALES)[number];
 
+/** Optional native-name overrides for languages not in browser CLDR (e.g. conlangs). */
+const LANGUAGE_ENDONYMS: Partial<Record<Locale, string>> = {};
+
 export const LOCALE_STORAGE_KEY = 'vail-locale-v1';
 
 const lazyLocaleLoaders = import.meta.glob<string>('./locales/*.ftl', {
@@ -22,6 +25,8 @@ const enBundle = createBundle('en', enFtl);
 const bundleCache = new Map<Locale, FluentBundle>([['en', enBundle]]);
 
 export function getNativeLanguageName(code: string): string {
+  const custom = LANGUAGE_ENDONYMS[code as Locale];
+  if (custom) return custom;
   try {
     if (typeof Intl !== 'undefined' && Intl.DisplayNames) {
       const name = new Intl.DisplayNames([code], { type: 'language' }).of(code);
@@ -34,7 +39,7 @@ export function getNativeLanguageName(code: string): string {
 }
 
 export function isSupportedLocale(value: string | null | undefined): value is Locale {
-  return value === 'en' || value === 'de';
+  return typeof value === 'string' && (SUPPORTED_LOCALES as readonly string[]).includes(value);
 }
 
 class I18nStore {

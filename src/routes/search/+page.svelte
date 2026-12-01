@@ -4,6 +4,7 @@
   import VailTag from '#lib/components/VailTag.svelte';
   import { i18n } from '#lib/i18n/index.svelte';
   import { searchState } from '#lib/searchState.svelte';
+  import type { CategorySlug } from '#lib/vail';
   import type { RegistryEntry } from './+page.server';
 
   interface Props {
@@ -13,7 +14,30 @@
     };
   }
 
+  interface ScoredEntry {
+    item: RegistryEntry;
+    score: number;
+  }
+
   const PAGE_SIZE = 50;
+
+  const CATEGORY_KEY: Record<CategorySlug, string> = {
+    g: 'quiz-cat-game',
+    s: 'quiz-cat-software',
+    w: 'quiz-cat-website',
+    v: 'quiz-cat-service',
+    e: 'quiz-cat-experience',
+    t: 'quiz-cat-thing'
+  };
+
+  const CATEGORY_ALIASES: Record<CategorySlug, string[]> = {
+    g: ['g', 'game'],
+    s: ['s', 'software'],
+    w: ['w', 'website'],
+    v: ['v', 'service'],
+    e: ['e', 'experience'],
+    t: ['t', 'thing']
+  };
 
   let { data }: Props = $props();
 
@@ -50,12 +74,128 @@
     }
   });
 
-  const filtered = $derived.by(() => {
-    const q = searchState.query.trim().toLowerCase();
-    if (!q) return allItems;
-    return allItems.filter(
-      (item) => item.title.toLowerCase().includes(q) || item.vail.toLowerCase().includes(q)
-    );
+  function getCategoryLabel(slug: CategorySlug): string {
+    return i18n.t(CATEGORY_KEY[slug] ?? 'quiz-cat-thing');
+  }
+
+  function escapeRegExp(s: string): string {
+    return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  }
+
+  function splitHighlights(text: string, tokens: string[]): Array<{ text: string; hit: boolean }> {
+    if (tokens.length === 0) return [{ text, hit: false }];
+
+    const lower = text.toLowerCase();
+    const mask = new Array<boolean>(text.length).fill(false);
+
+    for (const token of tokens) {
+      let idx = lower.indexOf(token);
+      while (idx !== -1) {
+        for (let i = idx; i < idx + token.length; i++) {
+          mask[i] = true;
+        }
+        idx = lower.indexOf(token, idx + 1);
+      }
+    }
+
+    const segments: Array<{ text: string; hit: boolean }> = [];
+    let start = 0;
+    let currentHit = mask[0];
+    for (let i = 1; i <= text.length; i++) {
+      if (i === text.length || mask[i] !== currentHit) {
+        segments.push({ text: text.slice(start, i), hit: currentHit });
+        start = i;
+        currentHit = mask[i];
+      }
+    }
+    return segments;
+  }
+
+  const queryTokens = $derived(
+    searchState.query
+      .trim()
+      .toLowerCase()
+      .split(/\s+/)
+      .filter(Boolean)
+  );
+
+  function scoreEntry(item: RegistryEntry, rawQuery: string, tokens: string[]): ScoredEntry | null {
+    const q = rawQuery.trim().toLowerCase();
+    if (!q) {
+      return { item, score: 0 };
+    }
+
+    const titleLower = item.title.toLowerCase();
+    const vailLower = item.vail.toLowerCase();
+    const vailSlots = vailLower.split(':');
+    const slug = (item.category ?? 't') as CategorySlug;
+    const localizedCat = getCategoryLabel(slug).toLowerCase();
+    const categoryTerms = [...new Set([localizedCat, ...(CATEGORY_ALIASES[slug] ?? [slug])])];
+
+    let totalScore = 0;
+
+    if (titleLower === q) totalScore += 1000;
+    else if (titleLower.startsWith(q)) totalScore += 400;
+
+    for (const token of tokens) {
+      let tokenScore = 0;
+
+      // 1. Title match
+      if (titleLower.includes(token)) {
+        const wordRe = new RegExp(`\\b${escapeRegExp(token)}\\b`);
+        let s = 50;
+        if (titleLower === token) s = 200;
+        else if (wordRe.test(titleLower)) s = 120;
+        else if (titleLower.startsWith(token)) s = 80;
+        // Favor tighter title matches (e.g. "Tetris" beats "Tetris Effect" for "tetris")
+        s += Math.round((token.length / Math.max(1, titleLower.length)) * 100);
+        tokenScore = Math.max(tokenScore, s);
+      }
+
+      // 2. VAIL tag match
+      if (vailLower.includes(token)) {
+        let s = 40;
+        if (vailLower === token || vailSlots.includes(token)) s = 90;
+        else if (vailSlots.some((slot) => slot.startsWith(token))) s = 65;
+        tokenScore = Math.max(tokenScore, s);
+      }
+
+      // 3. Category match
+      const catExact = categoryTerms.some((term) => term === token);
+      const catPrefix = !catExact && categoryTerms.some((term) => term.startsWith(token));
+      const catSub =
+        !catExact &&
+        !catPrefix &&
+        token.length >= 2 &&
+        categoryTerms.some((term) => term.includes(token));
+      if (catExact || catPrefix || catSub) {
+        const s = catExact ? 90 : catPrefix ? 60 : 35;
+        tokenScore = Math.max(tokenScore, s);
+      }
+
+      if (tokenScore === 0) {
+        return null;
+      }
+
+      totalScore += tokenScore;
+    }
+
+    return { item, score: totalScore };
+  }
+
+  const filtered = $derived.by<ScoredEntry[]>(() => {
+    void i18n.locale;
+    const q = searchState.query;
+    const tokens = queryTokens;
+    const results: ScoredEntry[] = [];
+    for (const item of allItems) {
+      const scored = scoreEntry(item, q, tokens);
+      if (scored) results.push(scored);
+    }
+    if (q.trim()) {
+      results.sort((a, b) => b.score - a.score || a.item.title.localeCompare(b.item.title));
+    }
+    return results;
   });
 
   const totalPages = $derived(Math.max(1, Math.ceil(filtered.length / PAGE_SIZE)));
@@ -108,7 +248,8 @@
     </div>
   {:else}
     <div class="results-grid">
-      {#each pagedItems as item (item.url)}
+      {#each pagedItems as { item } (item.url)}
+        {@const categorySlug = (item.category ?? 't') as CategorySlug}
         <article class="card entry-card">
           <a
             class="entry-link"
@@ -130,15 +271,19 @@
             {/if}
             <a
               class="entry-tag"
-              href={`${resolve('/g')}#${item.vail}`}
+              href={`${resolve(`/${categorySlug}`)}#${item.vail}`}
               title={i18n.t('search-inspect-tag')}
               aria-label={`${i18n.t('search-inspect-tag')}: ${item.vail}`}
             >
-              <VailTag tag={item.vail} size="md" />
+              <VailTag tag={item.vail} size="md" highlightTokens={queryTokens} />
             </a>
           </div>
           <div class="entry-body">
-            <h2 class="entry-title">{item.title}</h2>
+            <h2 class="entry-title">
+              {#each splitHighlights(item.title, queryTokens) as seg}
+                {#if seg.hit}<mark class="title-mark">{seg.text}</mark>{:else}{seg.text}{/if}
+              {/each}
+            </h2>
           </div>
         </article>
       {/each}
@@ -248,6 +393,13 @@
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
+  }
+
+  .title-mark {
+    background-color: var(--mark-bg);
+    color: inherit;
+    border-radius: 2px;
+    padding: 0 1px;
   }
 
   .pagination {

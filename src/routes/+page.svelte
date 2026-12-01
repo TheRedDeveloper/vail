@@ -51,7 +51,7 @@
     <h1 class="hero-title">
       <VailLogo class="hero-logo" />
     </h1>
-    <p class="subtitle">{i18n.t('home-subtitle')}</p>
+    <p class="subtitle">Vision · Audio · Input · Language</p>
     <p class="lead">{i18n.t('home-lead')}</p>
     <div class="hero-actions">
       <span class="muted">{i18n.t('home-example')}</span>

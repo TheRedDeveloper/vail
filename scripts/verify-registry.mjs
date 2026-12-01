@@ -9,6 +9,7 @@ const V_RE = /^V[01!-]?\*?$/;
 const A_RE = /^A[01!-]?\*?$/;
 const I_RE = /^I[-!]?\*?(?:[mktpgwnbcvso]+(?:\/[mktpgwnbcvso]+)*)?$/;
 const L_RE = /^L(?:0\*?|[1!-]?\*?(?:\(\d+\)|[a-z]{2}(?:\/[a-z]{2}){0,2})?)$/;
+const VALID_CATEGORIES = new Set(['g', 's', 'w', 'v', 'e', 't']);
 
 function parseCsv(text) {
   const rows = [];
@@ -77,7 +78,7 @@ async function main() {
   }
 
   const header = rows[0].map((h) => h.trim().toLowerCase());
-  const expected = ['title', 'vail', 'url', 'note'];
+  const expected = ['title', 'vail', 'category', 'url', 'note'];
   if (
     header.length !== expected.length ||
     expected.some((col, idx) => header[idx] !== col)
@@ -89,14 +90,19 @@ async function main() {
   for (let i = 1; i < rows.length; i++) {
     const lineNum = i + 1;
     const cols = rows[i];
-    if (cols.length !== 4) {
-      errors.push(`Row ${lineNum}: expected 4 columns, got ${cols.length}`);
+    if (cols.length !== 5) {
+      errors.push(`Row ${lineNum}: expected 5 columns, got ${cols.length}`);
       continue;
     }
 
-    const [title, vail, url] = cols.map((c) => c.trim());
+    const [title, vail, category, url] = cols.map((c) => c.trim());
     if (!title) errors.push(`Row ${lineNum}: title is empty`);
     if (!isValidVail(vail)) errors.push(`Row ${lineNum}: invalid VAIL tag "${vail}"`);
+    if (!VALID_CATEGORIES.has(category)) {
+      errors.push(
+        `Row ${lineNum}: invalid category "${category}" (expected g, s, w, v, e, or t)`
+      );
+    }
 
     try {
       const parsedUrl = new URL(url);

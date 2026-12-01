@@ -132,7 +132,13 @@
 </svelte:head>
 
 <div class="shell">
-  <a class="skip-link" href="#main-content">{i18n.t('skip-to-main')}</a>
+  <button
+    type="button"
+    class="skip-link"
+    onclick={() => document.getElementById('main-content')?.focus()}
+  >
+    {i18n.t('skip-to-main')}
+  </button>
 
   <header class="site-header">
     <nav class="nav" aria-label={i18n.t('nav-primary')}>

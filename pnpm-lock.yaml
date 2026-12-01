@@ -14,6 +14,9 @@ importers:
       '@fluent/langneg':
         specifier: ^0.7.0
         version: 0.7.0
+      '@fontsource-variable/atkinson-hyperlegible-mono':
+        specifier: ^5.3.0
+        version: 5.3.0
       '@fontsource/atkinson-hyperlegible':
         specifier: ^5.3.0
         version: 5.3.0
@@ -70,6 +73,9 @@ packages:
   '@fluent/langneg@0.7.0':
     resolution: {integrity: sha512-StAM0vgsD1QK+nFikaKs9Rxe3JGNipiXrpmemNGwM4gWERBXPe9gjzsBoKjgBgq1Vyiy+xy/C652QIWY+MPyYw==}
     engines: {node: '>=14.0.0', npm: '>=7.0.0'}
+
+  '@fontsource-variable/atkinson-hyperlegible-mono@5.3.0':
+    resolution: {integrity: sha512-0IbthhO18EEpLe69h+cmrsxCkl4yk80gMk+fAN3+9M5zQvoR1JlkzoJRR6U9/UXLYpVBGEXu+Md2LO8TIp30dw==}
 
   '@fontsource-variable/geist-mono@5.3.0':
     resolution: {integrity: sha512-vBbuwDEo9AkrqADMXOrlAR3DFcJi4/JxeuU43FoiQERnNwsfXNnvxvReZG02cQKmyk4DZkZdBZX3oTDvy2zBAw==}
@@ -567,6 +573,8 @@ snapshots:
   '@fluent/bundle@0.19.1': {}
 
   '@fluent/langneg@0.7.0': {}
+
+  '@fontsource-variable/atkinson-hyperlegible-mono@5.3.0': {}
 
   '@fontsource-variable/geist-mono@5.3.0': {}
 

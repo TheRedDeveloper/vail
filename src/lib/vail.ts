@@ -1,6 +1,8 @@
 import { i18n } from '#lib/i18n/index.svelte';
 
 export type Tier = '0' | '1' | '-' | '' | '!';
+export type CategorySlug = 'g' | 's' | 'w' | 'v' | 'e' | 't';
+export const CATEGORY_SLUGS: readonly CategorySlug[] = ['g', 's', 'w', 'v', 'e', 't'];
 
 export interface PillarMeta {
   code: 'V' | 'A' | 'I' | 'L';
@@ -95,13 +97,18 @@ export const ASSISTED_DESCRIPTIONS: Record<'V' | 'A' | 'I' | 'L', string> = {
 let cachedDisplayLocale: string | null = null;
 let displayNames: Intl.DisplayNames | null = null;
 function getLanguageName(code: string): string {
+  const normalized = code.toLowerCase();
+  const overrideKey = `lang-${normalized}`;
+  if (i18n.has(overrideKey)) {
+    return i18n.t(overrideKey);
+  }
   try {
     const locale = i18n.locale;
     if ((!displayNames || cachedDisplayLocale !== locale) && typeof Intl !== 'undefined' && Intl.DisplayNames) {
       displayNames = new Intl.DisplayNames([locale], { type: 'language' });
       cachedDisplayLocale = locale;
     }
-    return displayNames?.of(code.toLowerCase()) ?? code.toUpperCase();
+    return displayNames?.of(normalized) ?? code.toUpperCase();
   } catch {
     return code.toUpperCase();
   }
@@ -265,19 +272,6 @@ export function formatLanguageSummary(pillar: ParsedPillar): string | null {
   return null;
 }
 
-export const OTHER_EXAMPLES = [
-  'board game',
-  'web app',
-  'vr experience',
-  'ebook',
-  'podcast',
-  'synthesizer',
-  'kiosk',
-  'arcade cabinet',
-  'interactive fiction',
-  'tabletop rpg'
-];
-
 function pick<T>(arr: readonly T[]): T {
   return arr[Math.floor(Math.random() * arr.length)];
 }
@@ -337,14 +331,29 @@ export function getTierLabel(tier: Tier): string {
 export function getLocalizedCategory(categoryLabel: string): string {
   if (categoryLabel === 'game') return i18n.t('cat-g');
   if (categoryLabel === 'software') return i18n.t('cat-s');
+  if (categoryLabel === 'website') return i18n.t('cat-w');
+  if (categoryLabel === 'service') return i18n.t('cat-v');
+  if (categoryLabel === 'experience') return i18n.t('cat-e');
   if (categoryLabel === 'thing') return i18n.t('cat-t');
   return categoryLabel;
+}
+
+export function formatSubject(
+  categoryLabel: string,
+  categorySlug: CategorySlug = 't',
+  position: 'start' | 'mid' = 'start'
+): string {
+  const key = position === 'mid' && i18n.has('subject-mid') ? 'subject-mid' : 'subject';
+  return i18n.t(key, {
+    category: getLocalizedCategory(categoryLabel),
+    categoryType: categorySlug
+  });
 }
 
 export function describePillar(
   pillar: ParsedPillar,
   categoryLabel: string,
-  categorySlug: 'g' | 's' | 't' | 'o' = 't'
+  categorySlug: CategorySlug = 't'
 ): {
   title: string;
   tierLabel: string;
@@ -360,6 +369,7 @@ export function describePillar(
   };
 
   const localizedCategory = getLocalizedCategory(categoryLabel);
+  const subject = formatSubject(categoryLabel, categorySlug, 'start');
   const tierSuffix = TIER_KEY_SUFFIX[pillar.tier];
   const codeLower = pillar.code.toLowerCase();
 
@@ -373,10 +383,14 @@ export function describePillar(
   return {
     title: i18n.t(titleKeys[pillar.code]),
     tierLabel: getTierLabel(pillar.tier),
-    demandText: i18n.t(`desc-${codeLower}-${tierSuffix}`, {
-      category: localizedCategory,
-      categoryType: categorySlug
-    }),
+    demandText:
+      pillar.code === 'I' && (pillar.tier === '0' || pillar.tier === '1')
+        ? i18n.t('error-invalid-input-tier')
+        : i18n.t(`desc-${codeLower}-${tierSuffix}`, {
+            subject,
+            category: localizedCategory,
+            categoryType: categorySlug
+          }),
     assistedText: pillar.assisted ? i18n.t(`assisted-${codeLower}`) : null,
     extraText
   };

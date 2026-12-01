@@ -1,10 +1,11 @@
 <script lang="ts">
   import { onMount } from 'svelte';
   import { resolve } from '$app/paths';
+  import RichText from '#lib/components/RichText.svelte';
   import VailLogo from '#lib/components/VailLogo.svelte';
   import VailTag from '#lib/components/VailTag.svelte';
   import { i18n } from '#lib/i18n/index.svelte';
-  import { OTHER_EXAMPLES, randomVailTag } from '#lib/vail';
+  import { CATEGORY_SLUGS, randomVailTag } from '#lib/vail';
 
   let exampleTag = $state<string | null>(null);
   let exampleHref = $state<string | null>(null);
@@ -14,11 +15,7 @@
   }
 
   function randomExampleHref(tag: string): string {
-    const kind = pick(['g', 's', 't', 'o'] as const);
-    if (kind === 'o') {
-      const label = pick(OTHER_EXAMPLES).replace(/\s+/g, '+');
-      return `${resolve('/o')}#${label}=${tag}`;
-    }
+    const kind = pick(CATEGORY_SLUGS);
     return `${resolve(`/${kind}`)}#${tag}`;
   }
 
@@ -57,7 +54,6 @@
     <p class="subtitle">{i18n.t('home-subtitle')}</p>
     <p class="lead">{i18n.t('home-lead')}</p>
     <div class="hero-actions">
-      <a class="btn" href={resolve('/quiz')}>{i18n.t('home-create-cta')}</a>
       <span class="muted">{i18n.t('home-example')}</span>
       {#if exampleTag && exampleHref}
         <a href={exampleHref} aria-label={i18n.t('home-example-aria', { tag: exampleTag })}>
@@ -95,43 +91,43 @@
       <div class="card tier-item">
         <span class="tier-badge tier-0" aria-hidden="true">0</span>
         <div>
-          <strong>{i18n.t('tier-0-label')} (<code>0</code>)</strong>
-          <p class="muted">{i18n.t('tier-0-desc')}</p>
+          <strong>{i18n.t('tier-0-label')}</strong>
+          <p class="muted"><RichText text={i18n.t('tier-0-desc')} /></p>
         </div>
       </div>
       <div class="card tier-item">
         <span class="tier-badge tier-1" aria-hidden="true">1</span>
         <div>
-          <strong>{i18n.t('tier-1-label')} (<code>1</code>)</strong>
-          <p class="muted">{i18n.t('tier-1-desc')}</p>
+          <strong>{i18n.t('tier-1-label')}</strong>
+          <p class="muted"><RichText text={i18n.t('tier-1-desc')} /></p>
         </div>
       </div>
       <div class="card tier-item">
         <span class="tier-badge tier-low" aria-hidden="true">-</span>
         <div>
-          <strong>{i18n.t('tier-low-label')} (<code>-</code>)</strong>
-          <p class="muted">{i18n.t('tier-low-desc')}</p>
+          <strong>{i18n.t('tier-low-label')}</strong>
+          <p class="muted"><RichText text={i18n.t('tier-low-desc')} /></p>
         </div>
       </div>
       <div class="card tier-item">
         <span class="tier-badge tier-std" aria-hidden="true">∅</span>
         <div>
           <strong>{i18n.t('tier-std-label')}</strong>
-          <p class="muted">{i18n.t('tier-std-desc')}</p>
+          <p class="muted"><RichText text={i18n.t('tier-std-desc')} /></p>
         </div>
       </div>
       <div class="card tier-item">
         <span class="tier-badge tier-heavy" aria-hidden="true">!</span>
         <div>
-          <strong>{i18n.t('tier-heavy-label')} (<code>!</code>)</strong>
-          <p class="muted">{i18n.t('tier-heavy-desc')}</p>
+          <strong>{i18n.t('tier-heavy-label')}</strong>
+          <p class="muted"><RichText text={i18n.t('tier-heavy-desc')} /></p>
         </div>
       </div>
       <div class="card tier-item tier-item-assisted">
         <span class="tier-badge tier-assisted" aria-hidden="true">*</span>
         <div>
-          <strong>{i18n.t('tier-assisted-label')} (<code>*</code>)</strong>
-          <p class="muted">{i18n.t('tier-assisted-desc')}</p>
+          <strong>{i18n.t('tier-assisted-label')}</strong>
+          <p class="muted"><RichText text={i18n.t('tier-assisted-desc')} /></p>
         </div>
       </div>
     </div>
@@ -140,7 +136,7 @@
   <section class="section two-col">
     <div class="card">
       <h3>{i18n.t('home-devices-title')}</h3>
-      <p class="muted device-note">{i18n.t('home-devices-note')}</p>
+      <p class="muted device-note"><RichText text={i18n.t('home-devices-note')} /></p>
       <div class="device-grid">
         {#each deviceKeys as [code, key]}
           <span class="device-item"><code>{code}</code><span>{i18n.t(key)}</span></span>
@@ -150,11 +146,11 @@
 
     <div class="card">
       <h3>{i18n.t('home-lang-codes-title')}</h3>
-      <p class="muted device-note">{i18n.t('home-lang-codes-note')}</p>
+      <p class="muted device-note"><RichText text={i18n.t('home-lang-codes-note')} /></p>
       <div class="lang-list">
-        <span class="device-item"><code>0</code><span>{i18n.t('home-lang-code-0')}</span></span>
-        <span class="device-item"><code>1–3</code><span>{i18n.t('home-lang-code-1-3')}</span></span>
-        <span class="device-item"><code>4+</code><span>{i18n.t('home-lang-code-4-plus')}</span></span>
+        <span class="device-item"><code>0</code><span><RichText text={i18n.t('home-lang-code-0')} /></span></span>
+        <span class="device-item"><code>1–3</code><span><RichText text={i18n.t('home-lang-code-1-3')} /></span></span>
+        <span class="device-item"><code>4+</code><span><RichText text={i18n.t('home-lang-code-4-plus')} /></span></span>
       </div>
     </div>
   </section>

@@ -1,10 +1,11 @@
 <script lang="ts">
   import { onMount } from 'svelte';
   import TagExplainer from '#lib/components/TagExplainer.svelte';
+  import type { CategorySlug } from '#lib/vail';
 
   interface Props {
     categoryLabel: string;
-    categorySlug: 'g' | 's' | 't';
+    categorySlug: CategorySlug;
   }
 
   let { categoryLabel, categorySlug }: Props = $props();

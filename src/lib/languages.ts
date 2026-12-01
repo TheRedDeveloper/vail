@@ -1,3 +1,5 @@
+import { i18n } from '#lib/i18n/index.svelte';
+
 export interface LanguageOption {
   code: string;
   name: string;
@@ -33,9 +35,12 @@ const ISO_639_1_CODES = [
   'za', 'zh', 'zu'
 ] as const;
 
-const COMMON_PRIORITY = new Set([
-  'en', 'es', 'fr', 'de', 'ja', 'zh', 'pt', 'ru', 'ko', 'it', 'ar', 'hi', 'nl', 'pl', 'tr', 'sv', 'uk', 'vi', 'th', 'id'
-]);
+const COMMON_PRIORITY = [
+  'en', 'es', 'zh', 'fr', 'de', 'ja', 'pt', 'ru', 'ko', 'it',
+  'ar', 'hi', 'nl', 'pl', 'tr', 'sv', 'uk', 'vi', 'th', 'id'
+] as const;
+
+const COMMON_RANK = new Map<string, number>(COMMON_PRIORITY.map((code, idx) => [code, idx]));
 
 export function getLanguageOptions(locale = 'en'): LanguageOption[] {
   let displayNames: Intl.DisplayNames | null = null;
@@ -48,6 +53,10 @@ export function getLanguageOptions(locale = 'en'): LanguageOption[] {
   }
 
   return ISO_639_1_CODES.map((code) => {
+    const overrideKey = `lang-${code}`;
+    if (i18n.has(overrideKey)) {
+      return { code, name: i18n.t(overrideKey) };
+    }
     let name = code.toUpperCase();
     try {
       const resolved = displayNames?.of(code);
@@ -57,9 +66,11 @@ export function getLanguageOptions(locale = 'en'): LanguageOption[] {
     }
     return { code, name };
   }).sort((a, b) => {
-    const aCommon = COMMON_PRIORITY.has(a.code) ? 0 : 1;
-    const bCommon = COMMON_PRIORITY.has(b.code) ? 0 : 1;
-    if (aCommon !== bCommon) return aCommon - bCommon;
+    const aRank = COMMON_RANK.get(a.code);
+    const bRank = COMMON_RANK.get(b.code);
+    if (aRank !== undefined && bRank !== undefined) return aRank - bRank;
+    if (aRank !== undefined) return -1;
+    if (bRank !== undefined) return 1;
     return a.name.localeCompare(b.name, locale);
   });
 }

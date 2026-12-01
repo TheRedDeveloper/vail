@@ -42,6 +42,10 @@ class I18nStore {
   private activeBundle = $state<FluentBundle>(enBundle);
   private initialized = false;
 
+  has(id: string): boolean {
+    return Boolean(this.activeBundle.getMessage(id)?.value || enBundle.getMessage(id)?.value);
+  }
+
   t(id: string, args?: Record<string, string | number>): string {
     const msg = this.activeBundle.getMessage(id);
     if (msg?.value) {

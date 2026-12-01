@@ -2,20 +2,22 @@
   import { onMount, tick } from 'svelte';
   import { resolve } from '$app/paths';
   import { mdiCheck, mdiClose } from '@mdi/js';
+  import RichText from '#lib/components/RichText.svelte';
   import VailTag from '#lib/components/VailTag.svelte';
   import { i18n } from '#lib/i18n/index.svelte';
   import { getLanguageOptions } from '#lib/languages';
-  import { sanitizeCustomCategory } from '#lib/sanitize';
   import {
     describePillar,
+    formatSubject,
     getDeviceName,
     getLocalizedCategory,
     getTierLabel,
     INPUT_DEVICES,
+    type CategorySlug,
     type Tier
   } from '#lib/vail';
 
-  type CategoryChoice = 'g' | 's' | 't' | 'o';
+  type CategoryChoice = CategorySlug;
   type StepId =
     | 'category'
     | 'v-tier'
@@ -42,7 +44,6 @@
 
   // Answers
   let categoryChoice = $state<CategoryChoice | null>(null);
-  let customCategory = $state('');
 
   let vTier = $state<Tier | null>(null);
   let vAssisted = $state<boolean | null>(null);
@@ -66,21 +67,25 @@
   const languageOptions = $derived(getLanguageOptions(i18n.locale));
   const languageByCode = $derived(new Map(languageOptions.map((l) => [l.code, l.name])));
 
-  const customSanitized = $derived(sanitizeCustomCategory(customCategory));
-  const customTrimmed = $derived(customCategory.trim());
-  const isCustomValid = $derived(customTrimmed.length > 0 && !customSanitized.wasRejected);
+  const CATEGORY_LABELS: Record<CategoryChoice, string> = {
+    g: 'game',
+    s: 'software',
+    w: 'website',
+    v: 'service',
+    e: 'experience',
+    t: 'thing'
+  };
 
-  const categoryLabel = $derived.by(() => {
-    if (categoryChoice === 'g') return 'game';
-    if (categoryChoice === 's') return 'software';
-    if (categoryChoice === 't') return 'thing';
-    if (categoryChoice === 'o' && isCustomValid) return customSanitized.label;
-    return 'thing';
-  });
+  const categoryLabel = $derived(categoryChoice ? CATEGORY_LABELS[categoryChoice] : 'thing');
 
-  const localizedCategory = $derived.by(() => {
+  const quizSubjectArgs = $derived.by(() => {
     void i18n.locale;
-    return getLocalizedCategory(categoryLabel);
+    const categoryType = categoryChoice ?? 't';
+    return {
+      subject: formatSubject(categoryLabel, categoryType, 'mid'),
+      category: getLocalizedCategory(categoryLabel),
+      categoryType
+    };
   });
 
   const parsedLangCount = $derived.by(() => {
@@ -148,9 +153,7 @@
   const canContinue = $derived.by(() => {
     switch (currentStep) {
       case 'category':
-        if (categoryChoice === 'g' || categoryChoice === 's' || categoryChoice === 't') return true;
-        if (categoryChoice === 'o') return isCustomValid;
-        return false;
+        return categoryChoice !== null;
       case 'v-tier':
         return vTier !== null;
       case 'v-assisted':
@@ -200,13 +203,7 @@
     return `${v}:${a}:${i}:${l}`;
   });
 
-  const explainerPath = $derived.by(() => {
-    if (categoryChoice === 'g') return `${resolve('/g')}#${generatedTag}`;
-    if (categoryChoice === 's') return `${resolve('/s')}#${generatedTag}`;
-    if (categoryChoice === 't') return `${resolve('/t')}#${generatedTag}`;
-    const slug = categoryLabel.replace(/\s+/g, '+');
-    return `${resolve('/o')}#${slug}=${generatedTag}`;
-  });
+  const explainerPath = $derived(`${resolve(`/${categoryChoice ?? 't'}`)}#${generatedTag}`);
 
   const TIER_HEX: Record<Tier, string> = {
     '0': '#22c55e',
@@ -260,13 +257,14 @@
         if (
           saved.categoryChoice === 'g' ||
           saved.categoryChoice === 's' ||
+          saved.categoryChoice === 'w' ||
+          saved.categoryChoice === 'v' ||
+          saved.categoryChoice === 'e' ||
           saved.categoryChoice === 't' ||
-          saved.categoryChoice === 'o' ||
           saved.categoryChoice === null
         ) {
           categoryChoice = saved.categoryChoice;
         }
-        if (typeof saved.customCategory === 'string') customCategory = saved.customCategory;
 
         if (isTier(saved.vTier, ALL_TIERS)) vTier = saved.vTier;
         if (isBoolOrNull(saved.vAssisted)) vAssisted = saved.vAssisted;
@@ -322,7 +320,6 @@
     const payload = {
       stepIndex,
       categoryChoice,
-      customCategory,
       vTier,
       vAssisted,
       aTier,
@@ -365,7 +362,6 @@
   async function resetQuiz() {
     stepIndex = 0;
     categoryChoice = null;
-    customCategory = '';
     vTier = null;
     vAssisted = null;
     aTier = null;
@@ -491,6 +487,39 @@
         <button
           type="button"
           class="option-btn"
+          class:selected={categoryChoice === 'w'}
+          role="radio"
+          aria-checked={categoryChoice === 'w'}
+          onclick={() => (categoryChoice = 'w')}
+        >
+          <strong>{i18n.t('quiz-cat-website')}</strong>
+          <span class="muted">{i18n.t('quiz-cat-website-desc')}</span>
+        </button>
+        <button
+          type="button"
+          class="option-btn"
+          class:selected={categoryChoice === 'v'}
+          role="radio"
+          aria-checked={categoryChoice === 'v'}
+          onclick={() => (categoryChoice = 'v')}
+        >
+          <strong>{i18n.t('quiz-cat-service')}</strong>
+          <span class="muted">{i18n.t('quiz-cat-service-desc')}</span>
+        </button>
+        <button
+          type="button"
+          class="option-btn"
+          class:selected={categoryChoice === 'e'}
+          role="radio"
+          aria-checked={categoryChoice === 'e'}
+          onclick={() => (categoryChoice = 'e')}
+        >
+          <strong>{i18n.t('quiz-cat-experience')}</strong>
+          <span class="muted">{i18n.t('quiz-cat-experience-desc')}</span>
+        </button>
+        <button
+          type="button"
+          class="option-btn"
           class:selected={categoryChoice === 't'}
           role="radio"
           aria-checked={categoryChoice === 't'}
@@ -499,29 +528,12 @@
           <strong>{i18n.t('quiz-cat-thing')}</strong>
           <span class="muted">{i18n.t('quiz-cat-thing-desc')}</span>
         </button>
-        <label class="option-btn custom-option" class:selected={categoryChoice === 'o'} for="custom-cat-input">
-          <strong>{i18n.t('quiz-cat-other')}</strong>
-          <input
-            id="custom-cat-input"
-            class="input custom-input"
-            type="text"
-            maxlength="40"
-            placeholder={i18n.t('quiz-cat-other-placeholder')}
-            bind:value={customCategory}
-            onfocus={() => (categoryChoice = 'o')}
-            oninput={() => (categoryChoice = 'o')}
-          />
-        </label>
       </div>
-
-      {#if categoryChoice === 'o' && customTrimmed.length > 0 && customSanitized.wasRejected}
-        <p class="error-text" role="alert">{i18n.t('quiz-cat-other-error')}</p>
-      {/if}
     </section>
   {:else if currentStep === 'v-tier'}
     <section class="quiz-step">
       <h1 id="step-heading" bind:this={stepHeading} tabindex="-1">
-        {i18n.t('quiz-v-tier-heading', { category: localizedCategory, categoryType: categoryChoice ?? 't' })}
+        {i18n.t('quiz-v-tier-heading', quizSubjectArgs)}
       </h1>
       <div class="tier-options" role="radiogroup" aria-labelledby="step-heading">
         {#each ALL_TIERS as tier}
@@ -545,7 +557,7 @@
   {:else if currentStep === 'v-assisted'}
     <section class="quiz-step">
       <h1 id="step-heading" bind:this={stepHeading} tabindex="-1">
-        {i18n.t('quiz-v-assisted-heading', { category: localizedCategory, categoryType: categoryChoice ?? 't' })}
+        {i18n.t('quiz-v-assisted-heading', quizSubjectArgs)}
       </h1>
       <div class="yesno-grid" role="radiogroup" aria-labelledby="step-heading">
         <button
@@ -575,7 +587,7 @@
   {:else if currentStep === 'a-tier'}
     <section class="quiz-step">
       <h1 id="step-heading" bind:this={stepHeading} tabindex="-1">
-        {i18n.t('quiz-a-tier-heading', { category: localizedCategory, categoryType: categoryChoice ?? 't' })}
+        {i18n.t('quiz-a-tier-heading', quizSubjectArgs)}
       </h1>
       <div class="tier-options" role="radiogroup" aria-labelledby="step-heading">
         {#each ALL_TIERS as tier}
@@ -599,7 +611,7 @@
   {:else if currentStep === 'a-assisted'}
     <section class="quiz-step">
       <h1 id="step-heading" bind:this={stepHeading} tabindex="-1">
-        {i18n.t('quiz-a-assisted-heading', { category: localizedCategory, categoryType: categoryChoice ?? 't' })}
+        {i18n.t('quiz-a-assisted-heading', quizSubjectArgs)}
       </h1>
       <div class="yesno-grid" role="radiogroup" aria-labelledby="step-heading">
         <button
@@ -629,9 +641,9 @@
   {:else if currentStep === 'i-tier'}
     <section class="quiz-step">
       <h1 id="step-heading" bind:this={stepHeading} tabindex="-1">
-        {i18n.t('quiz-i-tier-heading', { category: localizedCategory, categoryType: categoryChoice ?? 't' })}
+        {i18n.t('quiz-i-tier-heading', quizSubjectArgs)}
       </h1>
-      <p class="muted">{i18n.t('quiz-i-tier-note')}</p>
+      <p class="muted"><RichText text={i18n.t('quiz-i-tier-note')} /></p>
       <div class="tier-options" role="radiogroup" aria-labelledby="step-heading">
         {#each INPUT_TIERS as tier}
           <button
@@ -654,7 +666,7 @@
   {:else if currentStep === 'i-assisted'}
     <section class="quiz-step">
       <h1 id="step-heading" bind:this={stepHeading} tabindex="-1">
-        {i18n.t('quiz-i-assisted-heading', { category: localizedCategory, categoryType: categoryChoice ?? 't' })}
+        {i18n.t('quiz-i-assisted-heading', quizSubjectArgs)}
       </h1>
       <div class="yesno-grid" role="radiogroup" aria-labelledby="step-heading">
         <button
@@ -729,7 +741,7 @@
   {:else if currentStep === 'l-tier'}
     <section class="quiz-step">
       <h1 id="step-heading" bind:this={stepHeading} tabindex="-1">
-        {i18n.t('quiz-l-tier-heading', { category: localizedCategory, categoryType: categoryChoice ?? 't' })}
+        {i18n.t('quiz-l-tier-heading', quizSubjectArgs)}
       </h1>
       <div class="tier-options" role="radiogroup" aria-labelledby="step-heading">
         {#each ALL_TIERS as tier}
@@ -753,7 +765,7 @@
   {:else if currentStep === 'l-assisted'}
     <section class="quiz-step">
       <h1 id="step-heading" bind:this={stepHeading} tabindex="-1">
-        {i18n.t('quiz-l-assisted-heading', { category: localizedCategory, categoryType: categoryChoice ?? 't' })}
+        {i18n.t('quiz-l-assisted-heading', quizSubjectArgs)}
       </h1>
       <div class="yesno-grid" role="radiogroup" aria-labelledby="step-heading">
         <button
@@ -783,7 +795,7 @@
   {:else if currentStep === 'l-count'}
     <section class="quiz-step">
       <h1 id="step-heading" bind:this={stepHeading} tabindex="-1">
-        {i18n.t('quiz-l-count-heading', { category: localizedCategory, categoryType: categoryChoice ?? 't' })}
+        {i18n.t('quiz-l-count-heading', quizSubjectArgs)}
       </h1>
       <div class="lang-count-row">
         <input
@@ -798,7 +810,7 @@
         {#if parsedLangCount === null}
           <span class="error-text" role="alert">{i18n.t('quiz-l-count-error')}</span>
         {:else if parsedLangCount >= 4}
-          <span class="muted">{i18n.t('quiz-l-count-note', { count: parsedLangCount })}</span>
+          <span class="muted"><RichText text={i18n.t('quiz-l-count-note', { count: parsedLangCount })} /></span>
         {/if}
       </div>
     </section>
@@ -807,8 +819,7 @@
       <h1 id="step-heading" bind:this={stepHeading} tabindex="-1">
         {i18n.t('quiz-l-codes-heading', {
           count: activeLangCount,
-          category: localizedCategory,
-          categoryType: categoryChoice ?? 't'
+          ...quizSubjectArgs
         })}
       </h1>
 
@@ -1026,16 +1037,6 @@
   .tier-option p {
     margin: 0;
     font-size: 0.86rem;
-  }
-
-  .custom-option {
-    justify-content: center;
-  }
-
-  .custom-input {
-    width: 100%;
-    padding: 0.4rem 0.6rem;
-    font-size: 0.9rem;
   }
 
   .tier-options {

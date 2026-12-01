@@ -3,6 +3,7 @@
   import '@fontsource-variable/geist-mono';
   import '@fontsource/atkinson-hyperlegible/400.css';
   import '@fontsource/atkinson-hyperlegible/700.css';
+  import '@fontsource-variable/atkinson-hyperlegible-mono';
   import '../app.css';
   import { onMount, tick } from 'svelte';
   import { page } from '$app/state';
@@ -297,18 +298,28 @@
           </div>
 
           {#if !isQuizPage}
-            <a class="nav-btn" href={resolve('/quiz')} aria-label={i18n.t('nav-create-aria')}>
+            <a
+              class="nav-btn"
+              href={resolve('/quiz')}
+              aria-label={i18n.t('nav-create-aria')}
+              title={i18n.t('nav-create-aria')}
+            >
               <svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
                 <path fill="currentColor" d={mdiFormSelect} />
               </svg>
-              <span>{i18n.t('nav-create')}</span>
+              <span class="nav-label">{i18n.t('nav-create')}</span>
             </a>
           {/if}
-          <a class="nav-btn" href={resolve('/search')} aria-label={i18n.t('nav-search-aria')}>
+          <a
+            class="nav-btn"
+            href={resolve('/search')}
+            aria-label={i18n.t('nav-search-aria')}
+            title={i18n.t('nav-search-aria')}
+          >
             <svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
               <path fill="currentColor" d={mdiMagnify} />
             </svg>
-            <span>{i18n.t('nav-search')}</span>
+            <span class="nav-label">{i18n.t('nav-search')}</span>
           </a>
         </div>
       {/if}
@@ -544,6 +555,24 @@
   }
 
   @media (max-width: 560px) {
+    .nav {
+      padding: 0.65rem 0.9rem;
+      gap: 0.5rem;
+    }
+
+    .nav-links {
+      gap: 0.4rem;
+      flex-wrap: nowrap;
+    }
+
+    .nav-label {
+      display: none;
+    }
+
+    .nav-btn {
+      padding: 0.4rem 0.55rem;
+    }
+
     .popover {
       right: -2rem;
     }

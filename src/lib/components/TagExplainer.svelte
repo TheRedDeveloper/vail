@@ -2,36 +2,40 @@
   import { onMount } from 'svelte';
   import { resolve } from '$app/paths';
   import { i18n } from '#lib/i18n/index.svelte';
-  import { describePillar, OTHER_EXAMPLES, parseVailTag, randomVailTag, TIER_INFO } from '#lib/vail';
+  import {
+    CATEGORY_SLUGS,
+    describePillar,
+    parseVailTag,
+    randomVailTag,
+    TIER_INFO,
+    type CategorySlug
+  } from '#lib/vail';
+  import RichText from './RichText.svelte';
   import VailTag from './VailTag.svelte';
 
   interface Props {
     tag: string;
     categoryLabel: string;
-    categorySlug: 'g' | 's' | 't' | 'o';
-    wasRejected?: boolean;
+    categorySlug: CategorySlug;
     ready?: boolean;
   }
 
-  let { tag, categoryLabel, categorySlug, wasRejected = false, ready = false }: Props = $props();
+  let { tag, categoryLabel, categorySlug, ready = false }: Props = $props();
 
   const parsed = $derived.by(() => {
     void i18n.locale;
     return parseVailTag(tag);
   });
   let exampleTag = $state<string | null>(null);
-  let exampleOtherSlug = $state('board+game');
 
   onMount(() => {
     exampleTag = randomVailTag();
-    const label = OTHER_EXAMPLES[Math.floor(Math.random() * OTHER_EXAMPLES.length)];
-    exampleOtherSlug = label.replace(/\s+/g, '+');
   });
 
   const exampleHref = $derived.by(() => {
     if (!exampleTag) return '#';
-    if (categorySlug === 'o') return `${resolve('/o')}#${exampleOtherSlug}=${exampleTag}`;
-    return `${resolve(`/${categorySlug}`)}#${exampleTag}`;
+    const slug = CATEGORY_SLUGS.includes(categorySlug) ? categorySlug : 't';
+    return `${resolve(`/${slug}`)}#${exampleTag}`;
   });
 </script>
 
@@ -44,11 +48,7 @@
         </div>
       {:else}
         <h1>{i18n.t('explainer-no-tag')}</h1>
-        {#if categorySlug === 'o'}
-          <p class="muted">{i18n.t('explainer-hint-other')}</p>
-        {:else}
-          <p class="muted">{i18n.t('explainer-hint-default')}</p>
-        {/if}
+        <p class="muted"><RichText text={i18n.t('explainer-hint-default')} /></p>
         {#if exampleTag}
           <div class="example-row">
             <span class="muted">{i18n.t('home-example')}</span>
@@ -57,12 +57,6 @@
             </a>
           </div>
         {/if}
-      {/if}
-
-      {#if wasRejected}
-        <p class="notice" role="status">
-          {i18n.t('explainer-rejected-notice', { label: categoryLabel })}
-        </p>
       {/if}
     </div>
 
@@ -135,16 +129,6 @@
 
   .tag-display {
     margin: 0;
-  }
-
-  .notice {
-    margin: 0;
-    padding: 0.65rem 0.9rem;
-    background-color: var(--surface);
-    border: 1px solid var(--btn-border);
-    border-radius: 6px;
-    color: var(--text-soft);
-    font-size: 0.9rem;
   }
 
   .pillar-list {

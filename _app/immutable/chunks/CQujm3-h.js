@@ -1,1 +1,0 @@
-import{Q as e}from"./BEQgZ3sB.js";var t=e({query:``});export{t};

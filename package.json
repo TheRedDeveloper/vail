@@ -8,6 +8,8 @@
     "#lib/languages": "./src/lib/languages.ts",
     "#lib/sanitize": "./src/lib/sanitize.ts",
     "#lib/searchState.svelte": "./src/lib/searchState.svelte.ts",
+    "#lib/preferences.svelte": "./src/lib/preferences.svelte.ts",
+    "#lib/i18n/index.svelte": "./src/lib/i18n/index.svelte.ts",
     "#lib/*": "./src/lib/*"
   },
   "scripts": {
@@ -30,5 +32,10 @@
     "svelte-check": "^4.7.7",
     "typescript": "~6.0.3",
     "vite": "^8.3.6"
+  },
+  "dependencies": {
+    "@fluent/bundle": "^0.19.1",
+    "@fluent/langneg": "^0.7.0",
+    "@fontsource/atkinson-hyperlegible": "^5.3.0"
   }
 }

@@ -1,6 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte';
   import { resolve } from '$app/paths';
+  import { i18n } from '#lib/i18n/index.svelte';
   import { describePillar, OTHER_EXAMPLES, parseVailTag, randomVailTag, TIER_INFO } from '#lib/vail';
   import VailTag from './VailTag.svelte';
 
@@ -14,7 +15,10 @@
 
   let { tag, categoryLabel, categorySlug, wasRejected = false, ready = false }: Props = $props();
 
-  const parsed = $derived(parseVailTag(tag));
+  const parsed = $derived.by(() => {
+    void i18n.locale;
+    return parseVailTag(tag);
+  });
   let exampleTag = $state<string | null>(null);
   let exampleOtherSlug = $state('board+game');
 
@@ -39,21 +43,16 @@
           <VailTag {tag} size="lg" />
         </div>
       {:else}
-        <h1>No VAIL tag provided</h1>
+        <h1>{i18n.t('explainer-no-tag')}</h1>
         {#if categorySlug === 'o'}
-          <p class="muted">
-            Put the type of thing first (using <code>+</code> between words), then <code>=</code>,
-            then the VAIL tag after the <code>#</code>.
-          </p>
+          <p class="muted">{i18n.t('explainer-hint-other')}</p>
         {:else}
-          <p class="muted">
-            Put the VAIL tag after the <code>#</code> in the URL.
-          </p>
+          <p class="muted">{i18n.t('explainer-hint-default')}</p>
         {/if}
         {#if exampleTag}
           <div class="example-row">
-            <span class="muted">Example:</span>
-            <a href={exampleHref}>
+            <span class="muted">{i18n.t('home-example')}</span>
+            <a href={exampleHref} aria-label={i18n.t('home-example-aria', { tag: exampleTag })}>
               <VailTag tag={exampleTag} size="md" />
             </a>
           </div>
@@ -61,29 +60,29 @@
       {/if}
 
       {#if wasRejected}
-        <p class="notice">
-          Custom product label was replaced with "{categoryLabel}" because only plain, safe words
-          are shown.
+        <p class="notice" role="status">
+          {i18n.t('explainer-rejected-notice', { label: categoryLabel })}
         </p>
       {/if}
     </div>
 
     {#if tag}
       {#if !parsed.valid}
-        <div class="card error-card">
-          <h2>Invalid VAIL Tag</h2>
+        <div class="card error-card" role="alert">
+          <h2>{i18n.t('explainer-invalid-title')}</h2>
           <p>{parsed.error}</p>
           <p class="muted">
-            Expected format: <code>V[tier][*]:A[tier][*]:I[tier][*][methods]:L[tier][*][langs]</code>
+            <code>{i18n.t('explainer-expected-format')}</code>
           </p>
           <p>
-            <a href={resolve('/')}>Read the VAIL overview</a>
+            <a href={resolve('/')}>{i18n.t('explainer-read-overview')}</a>
           </p>
         </div>
       {:else}
         <div class="pillar-list">
           {#each parsed.pillars as pillar}
-            {@const info = describePillar(pillar, categoryLabel)}
+            {@const _loc = i18n.locale}
+            {@const info = describePillar(pillar, categoryLabel, categorySlug)}
             {@const tierMeta = TIER_INFO[pillar.tier]}
             <article class="card pillar-card">
               <div class="pillar-top">
@@ -141,10 +140,10 @@
   .notice {
     margin: 0;
     padding: 0.65rem 0.9rem;
-    background-color: #161920;
-    border: 1px solid #374151;
+    background-color: var(--surface);
+    border: 1px solid var(--btn-border);
     border-radius: 6px;
-    color: #d1d5db;
+    color: var(--text-soft);
     font-size: 0.9rem;
   }
 
@@ -177,12 +176,12 @@
   }
 
   .pillar-code {
-    font-family: 'Geist Mono Variable', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-family: var(--font-mono);
     font-weight: 700;
   }
 
   .pillar-name {
-    color: #f3f4f6;
+    color: var(--text-strong);
   }
 
   .tier-badge {
@@ -193,7 +192,7 @@
   .pillar-card p {
     margin: 0;
     line-height: 1.5;
-    color: #d1d5db;
+    color: var(--text-soft);
   }
 
   .detail {
@@ -204,26 +203,26 @@
   }
 
   .error-card {
-    border-color: #7f1d1d;
+    border-color: var(--error-border);
   }
 
   .tier-0 {
-    color: #22c55e;
+    color: var(--tier-0);
   }
 
   .tier-1 {
-    color: #a3e635;
+    color: var(--tier-1);
   }
 
   .tier-low {
-    color: #facc15;
+    color: var(--tier-low);
   }
 
   .tier-std {
-    color: #fb923c;
+    color: var(--tier-std);
   }
 
   .tier-heavy {
-    color: #f87171;
+    color: var(--tier-heavy);
   }
 </style>

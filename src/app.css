@@ -1,12 +1,143 @@
-:root {
+:root,
+:root[data-theme='dark'] {
   color-scheme: dark;
   --bg: #0d0f12;
   --surface: #161920;
+  --surface-2: #111318;
+  --surface-hover: #181c24;
+  --surface-selected: #182132;
+  --surface-selected-green: #143322;
+  --surface-selected-green-hover: #19402b;
   --border: #262b36;
+  --border-strong: #4b5563;
   --text: #e5e7eb;
+  --text-strong: #f3f4f6;
+  --text-soft: #d1d5db;
   --muted: #9ca3af;
   --accent: #e5e7eb;
   --link: #93c5fd;
+  --btn-bg: #1f2430;
+  --btn-border: #374151;
+  --btn-hover: #282f3f;
+  --btn-primary-bg: #2563eb;
+  --btn-primary-border: #3b82f6;
+  --btn-primary-hover: #1d4ed8;
+  --btn-primary-text: #ffffff;
+  --focus-ring: #93c5fd;
+  --error: #f87171;
+  --error-border: #7f1d1d;
+  --tick-border: #4b5563;
+  --tick-checked-border: #22c55e;
+  --tick-checked-bg: #16a34a;
+  --tier-colon: #ffffff;
+  --tier-0: #22c55e;
+  --tier-1: #a3e635;
+  --tier-low: #facc15;
+  --tier-std: #fb923c;
+  --tier-heavy: #f87171;
+  --tier-invalid: #9ca3af;
+  --logo-v: #f8fafc;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --surface-2: #f1f5f9;
+  --surface-hover: #e2e8f0;
+  --surface-selected: #dbeafe;
+  --surface-selected-green: #dcfce7;
+  --surface-selected-green-hover: #bbf7d0;
+  --border: #cbd5e1;
+  --border-strong: #64748b;
+  --text: #0f172a;
+  --text-strong: #020617;
+  --text-soft: #1e293b;
+  --muted: #475569;
+  --accent: #0f172a;
+  --link: #1d4ed8;
+  --btn-bg: #e2e8f0;
+  --btn-border: #94a3b8;
+  --btn-hover: #cbd5e1;
+  --btn-primary-bg: #1d4ed8;
+  --btn-primary-border: #1e40af;
+  --btn-primary-hover: #1e3a8a;
+  --btn-primary-text: #ffffff;
+  --focus-ring: #1d4ed8;
+  --error: #b91c1c;
+  --error-border: #dc2626;
+  --tick-border: #64748b;
+  --tick-checked-border: #15803d;
+  --tick-checked-bg: #15803d;
+  --tier-colon: #0f172a;
+  --tier-0: #15803d;
+  --tier-1: #4d7c0f;
+  --tier-low: #a16207;
+  --tier-std: #c2410c;
+  --tier-heavy: #b91c1c;
+  --tier-invalid: #475569;
+  --logo-v: #0f172a;
+}
+
+:root[data-theme='high-contrast'] {
+  color-scheme: dark;
+  --bg: #000000;
+  --surface: #0a0a0a;
+  --surface-2: #000000;
+  --surface-hover: #1a1a1a;
+  --surface-selected: #001f4d;
+  --surface-selected-green: #003314;
+  --surface-selected-green-hover: #004d1f;
+  --border: #a3a3a3;
+  --border-strong: #ffffff;
+  --text: #ffffff;
+  --text-strong: #ffffff;
+  --text-soft: #f5f5f5;
+  --muted: #e5e5e5;
+  --accent: #ffffff;
+  --link: #fde047;
+  --btn-bg: #171717;
+  --btn-border: #ffffff;
+  --btn-hover: #262626;
+  --btn-primary-bg: #fde047;
+  --btn-primary-border: #ffffff;
+  --btn-primary-hover: #facc15;
+  --btn-primary-text: #000000;
+  --focus-ring: #fde047;
+  --error: #ff8080;
+  --error-border: #ff8080;
+  --tick-border: #ffffff;
+  --tick-checked-border: #4ade80;
+  --tick-checked-bg: #16a34a;
+  --tier-colon: #ffffff;
+  --tier-0: #4ade80;
+  --tier-1: #bef264;
+  --tier-low: #fde047;
+  --tier-std: #fdba74;
+  --tier-heavy: #fca5a5;
+  --tier-invalid: #e5e5e5;
+  --logo-v: #ffffff;
+}
+
+:root {
+  --font-sans: 'Geist Variable', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'Geist Mono Variable', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+}
+
+:root[data-font='hyperlegible'] {
+  --font-sans: 'Atkinson Hyperlegible', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+:root[data-scale='100'] {
+  font-size: 16px;
+}
+
+:root[data-scale='115'] {
+  font-size: 18.4px;
+}
+
+:root[data-scale='130'] {
+  font-size: 20.8px;
 }
 
 *,
@@ -21,8 +152,13 @@ body {
   padding: 0;
   background-color: var(--bg);
   color: var(--text);
-  font-family: 'Geist Variable', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-family: var(--font-sans);
   line-height: 1.6;
+}
+
+:root[data-font='hyperlegible'] body {
+  letter-spacing: 0.012em;
+  line-height: 1.7;
 }
 
 a {
@@ -34,9 +170,48 @@ a:hover {
   text-decoration: underline;
 }
 
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
 code {
-  font-family: 'Geist Mono Variable', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+  font-family: var(--font-mono);
   font-size: 0.9em;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0.5rem;
+  z-index: 100;
+  padding: 0.55rem 1rem;
+  background-color: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+  border: 2px solid var(--focus-ring);
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  left: 0.75rem;
 }
 
 .card {
@@ -52,25 +227,26 @@ code {
 
 .btn {
   display: inline-block;
-  background-color: #1f2430;
+  background-color: var(--btn-bg);
   color: var(--text);
-  border: 1px solid #374151;
+  border: 1px solid var(--btn-border);
   border-radius: 6px;
   padding: 0.55rem 1rem;
   font-size: 0.95rem;
   font-weight: 500;
+  font-family: inherit;
   cursor: pointer;
   text-decoration: none;
 }
 
-.btn:hover {
-  background-color: #282f3f;
+.btn:hover:not(:disabled) {
+  background-color: var(--btn-hover);
   text-decoration: none;
 }
 
 .input,
 .select {
-  background-color: #111318;
+  background-color: var(--surface-2);
   color: var(--text);
   border: 1px solid var(--border);
   border-radius: 6px;
@@ -81,7 +257,7 @@ code {
 
 .input:focus,
 .select:focus {
-  outline: 2px solid #4b5563;
+  outline: 2px solid var(--focus-ring);
   outline-offset: 1px;
 }
 

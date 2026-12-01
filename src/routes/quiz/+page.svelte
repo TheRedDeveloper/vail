@@ -1,11 +1,19 @@
 <script lang="ts">
-  import { onMount } from 'svelte';
+  import { onMount, tick } from 'svelte';
   import { resolve } from '$app/paths';
   import { mdiCheck, mdiClose } from '@mdi/js';
   import VailTag from '#lib/components/VailTag.svelte';
+  import { i18n } from '#lib/i18n/index.svelte';
   import { getLanguageOptions } from '#lib/languages';
   import { sanitizeCustomCategory } from '#lib/sanitize';
-  import { describePillar, INPUT_DEVICES, TIER_INFO, type Tier } from '#lib/vail';
+  import {
+    describePillar,
+    getDeviceName,
+    getLocalizedCategory,
+    getTierLabel,
+    INPUT_DEVICES,
+    type Tier
+  } from '#lib/vail';
 
   type CategoryChoice = 'g' | 's' | 't' | 'o';
   type StepId =
@@ -26,12 +34,11 @@
   const STORAGE_KEY = 'vail-quiz-state-v1';
   const ALL_TIERS: Tier[] = ['0', '1', '-', '', '!'];
   const INPUT_TIERS: Tier[] = ['-', '', '!'];
-  const DEVICE_ENTRIES = Object.entries(INPUT_DEVICES);
-  const LANGUAGE_OPTIONS = getLanguageOptions();
-  const LANGUAGE_BY_CODE = new Map(LANGUAGE_OPTIONS.map((l) => [l.code, l.name]));
+  const DEVICE_CODES = Object.keys(INPUT_DEVICES);
 
   let hydrated = $state(false);
   let stepIndex = $state(0);
+  let stepHeading = $state<HTMLHeadingElement | null>(null);
 
   // Answers
   let categoryChoice = $state<CategoryChoice | null>(null);
@@ -56,6 +63,9 @@
   let origin = $state('');
   let copiedKey = $state<string | null>(null);
 
+  const languageOptions = $derived(getLanguageOptions(i18n.locale));
+  const languageByCode = $derived(new Map(languageOptions.map((l) => [l.code, l.name])));
+
   const customSanitized = $derived(sanitizeCustomCategory(customCategory));
   const customTrimmed = $derived(customCategory.trim());
   const isCustomValid = $derived(customTrimmed.length > 0 && !customSanitized.wasRejected);
@@ -66,6 +76,11 @@
     if (categoryChoice === 't') return 'thing';
     if (categoryChoice === 'o' && isCustomValid) return customSanitized.label;
     return 'thing';
+  });
+
+  const localizedCategory = $derived.by(() => {
+    void i18n.locale;
+    return getLocalizedCategory(categoryLabel);
   });
 
   const parsedLangCount = $derived.by(() => {
@@ -97,7 +112,8 @@
     return list;
   });
 
-  const currentStep = $derived(steps[Math.min(stepIndex, steps.length - 1)]);
+  const currentStepIndex = $derived(Math.min(stepIndex, steps.length - 1));
+  const currentStep = $derived(steps[currentStepIndex]);
   const isLastQuestion = $derived(steps[stepIndex + 1] === 'result');
 
   const activeLangCount = $derived(
@@ -112,16 +128,16 @@
     if (isLangLimitReached) {
       return selectedLangs.map((code) => ({
         code,
-        name: LANGUAGE_BY_CODE.get(code) ?? code.toUpperCase()
+        name: languageByCode.get(code) ?? code.toUpperCase()
       }));
     }
 
     const q = langSearch.trim().toLowerCase();
     const matches = q
-      ? LANGUAGE_OPTIONS.filter(
+      ? languageOptions.filter(
           (lang) => lang.name.toLowerCase().includes(q) || lang.code.toLowerCase().includes(q)
         )
-      : LANGUAGE_OPTIONS;
+      : languageOptions;
 
     const ticked = new Set(selectedLangs);
     const tickedRows = matches.filter((lang) => ticked.has(lang.code));
@@ -200,11 +216,20 @@
     '!': '#f87171'
   };
 
+  const TIER_CLASS: Record<Tier, string> = {
+    '0': 'tier-0',
+    '1': 'tier-1',
+    '-': 'tier-low',
+    '': 'tier-std',
+    '!': 'tier-heavy'
+  };
+
   const explainerUrl = $derived(origin ? `${origin}${explainerPath}` : explainerPath);
   const inputMethodsPreview = $derived.by(() => {
+    void i18n.locale;
     const groups = inputMethods
       .filter((m) => m.length > 0)
-      .map((m) => m.map((code) => INPUT_DEVICES[code]?.name ?? code).join(' + '));
+      .map((m) => m.map((code) => getDeviceName(code)).join(' + '));
     return groups.join(', ');
   });
   const markdownSnippet = $derived(`[${generatedTag}](${explainerUrl})`);
@@ -268,7 +293,7 @@
         }
         if (
           Array.isArray(saved.selectedLangs) &&
-          saved.selectedLangs.every((v) => typeof v === 'string' && LANGUAGE_BY_CODE.has(v))
+          saved.selectedLangs.every((v) => typeof v === 'string' && languageByCode.has(v))
         ) {
           selectedLangs = [...new Set(saved.selectedLangs)];
         }
@@ -317,20 +342,27 @@
     }
   });
 
-  function nextStep() {
+  async function focusStepHeading() {
+    await tick();
+    stepHeading?.focus();
+  }
+
+  async function nextStep() {
     if (!canContinue) return;
     if (stepIndex < steps.length - 1) {
       stepIndex += 1;
+      await focusStepHeading();
     }
   }
 
-  function prevStep() {
+  async function prevStep() {
     if (stepIndex > 0) {
       stepIndex -= 1;
+      await focusStepHeading();
     }
   }
 
-  function resetQuiz() {
+  async function resetQuiz() {
     stepIndex = 0;
     categoryChoice = null;
     customCategory = '';
@@ -352,6 +384,7 @@
     } catch {
       // ignore
     }
+    await focusStepHeading();
   }
 
   function selectLTier(tier: Tier) {
@@ -411,55 +444,69 @@
   }
 
   function tierDescription(code: 'V' | 'A' | 'I' | 'L', tier: Tier): string {
-    return describePillar({ raw: '', code, tier, assisted: false, valid: true }, categoryLabel)
-      .demandText;
+    void i18n.locale;
+    return describePillar(
+      { raw: '', code, tier, assisted: false, valid: true },
+      categoryLabel,
+      categoryChoice ?? 't'
+    ).demandText;
   }
 </script>
 
 <svelte:head>
-  <title>Create a VAIL Tag - VAIL</title>
+  <title>{i18n.t('quiz-title')}</title>
 </svelte:head>
 
 <div class="quiz-page">
+  <p class="sr-only" aria-live="polite">
+    {i18n.t('quiz-step-status', { current: currentStepIndex + 1, total: steps.length })}
+  </p>
+
   {#if currentStep === 'category'}
     <section class="quiz-step">
-      <h1>What is it that we are talking about?</h1>
-      <div class="category-grid">
+      <h1 id="step-heading" bind:this={stepHeading} tabindex="-1">{i18n.t('quiz-cat-heading')}</h1>
+      <div class="category-grid" role="radiogroup" aria-labelledby="step-heading">
         <button
           type="button"
           class="option-btn"
           class:selected={categoryChoice === 'g'}
+          role="radio"
+          aria-checked={categoryChoice === 'g'}
           onclick={() => (categoryChoice = 'g')}
         >
-          <strong>Game</strong>
-          <span class="muted">Video game or interactive game</span>
+          <strong>{i18n.t('quiz-cat-game')}</strong>
+          <span class="muted">{i18n.t('quiz-cat-game-desc')}</span>
         </button>
         <button
           type="button"
           class="option-btn"
           class:selected={categoryChoice === 's'}
+          role="radio"
+          aria-checked={categoryChoice === 's'}
           onclick={() => (categoryChoice = 's')}
         >
-          <strong>Software</strong>
-          <span class="muted">App, tool, or web service</span>
+          <strong>{i18n.t('quiz-cat-software')}</strong>
+          <span class="muted">{i18n.t('quiz-cat-software-desc')}</span>
         </button>
         <button
           type="button"
           class="option-btn"
           class:selected={categoryChoice === 't'}
+          role="radio"
+          aria-checked={categoryChoice === 't'}
           onclick={() => (categoryChoice = 't')}
         >
-          <strong>Thing</strong>
-          <span class="muted">General interactive object or media</span>
+          <strong>{i18n.t('quiz-cat-thing')}</strong>
+          <span class="muted">{i18n.t('quiz-cat-thing-desc')}</span>
         </button>
         <label class="option-btn custom-option" class:selected={categoryChoice === 'o'} for="custom-cat-input">
-          <strong>Other</strong>
+          <strong>{i18n.t('quiz-cat-other')}</strong>
           <input
             id="custom-cat-input"
             class="input custom-input"
             type="text"
             maxlength="40"
-            placeholder="e.g. board game, kiosk"
+            placeholder={i18n.t('quiz-cat-other-placeholder')}
             bind:value={customCategory}
             onfocus={() => (categoryChoice = 'o')}
             oninput={() => (categoryChoice = 'o')}
@@ -468,27 +515,27 @@
       </div>
 
       {#if categoryChoice === 'o' && customTrimmed.length > 0 && customSanitized.wasRejected}
-        <p class="error-text">
-          Please enter plain words (letters, numbers, spaces), up to 40 characters, without symbols
-          or blocked words.
-        </p>
+        <p class="error-text" role="alert">{i18n.t('quiz-cat-other-error')}</p>
       {/if}
     </section>
   {:else if currentStep === 'v-tier'}
     <section class="quiz-step">
-      <h1>How much vision does this {categoryLabel} require?</h1>
-      <div class="tier-options">
+      <h1 id="step-heading" bind:this={stepHeading} tabindex="-1">
+        {i18n.t('quiz-v-tier-heading', { category: localizedCategory, categoryType: categoryChoice ?? 't' })}
+      </h1>
+      <div class="tier-options" role="radiogroup" aria-labelledby="step-heading">
         {#each ALL_TIERS as tier}
-          {@const info = TIER_INFO[tier]}
           <button
             type="button"
             class="tier-option"
             class:selected={vTier === tier}
+            role="radio"
+            aria-checked={vTier === tier}
             onclick={() => (vTier = tier)}
           >
-            <span class="tier-badge {info.colorClass}">{tier === '' ? '∅' : tier}</span>
+            <span class="tier-badge {TIER_CLASS[tier]}" aria-hidden="true">{tier === '' ? '∅' : tier}</span>
             <div>
-              <strong>{info.label}</strong>
+              <strong>{getTierLabel(tier)}</strong>
               <p class="muted">{tierDescription('V', tier)}</p>
             </div>
           </button>
@@ -497,43 +544,52 @@
     </section>
   {:else if currentStep === 'v-assisted'}
     <section class="quiz-step">
-      <h1>Does this {categoryLabel} include visual accommodations?</h1>
-      <div class="yesno-grid">
+      <h1 id="step-heading" bind:this={stepHeading} tabindex="-1">
+        {i18n.t('quiz-v-assisted-heading', { category: localizedCategory, categoryType: categoryChoice ?? 't' })}
+      </h1>
+      <div class="yesno-grid" role="radiogroup" aria-labelledby="step-heading">
         <button
           type="button"
           class="option-btn"
           class:selected={vAssisted === true}
+          role="radio"
+          aria-checked={vAssisted === true}
           onclick={() => (vAssisted = true)}
         >
-          <strong>Yes</strong>
-          <span class="muted">Colorblind palettes, scalable UI, high contrast, or menu narration</span>
+          <strong>{i18n.t('quiz-yes')}</strong>
+          <span class="muted">{i18n.t('quiz-v-assisted-yes-desc')}</span>
         </button>
         <button
           type="button"
           class="option-btn"
           class:selected={vAssisted === false}
+          role="radio"
+          aria-checked={vAssisted === false}
           onclick={() => (vAssisted = false)}
         >
-          <strong>No</strong>
-          <span class="muted">No built-in visual accommodations</span>
+          <strong>{i18n.t('quiz-no')}</strong>
+          <span class="muted">{i18n.t('quiz-v-assisted-no-desc')}</span>
         </button>
       </div>
     </section>
   {:else if currentStep === 'a-tier'}
     <section class="quiz-step">
-      <h1>How much audio/hearing does this {categoryLabel} require?</h1>
-      <div class="tier-options">
+      <h1 id="step-heading" bind:this={stepHeading} tabindex="-1">
+        {i18n.t('quiz-a-tier-heading', { category: localizedCategory, categoryType: categoryChoice ?? 't' })}
+      </h1>
+      <div class="tier-options" role="radiogroup" aria-labelledby="step-heading">
         {#each ALL_TIERS as tier}
-          {@const info = TIER_INFO[tier]}
           <button
             type="button"
             class="tier-option"
             class:selected={aTier === tier}
+            role="radio"
+            aria-checked={aTier === tier}
             onclick={() => (aTier = tier)}
           >
-            <span class="tier-badge {info.colorClass}">{tier === '' ? '∅' : tier}</span>
+            <span class="tier-badge {TIER_CLASS[tier]}" aria-hidden="true">{tier === '' ? '∅' : tier}</span>
             <div>
-              <strong>{info.label}</strong>
+              <strong>{getTierLabel(tier)}</strong>
               <p class="muted">{tierDescription('A', tier)}</p>
             </div>
           </button>
@@ -542,44 +598,53 @@
     </section>
   {:else if currentStep === 'a-assisted'}
     <section class="quiz-step">
-      <h1>Does this {categoryLabel} include audio accommodations?</h1>
-      <div class="yesno-grid">
+      <h1 id="step-heading" bind:this={stepHeading} tabindex="-1">
+        {i18n.t('quiz-a-assisted-heading', { category: localizedCategory, categoryType: categoryChoice ?? 't' })}
+      </h1>
+      <div class="yesno-grid" role="radiogroup" aria-labelledby="step-heading">
         <button
           type="button"
           class="option-btn"
           class:selected={aAssisted === true}
+          role="radio"
+          aria-checked={aAssisted === true}
           onclick={() => (aAssisted = true)}
         >
-          <strong>Yes</strong>
-          <span class="muted">Captions, visual sound radars, or separate volume sliders</span>
+          <strong>{i18n.t('quiz-yes')}</strong>
+          <span class="muted">{i18n.t('quiz-a-assisted-yes-desc')}</span>
         </button>
         <button
           type="button"
           class="option-btn"
           class:selected={aAssisted === false}
+          role="radio"
+          aria-checked={aAssisted === false}
           onclick={() => (aAssisted = false)}
         >
-          <strong>No</strong>
-          <span class="muted">No built-in audio accommodations</span>
+          <strong>{i18n.t('quiz-no')}</strong>
+          <span class="muted">{i18n.t('quiz-a-assisted-no-desc')}</span>
         </button>
       </div>
     </section>
   {:else if currentStep === 'i-tier'}
     <section class="quiz-step">
-      <h1>What is the motor &amp; pacing demand for this {categoryLabel}?</h1>
-      <p class="muted">Input is always required, so <code>0</code> and <code>1</code> do not apply.</p>
-      <div class="tier-options">
+      <h1 id="step-heading" bind:this={stepHeading} tabindex="-1">
+        {i18n.t('quiz-i-tier-heading', { category: localizedCategory, categoryType: categoryChoice ?? 't' })}
+      </h1>
+      <p class="muted">{i18n.t('quiz-i-tier-note')}</p>
+      <div class="tier-options" role="radiogroup" aria-labelledby="step-heading">
         {#each INPUT_TIERS as tier}
-          {@const info = TIER_INFO[tier]}
           <button
             type="button"
             class="tier-option"
             class:selected={iTier === tier}
+            role="radio"
+            aria-checked={iTier === tier}
             onclick={() => (iTier = tier)}
           >
-            <span class="tier-badge {info.colorClass}">{tier === '' ? '∅' : tier}</span>
+            <span class="tier-badge {TIER_CLASS[tier]}" aria-hidden="true">{tier === '' ? '∅' : tier}</span>
             <div>
-              <strong>{info.label}</strong>
+              <strong>{getTierLabel(tier)}</strong>
               <p class="muted">{tierDescription('I', tier)}</p>
             </div>
           </button>
@@ -588,46 +653,53 @@
     </section>
   {:else if currentStep === 'i-assisted'}
     <section class="quiz-step">
-      <h1>Does this {categoryLabel} include input accommodations?</h1>
-      <div class="yesno-grid">
+      <h1 id="step-heading" bind:this={stepHeading} tabindex="-1">
+        {i18n.t('quiz-i-assisted-heading', { category: localizedCategory, categoryType: categoryChoice ?? 't' })}
+      </h1>
+      <div class="yesno-grid" role="radiogroup" aria-labelledby="step-heading">
         <button
           type="button"
           class="option-btn"
           class:selected={iAssisted === true}
+          role="radio"
+          aria-checked={iAssisted === true}
           onclick={() => (iAssisted = true)}
         >
-          <strong>Yes</strong>
-          <span class="muted">Remappable controls, toggle-to-hold, speed sliders, or assist modes</span>
+          <strong>{i18n.t('quiz-yes')}</strong>
+          <span class="muted">{i18n.t('quiz-i-assisted-yes-desc')}</span>
         </button>
         <button
           type="button"
           class="option-btn"
           class:selected={iAssisted === false}
+          role="radio"
+          aria-checked={iAssisted === false}
           onclick={() => (iAssisted = false)}
         >
-          <strong>No</strong>
-          <span class="muted">No built-in input accommodations</span>
+          <strong>{i18n.t('quiz-no')}</strong>
+          <span class="muted">{i18n.t('quiz-i-assisted-no-desc')}</span>
         </button>
       </div>
     </section>
   {:else if currentStep === 'i-methods'}
     <section class="quiz-step">
-      <h1>Which input methods are supported?</h1>
-      <p class="muted">{inputMethodsPreview || 'e.g. Mouse + Keyboard, Touch'}</p>
+      <h1 id="step-heading" bind:this={stepHeading} tabindex="-1">{i18n.t('quiz-i-methods-heading')}</h1>
+      <p class="muted" aria-live="polite">{inputMethodsPreview || i18n.t('quiz-i-methods-placeholder')}</p>
 
       <div class="methods-stack">
         {#each inputMethods as method, mIdx}
-          <div class="method-card">
+          <div class="method-card" role="group" aria-label={i18n.t('quiz-i-methods-group', { index: mIdx + 1 })}>
             <div class="device-picker">
-              {#each DEVICE_ENTRIES as [code, info]}
+              {#each DEVICE_CODES as code}
                 {@const active = method.includes(code)}
                 <button
                   type="button"
                   class="device-chip"
                   class:active
+                  aria-pressed={active}
                   onclick={() => toggleDevice(mIdx, code)}
                 >
-                  <span>{info.name}</span>
+                  <span>{getDeviceName(code)}</span>
                 </button>
               {/each}
             </div>
@@ -635,8 +707,8 @@
               <button
                 type="button"
                 class="btn btn-icon"
-                aria-label="Remove input option"
-                title="Remove"
+                aria-label={i18n.t('quiz-i-methods-remove')}
+                title={i18n.t('quiz-i-methods-remove')}
                 onclick={() => removeInputMethod(mIdx)}
               >
                 <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
@@ -650,25 +722,28 @@
 
       <div>
         <button type="button" class="btn" onclick={addInputMethod}>
-          + Add another input option
+          {i18n.t('quiz-i-methods-add')}
         </button>
       </div>
     </section>
   {:else if currentStep === 'l-tier'}
     <section class="quiz-step">
-      <h1>How much reading/language does this {categoryLabel} require?</h1>
-      <div class="tier-options">
+      <h1 id="step-heading" bind:this={stepHeading} tabindex="-1">
+        {i18n.t('quiz-l-tier-heading', { category: localizedCategory, categoryType: categoryChoice ?? 't' })}
+      </h1>
+      <div class="tier-options" role="radiogroup" aria-labelledby="step-heading">
         {#each ALL_TIERS as tier}
-          {@const info = TIER_INFO[tier]}
           <button
             type="button"
             class="tier-option"
             class:selected={lTier === tier}
+            role="radio"
+            aria-checked={lTier === tier}
             onclick={() => selectLTier(tier)}
           >
-            <span class="tier-badge {info.colorClass}">{tier === '' ? '∅' : tier}</span>
+            <span class="tier-badge {TIER_CLASS[tier]}" aria-hidden="true">{tier === '' ? '∅' : tier}</span>
             <div>
-              <strong>{info.label}</strong>
+              <strong>{getTierLabel(tier)}</strong>
               <p class="muted">{tierDescription('L', tier)}</p>
             </div>
           </button>
@@ -677,31 +752,39 @@
     </section>
   {:else if currentStep === 'l-assisted'}
     <section class="quiz-step">
-      <h1>Does this {categoryLabel} include language accommodations?</h1>
-      <div class="yesno-grid">
+      <h1 id="step-heading" bind:this={stepHeading} tabindex="-1">
+        {i18n.t('quiz-l-assisted-heading', { category: localizedCategory, categoryType: categoryChoice ?? 't' })}
+      </h1>
+      <div class="yesno-grid" role="radiogroup" aria-labelledby="step-heading">
         <button
           type="button"
           class="option-btn"
           class:selected={lAssisted === true}
+          role="radio"
+          aria-checked={lAssisted === true}
           onclick={() => (lAssisted = true)}
         >
-          <strong>Yes</strong>
-          <span class="muted">Dyslexia-friendly fonts, plain-language modes, or term glossaries</span>
+          <strong>{i18n.t('quiz-yes')}</strong>
+          <span class="muted">{i18n.t('quiz-l-assisted-yes-desc')}</span>
         </button>
         <button
           type="button"
           class="option-btn"
           class:selected={lAssisted === false}
+          role="radio"
+          aria-checked={lAssisted === false}
           onclick={() => (lAssisted = false)}
         >
-          <strong>No</strong>
-          <span class="muted">No built-in language accommodations</span>
+          <strong>{i18n.t('quiz-no')}</strong>
+          <span class="muted">{i18n.t('quiz-l-assisted-no-desc')}</span>
         </button>
       </div>
     </section>
   {:else if currentStep === 'l-count'}
     <section class="quiz-step">
-      <h1>How many languages does this {categoryLabel} support?</h1>
+      <h1 id="step-heading" bind:this={stepHeading} tabindex="-1">
+        {i18n.t('quiz-l-count-heading', { category: localizedCategory, categoryType: categoryChoice ?? 't' })}
+      </h1>
       <div class="lang-count-row">
         <input
           class="input lang-count-input"
@@ -710,20 +793,23 @@
           step="1"
           bind:value={langCountInput}
           oninput={handleLangCountInput}
-          aria-label="Number of supported languages"
+          aria-label={i18n.t('quiz-l-count-aria')}
         />
         {#if parsedLangCount === null}
-          <span class="error-text">Enter a whole number of 1 or more.</span>
+          <span class="error-text" role="alert">{i18n.t('quiz-l-count-error')}</span>
         {:else if parsedLangCount >= 4}
-          <span class="muted">Written as <code>({parsedLangCount})</code>.</span>
+          <span class="muted">{i18n.t('quiz-l-count-note', { count: parsedLangCount })}</span>
         {/if}
       </div>
     </section>
   {:else if currentStep === 'l-codes'}
     <section class="quiz-step">
-      <h1>
-        Which ISO 639-1 language {activeLangCount === 1 ? 'code' : 'codes'} does this {categoryLabel}
-        support?
+      <h1 id="step-heading" bind:this={stepHeading} tabindex="-1">
+        {i18n.t('quiz-l-codes-heading', {
+          count: activeLangCount,
+          category: localizedCategory,
+          categoryType: categoryChoice ?? 't'
+        })}
       </h1>
 
       <div class="lang-picker">
@@ -731,13 +817,13 @@
           <input
             class="input lang-search-input"
             type="search"
-            placeholder="Search languages (e.g. English, ja, Spanish)"
+            placeholder={i18n.t('quiz-l-search-placeholder')}
             bind:value={langSearch}
             disabled={isLangLimitReached}
-            aria-label="Search languages"
+            aria-label={i18n.t('quiz-l-search-aria')}
           />
-          <span class="muted lang-selected-count">
-            {selectedLangs.length} / {activeLangCount} selected
+          <span class="muted lang-selected-count" aria-live="polite">
+            {i18n.t('quiz-l-selected-count', { selected: selectedLangs.length, total: activeLangCount })}
           </span>
         </div>
 
@@ -765,29 +851,29 @@
             </button>
           {/each}
           {#if displayedLanguages.length === 0}
-            <p class="muted empty-lang">No languages match "{langSearch}".</p>
+            <p class="muted empty-lang">{i18n.t('quiz-l-empty', { query: langSearch })}</p>
           {/if}
         </div>
       </div>
     </section>
   {:else if currentStep === 'result'}
     <section class="quiz-step">
-      <h1>Your VAIL tag is ready</h1>
+      <h1 id="step-heading" bind:this={stepHeading} tabindex="-1">{i18n.t('quiz-result-heading')}</h1>
       <div class="result-tag-row">
         <VailTag tag={generatedTag} size="lg" />
-        <a class="btn" href={explainerPath}>Open in Explainer</a>
+        <a class="btn" href={explainerPath}>{i18n.t('quiz-open-explainer')}</a>
       </div>
 
       <div class="snippets">
         <div class="snippet-block">
           <div class="snippet-header">
-            <strong>Markdown</strong>
+            <strong>{i18n.t('quiz-snippet-md')}</strong>
             <button
               type="button"
               class="btn btn-sm"
               onclick={() => copyText('md', markdownSnippet)}
             >
-              {copiedKey === 'md' ? 'Copied!' : 'Copy'}
+              {copiedKey === 'md' ? i18n.t('quiz-copied') : i18n.t('quiz-copy')}
             </button>
           </div>
           <pre class="snippet-code"><code>{markdownSnippet}</code></pre>
@@ -795,13 +881,13 @@
 
         <div class="snippet-block">
           <div class="snippet-header">
-            <strong>HTML</strong>
+            <strong>{i18n.t('quiz-snippet-html')}</strong>
             <button
               type="button"
               class="btn btn-sm"
               onclick={() => copyText('html', htmlSnippet)}
             >
-              {copiedKey === 'html' ? 'Copied!' : 'Copy'}
+              {copiedKey === 'html' ? i18n.t('quiz-copied') : i18n.t('quiz-copy')}
             </button>
           </div>
           <pre class="snippet-code"><code>{htmlSnippet}</code></pre>
@@ -809,13 +895,13 @@
 
         <div class="snippet-block">
           <div class="snippet-header">
-            <strong>Explainer Link</strong>
+            <strong>{i18n.t('quiz-snippet-url')}</strong>
             <button
               type="button"
               class="btn btn-sm"
               onclick={() => copyText('url', explainerUrl)}
             >
-              {copiedKey === 'url' ? 'Copied!' : 'Copy'}
+              {copiedKey === 'url' ? i18n.t('quiz-copied') : i18n.t('quiz-copy')}
             </button>
           </div>
           <pre class="snippet-code"><code>{explainerUrl}</code></pre>
@@ -823,13 +909,13 @@
 
         <div class="snippet-block">
           <div class="snippet-header">
-            <strong>Plain Tag</strong>
+            <strong>{i18n.t('quiz-snippet-tag')}</strong>
             <button
               type="button"
               class="btn btn-sm"
               onclick={() => copyText('tag', generatedTag)}
             >
-              {copiedKey === 'tag' ? 'Copied!' : 'Copy'}
+              {copiedKey === 'tag' ? i18n.t('quiz-copied') : i18n.t('quiz-copy')}
             </button>
           </div>
           <pre class="snippet-code"><code>{generatedTag}</code></pre>
@@ -841,10 +927,10 @@
   <div class="quiz-nav">
     <div class="quiz-nav-left">
       {#if stepIndex > 0}
-        <button type="button" class="btn" onclick={prevStep}>Back</button>
+        <button type="button" class="btn" onclick={prevStep}>{i18n.t('quiz-back')}</button>
       {/if}
       {#if currentStep === 'result'}
-        <button type="button" class="btn" onclick={resetQuiz}>Start Over</button>
+        <button type="button" class="btn" onclick={resetQuiz}>{i18n.t('quiz-start-over')}</button>
       {/if}
     </div>
     {#if currentStep !== 'result'}
@@ -854,7 +940,7 @@
         disabled={!canContinue}
         onclick={nextStep}
       >
-        {isLastQuestion ? 'Finish' : 'Continue'}
+        {isLastQuestion ? i18n.t('quiz-finish') : i18n.t('quiz-continue')}
       </button>
     {/if}
   </div>
@@ -878,6 +964,10 @@
   .quiz-step h1 {
     margin: 0;
     font-size: 1.35rem;
+  }
+
+  .quiz-step h1:focus {
+    outline: none;
   }
 
   .quiz-step > p {
@@ -910,7 +1000,7 @@
     align-items: flex-start;
     gap: 0.35rem;
     text-align: left;
-    background-color: #111318;
+    background-color: var(--surface-2);
     color: var(--text);
     border: 1px solid var(--border);
     border-radius: 6px;
@@ -922,14 +1012,14 @@
 
   .option-btn:hover,
   .tier-option:hover {
-    border-color: #4b5563;
-    background-color: #181c24;
+    border-color: var(--border-strong);
+    background-color: var(--surface-hover);
   }
 
   .option-btn.selected,
   .tier-option.selected {
     border-color: var(--link);
-    background-color: #182132;
+    background-color: var(--surface-selected);
   }
 
   .option-btn span,
@@ -961,7 +1051,7 @@
   }
 
   .tier-badge {
-    font-family: 'Geist Mono Variable', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-family: var(--font-mono);
     font-weight: 700;
     font-size: 1.2rem;
     width: 2rem;
@@ -970,28 +1060,28 @@
   }
 
   .tier-0 {
-    color: #22c55e;
+    color: var(--tier-0);
   }
 
   .tier-1 {
-    color: #a3e635;
+    color: var(--tier-1);
   }
 
   .tier-low {
-    color: #facc15;
+    color: var(--tier-low);
   }
 
   .tier-std {
-    color: #fb923c;
+    color: var(--tier-std);
   }
 
   .tier-heavy {
-    color: #f87171;
+    color: var(--tier-heavy);
   }
 
   .error-text {
     margin: 0;
-    color: #f87171;
+    color: var(--error);
     font-size: 0.88rem;
   }
 
@@ -1002,7 +1092,7 @@
   }
 
   .method-card {
-    background-color: #111318;
+    background-color: var(--surface-2);
     border: 1px solid var(--border);
     border-radius: 6px;
     padding: 0.85rem;
@@ -1044,12 +1134,12 @@
   }
 
   .device-chip:hover {
-    border-color: #4b5563;
+    border-color: var(--border-strong);
   }
 
   .device-chip.active {
     border-color: var(--link);
-    background-color: #182132;
+    background-color: var(--surface-selected);
   }
 
   .lang-count-row {
@@ -1096,7 +1186,7 @@
     overflow-y: auto;
     border: 1px solid var(--border);
     border-radius: 6px;
-    background-color: #111318;
+    background-color: var(--surface-2);
     display: flex;
     flex-direction: column;
   }
@@ -1120,15 +1210,15 @@
   }
 
   .lang-row:hover {
-    background-color: #181c24;
+    background-color: var(--surface-hover);
   }
 
   .lang-row.selected {
-    background-color: #143322;
+    background-color: var(--surface-selected-green);
   }
 
   .lang-row.selected:hover {
-    background-color: #19402b;
+    background-color: var(--surface-selected-green-hover);
   }
 
   .lang-row-main {
@@ -1141,8 +1231,8 @@
     width: 1.15rem;
     height: 1.15rem;
     border-radius: 4px;
-    border: 1px solid #4b5563;
-    background-color: #0d0f12;
+    border: 1px solid var(--tick-border);
+    background-color: var(--bg);
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -1150,8 +1240,8 @@
   }
 
   .lang-tick.checked {
-    border-color: #22c55e;
-    background-color: #16a34a;
+    border-color: var(--tick-checked-border);
+    background-color: var(--tick-checked-bg);
     color: #ffffff;
   }
 
@@ -1174,7 +1264,7 @@
   }
 
   .snippet-block {
-    background-color: #111318;
+    background-color: var(--surface-2);
     border: 1px solid var(--border);
     border-radius: 6px;
     padding: 0.75rem 0.9rem;
@@ -1195,7 +1285,7 @@
     margin: 0;
     overflow-x: auto;
     font-size: 0.86rem;
-    color: #d1d5db;
+    color: var(--text-soft);
   }
 
   .quiz-nav {
@@ -1216,13 +1306,13 @@
   }
 
   .btn-primary {
-    background-color: #2563eb;
-    border-color: #3b82f6;
-    color: #ffffff;
+    background-color: var(--btn-primary-bg);
+    border-color: var(--btn-primary-border);
+    color: var(--btn-primary-text);
   }
 
   .btn-primary:hover:not(:disabled) {
-    background-color: #1d4ed8;
+    background-color: var(--btn-primary-hover);
   }
 
   .btn:disabled {

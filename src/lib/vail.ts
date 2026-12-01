@@ -1,3 +1,5 @@
+import { i18n } from '#lib/i18n/index.svelte';
+
 export type Tier = '0' | '1' | '-' | '' | '!';
 
 export interface PillarMeta {
@@ -90,11 +92,14 @@ export const ASSISTED_DESCRIPTIONS: Record<'V' | 'A' | 'I' | 'L', string> = {
   L: 'Includes language accommodations like dyslexia-friendly fonts or plain-language modes.'
 };
 
+let cachedDisplayLocale: string | null = null;
 let displayNames: Intl.DisplayNames | null = null;
 function getLanguageName(code: string): string {
   try {
-    if (!displayNames && typeof Intl !== 'undefined' && Intl.DisplayNames) {
-      displayNames = new Intl.DisplayNames(['en'], { type: 'language' });
+    const locale = i18n.locale;
+    if ((!displayNames || cachedDisplayLocale !== locale) && typeof Intl !== 'undefined' && Intl.DisplayNames) {
+      displayNames = new Intl.DisplayNames([locale], { type: 'language' });
+      cachedDisplayLocale = locale;
     }
     return displayNames?.of(code.toLowerCase()) ?? code.toUpperCase();
   } catch {
@@ -111,7 +116,7 @@ function parseTier(char: string | undefined): Tier | null {
 export function parseVailTag(input: string): ParsedVailTag {
   const trimmed = input.trim();
   if (!trimmed) {
-    return { raw: input, valid: false, pillars: [], error: 'Empty VAIL tag.' };
+    return { raw: input, valid: false, pillars: [], error: i18n.t('error-empty-tag') };
   }
 
   const parts = trimmed.split(':');
@@ -120,7 +125,7 @@ export function parseVailTag(input: string): ParsedVailTag {
       raw: trimmed,
       valid: false,
       pillars: [],
-      error: `Expected 4 colon-separated slots (V:A:I:L), found ${parts.length}.`
+      error: i18n.t('error-slot-count', { count: parts.length })
     };
   }
 
@@ -217,29 +222,45 @@ export function parseVailTag(input: string): ParsedVailTag {
     error: allValid
       ? undefined
       : hasInvalidInputTier
-        ? 'Input (I) cannot use tier 0 or 1; input is always required.'
-        : 'One or more slots do not match the VAIL syntax.'
+        ? i18n.t('error-invalid-input-tier')
+        : i18n.t('error-invalid-syntax')
   };
+}
+
+const DEVICE_KEY_MAP: Record<string, string> = {
+  m: 'device-m',
+  k: 'device-k',
+  t: 'device-t',
+  p: 'device-p',
+  g: 'device-g',
+  w: 'device-w-full',
+  n: 'device-n',
+  b: 'device-b',
+  c: 'device-c',
+  v: 'device-v',
+  s: 'device-s-full',
+  o: 'device-o-full'
+};
+
+export function getDeviceName(code: string): string {
+  const key = DEVICE_KEY_MAP[code];
+  return key ? i18n.t(key) : (INPUT_DEVICES[code]?.name ?? code);
 }
 
 export function formatInputGroups(groups: string[][]): string {
   return groups
-    .map((group) =>
-      group
-        .map((code) => INPUT_DEVICES[code]?.name ?? code)
-        .join(' + ')
-    )
-    .join(' or ');
+    .map((group) => group.map((code) => getDeviceName(code)).join(' + '))
+    .join(` ${i18n.t('extra-or')} `);
 }
 
 export function formatLanguageSummary(pillar: ParsedPillar): string | null {
-  if (pillar.tier === '0') return 'No written or spoken language.';
+  if (pillar.tier === '0') return i18n.t('extra-no-lang');
   if (pillar.langCount !== undefined) {
-    return `Supports ${pillar.langCount} languages.`;
+    return i18n.t('extra-lang-count', { count: pillar.langCount });
   }
   if (pillar.langCodes && pillar.langCodes.length > 0) {
     const names = pillar.langCodes.map((c) => `${getLanguageName(c)} (${c})`);
-    return `Supported language${names.length > 1 ? 's' : ''}: ${names.join(', ')}.`;
+    return i18n.t('extra-lang-list', { count: names.length, list: names.join(', ') });
   }
   return null;
 }
@@ -301,66 +322,62 @@ export function randomVailTag(): string {
   return `${v}:${a}:${iSlot}:${l}`;
 }
 
-export function describePillar(pillar: ParsedPillar, categoryLabel: string): {
+const TIER_KEY_SUFFIX: Record<Tier, string> = {
+  '0': '0',
+  '1': '1',
+  '-': 'low',
+  '': 'std',
+  '!': 'heavy'
+};
+
+export function getTierLabel(tier: Tier): string {
+  return i18n.t(`tier-${TIER_KEY_SUFFIX[tier]}-label`);
+}
+
+export function getLocalizedCategory(categoryLabel: string): string {
+  if (categoryLabel === 'game') return i18n.t('cat-g');
+  if (categoryLabel === 'software') return i18n.t('cat-s');
+  if (categoryLabel === 'thing') return i18n.t('cat-t');
+  return categoryLabel;
+}
+
+export function describePillar(
+  pillar: ParsedPillar,
+  categoryLabel: string,
+  categorySlug: 'g' | 's' | 't' | 'o' = 't'
+): {
   title: string;
   tierLabel: string;
   demandText: string;
   assistedText: string | null;
   extraText: string | null;
 } {
-  const names: Record<'V' | 'A' | 'I' | 'L', string> = {
-    V: 'Vision',
-    A: 'Audio',
-    I: 'Input',
-    L: 'Language'
+  const titleKeys: Record<'V' | 'A' | 'I' | 'L', string> = {
+    V: 'pillar-vision',
+    A: 'pillar-audio',
+    I: 'pillar-input',
+    L: 'pillar-language'
   };
 
-  const c = categoryLabel;
-  const tierInfo = TIER_INFO[pillar.tier];
-
-  const sentences: Record<'V' | 'A' | 'I' | 'L', Record<Tier, string>> = {
-    V: {
-      '0': `This ${c} needs no vision at all. Blind users can experience and discuss everything in it.`,
-      '1': `This ${c} has visuals that add atmosphere or feel, but it is fully usable without sight.`,
-      '-': `This ${c} only needs basic sight, using large shapes, high contrast, and minimal UI.`,
-      '': `This ${c} expects standard vision for typical UI, text, and visual cues.`,
-      '!': `This ${c} has high visual demand, such as tiny UI, color-only cues, or visual clutter.`
-    },
-    A: {
-      '0': `This ${c} needs no audio at all. Deaf users can experience and discuss everything in it.`,
-      '1': `This ${c} has audio that adds atmosphere or feel, but it is fully usable without sound.`,
-      '-': `This ${c} only needs minimal audio awareness.`,
-      '': `This ${c} expects standard hearing for typical dialogue and sound cues.`,
-      '!': `This ${c} requires audio, such as rhythm timing or directional sound cues.`
-    },
-    I: {
-      '0': `Input is always required to use this ${c}.`,
-      '1': `Input is always required to use this ${c}.`,
-      '-': `This ${c} uses relaxed, simple actions with low cognitive load.`,
-      '': `This ${c} uses standard pacing and typical real-time interaction.`,
-      '!': `This ${c} demands strict reflexes, tight timers, or heavy cognitive and motor load.`
-    },
-    L: {
-      '0': `This ${c} is completely language-free with no words anywhere.`,
-      '1': `This ${c} includes words, but it is usable through icons and visuals alone.`,
-      '-': `This ${c} only uses basic words, short UI labels, and simple prompts.`,
-      '': `This ${c} expects standard reading for normal dialogue and menus.`,
-      '!': `This ${c} has heavy language demand, such as dense prose, wordplay, or fast reading.`
-    }
-  };
+  const localizedCategory = getLocalizedCategory(categoryLabel);
+  const tierSuffix = TIER_KEY_SUFFIX[pillar.tier];
+  const codeLower = pillar.code.toLowerCase();
 
   let extraText: string | null = null;
   if (pillar.code === 'I' && pillar.inputGroups && pillar.inputGroups.length > 0) {
-    extraText = `Accepted input: ${formatInputGroups(pillar.inputGroups)}.`;
+    extraText = i18n.t('extra-accepted-input', { methods: formatInputGroups(pillar.inputGroups) });
   } else if (pillar.code === 'L') {
     extraText = formatLanguageSummary(pillar);
   }
 
   return {
-    title: names[pillar.code],
-    tierLabel: tierInfo.label,
-    demandText: sentences[pillar.code][pillar.tier],
-    assistedText: pillar.assisted ? ASSISTED_DESCRIPTIONS[pillar.code] : null,
+    title: i18n.t(titleKeys[pillar.code]),
+    tierLabel: getTierLabel(pillar.tier),
+    demandText: i18n.t(`desc-${codeLower}-${tierSuffix}`, {
+      category: localizedCategory,
+      categoryType: categorySlug
+    }),
+    assistedText: pillar.assisted ? i18n.t(`assisted-${codeLower}`) : null,
     extraText
   };
 }

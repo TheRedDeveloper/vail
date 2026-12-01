@@ -37,11 +37,11 @@ const COMMON_PRIORITY = new Set([
   'en', 'es', 'fr', 'de', 'ja', 'zh', 'pt', 'ru', 'ko', 'it', 'ar', 'hi', 'nl', 'pl', 'tr', 'sv', 'uk', 'vi', 'th', 'id'
 ]);
 
-export function getLanguageOptions(): LanguageOption[] {
+export function getLanguageOptions(locale = 'en'): LanguageOption[] {
   let displayNames: Intl.DisplayNames | null = null;
   try {
     if (typeof Intl !== 'undefined' && Intl.DisplayNames) {
-      displayNames = new Intl.DisplayNames(['en'], { type: 'language' });
+      displayNames = new Intl.DisplayNames([locale], { type: 'language' });
     }
   } catch {
     displayNames = null;
@@ -60,6 +60,6 @@ export function getLanguageOptions(): LanguageOption[] {
     const aCommon = COMMON_PRIORITY.has(a.code) ? 0 : 1;
     const bCommon = COMMON_PRIORITY.has(b.code) ? 0 : 1;
     if (aCommon !== bCommon) return aCommon - bCommon;
-    return a.name.localeCompare(b.name);
+    return a.name.localeCompare(b.name, locale);
   });
 }

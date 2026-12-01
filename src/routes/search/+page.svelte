@@ -1,7 +1,8 @@
 <script lang="ts">
-  import { onMount } from 'svelte';
+  import { onMount, tick } from 'svelte';
   import { asset, resolve } from '$app/paths';
   import VailTag from '#lib/components/VailTag.svelte';
+  import { i18n } from '#lib/i18n/index.svelte';
   import { searchState } from '#lib/searchState.svelte';
   import type { RegistryEntry } from './+page.server';
 
@@ -21,6 +22,7 @@
   const fullLoaded = $derived(loadedAllItems !== null || data.totalCount <= PAGE_SIZE);
   let page = $state(1);
   let failedImages = $state<Record<string, boolean>>({});
+  let resultsTop = $state<HTMLElement | null>(null);
 
   async function ensureFullRegistry() {
     if (fullLoaded) return;
@@ -65,27 +67,43 @@
   function handleImageError(url: string) {
     failedImages = { ...failedImages, [url]: true };
   }
+
+  async function goToPage(nextPage: number) {
+    page = nextPage;
+    await tick();
+    resultsTop?.focus();
+  }
 </script>
 
 <svelte:head>
-  <title>Search Registry - VAIL</title>
+  <title>{i18n.t('search-title')}</title>
 </svelte:head>
 
-<section class="search-page">
+<section class="search-page" bind:this={resultsTop} tabindex="-1" aria-label={i18n.t('nav-search')}>
+  <p class="sr-only" aria-live="polite">
+    {#if filtered.length === 0}
+      {i18n.t('search-status-empty')}
+    {:else}
+      {i18n.t('search-status', {
+        shown: pagedItems.length,
+        total: filtered.length,
+        current: currentPage,
+        totalPages
+      })}
+    {/if}
+  </p>
+
   {#if pagedItems.length === 0}
     <div class="card empty-state">
-      <h2>No matching entries found</h2>
-      <p class="muted">
-        Don't see what you're looking for? You can add a game, software, or thing to
-        <code>registry.csv</code> by opening a pull request on GitHub.
-      </p>
+      <h2>{i18n.t('search-empty-title')}</h2>
+      <p class="muted">{i18n.t('search-empty-body')}</p>
       <a
         class="btn"
         href="https://github.com/TheRedDeveloper/vail/edit/main/registry.csv"
         target="_blank"
         rel="noopener noreferrer"
       >
-        Add via GitHub PR
+        {i18n.t('search-empty-cta')}<span class="sr-only"> {i18n.t('opens-new-tab')}</span>
       </a>
     </div>
   {:else}
@@ -97,7 +115,7 @@
             href={item.url}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label={item.title}
+            aria-label={`${item.title} ${i18n.t('opens-new-tab')}`}
           ></a>
           <div class="entry-media">
             {#if item.image && !failedImages[item.url]}
@@ -110,7 +128,12 @@
                 onerror={() => handleImageError(item.url)}
               />
             {/if}
-            <a class="entry-tag" href={`${resolve('/g')}#${item.vail}`} title="Inspect VAIL tag">
+            <a
+              class="entry-tag"
+              href={`${resolve('/g')}#${item.vail}`}
+              title={i18n.t('search-inspect-tag')}
+              aria-label={`${i18n.t('search-inspect-tag')}: ${item.vail}`}
+            >
               <VailTag tag={item.vail} size="md" />
             </a>
           </div>
@@ -122,23 +145,23 @@
     </div>
 
     {#if totalPages > 1}
-      <nav class="pagination" aria-label="Pagination">
+      <nav class="pagination" aria-label={i18n.t('search-pagination')}>
         <button
           class="btn"
           type="button"
           disabled={currentPage <= 1}
-          onclick={() => (page = currentPage - 1)}
+          onclick={() => goToPage(currentPage - 1)}
         >
-          Previous
+          {i18n.t('search-prev')}
         </button>
-        <span class="muted">Page {currentPage} of {totalPages}</span>
+        <span class="muted">{i18n.t('search-page-of', { current: currentPage, total: totalPages })}</span>
         <button
           class="btn"
           type="button"
           disabled={currentPage >= totalPages}
-          onclick={() => (page = currentPage + 1)}
+          onclick={() => goToPage(currentPage + 1)}
         >
-          Next
+          {i18n.t('search-next')}
         </button>
       </nav>
     {/if}
@@ -150,6 +173,10 @@
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
+  }
+
+  .search-page:focus {
+    outline: none;
   }
 
   .results-grid {
@@ -167,7 +194,12 @@
   }
 
   .entry-card:hover {
-    border-color: #4b5563;
+    border-color: var(--border-strong);
+  }
+
+  .entry-card:has(.entry-link:focus-visible) {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
   }
 
   .entry-link {
@@ -176,11 +208,15 @@
     z-index: 1;
   }
 
+  .entry-link:focus-visible {
+    outline: none;
+  }
+
   .entry-media {
     position: relative;
     width: 100%;
     height: 155px;
-    background-color: #111318;
+    background-color: var(--surface-2);
     border-bottom: 1px solid var(--border);
   }
 
@@ -197,6 +233,7 @@
     right: 0.5rem;
     z-index: 2;
     text-decoration: none;
+    border-radius: 4px;
   }
 
   .entry-body {

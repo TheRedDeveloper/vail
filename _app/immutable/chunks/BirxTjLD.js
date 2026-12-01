@@ -7,7 +7,7 @@ nav-create-aria = Create VAIL tag
 nav-search = Search
 nav-search-aria = Search registry
 nav-search-placeholder = Search by title or VAIL tag (e.g. Celeste, L0, I!*)
-nav-a11y-aria = Display and reading accommodations
+nav-a11y-aria = Display and reading options
 nav-lang-aria = Language: { $name }
 opens-new-tab = (opens in a new tab)
 
@@ -31,44 +31,43 @@ lang-empty = No matching languages
 
 # Home page
 site-title = VAIL - Vision · Audio · Input · Language
-site-description = VAIL is a compact, human-readable accessibility tag for software, games, and interactive things.
+site-description = VAIL is a short, easy-to-read accessibility tag for games, software, and interactive things.
 home-subtitle = Vision · Audio · Input · Language
-home-lead = A compact accessibility tag for games, software, and interactive things. A VAIL tag tells you upfront what something expects from your sight, hearing, motor input, and language understanding.
-home-create-cta = Create a VAIL Tag
+home-lead = A short accessibility tag for games, software, and interactive things. A VAIL tag shows what something needs from your sight, hearing, physical input, and reading.
 home-example = Example:
 home-example-aria = Inspect example VAIL tag { $tag }
 
 home-demands = Demands
 pillar-vision = Vision
-pillar-vision-desc = Visual perception needed, from blind-playable to high visual clutter.
+pillar-vision-desc = How much sight is needed, from blind-playable to busy visuals.
 pillar-audio = Audio
-pillar-audio-desc = Hearing needed, from silent-friendly to rhythm or sound-hunting cues.
+pillar-audio-desc = How much hearing is needed, from silent-friendly to sound-based cues.
 pillar-input = Input
-pillar-input-desc = Motor and timing demand plus supported hardware.
+pillar-input-desc = How fast or complex the controls are, plus supported devices.
 pillar-language = Language
-pillar-language-desc = Reading load and localization support.
+pillar-language-desc = How much reading is needed and which languages are included.
 
 home-scale = Scale
 tier-0-label = Unnecessary
-tier-0-desc = Not needed for the full experience; nothing is lost without it (e.g. A0 silent or fully captioned, L0 wordless).
+tier-0-desc = Not needed for the full experience; nothing is lost without it (e.g. \`A0\` silent or fully captioned, \`L0\` no words).
 tier-1-label = Optional
-tier-1-desc = Adds meaning, atmosphere, or gamefeel, but fully usable without it (e.g. music in A1, visuals in V1).
+tier-1-desc = Adds meaning, atmosphere, or feel, but works fully without it (e.g. music in \`A1\`, visuals in \`V1\`).
 tier-low-label = Low
-tier-low-desc = Minimal demand: large UI, relaxed pacing, or short basic labels.
+tier-low-desc = Very light need: big UI, relaxed pace, or short simple labels.
 tier-std-label = Standard
-tier-std-desc = Typical baseline expectations for everyday software or games.
+tier-std-desc = Normal everyday expectations for software or games.
 tier-heavy-label = Heavy
-tier-heavy-desc = Strict demand: tight timers, audio-mandatory cues, tiny UI, or dense prose.
+tier-heavy-desc = High demand: strict timers, required sound cues, tiny UI, or lots of reading.
 tier-assisted-label = Assisted
-tier-assisted-desc = Append to any when accessibility accommodations or customization options exist.
+tier-assisted-desc = Add to any level when built-in accessibility options are included.
 
 home-devices-title = Input Device Codes (I)
-home-devices-note = Adjacency = AND (mk), slash = OR (m/t).
+home-devices-note = Together = AND (\`mk\`), slash = OR (\`m/t\`).
 home-lang-codes-title = Language Codes (L)
-home-lang-codes-note = Lowercase ISO 639-1 codes follow the L tier.
-home-lang-code-0 = Language-free (no code)
-home-lang-code-1-3 = Codes joined by / (e.g. Len/de)
-home-lang-code-4-plus = Total count in parens (e.g. L(12))
+home-lang-codes-note = Two-letter language codes follow the \`L\` level.
+home-lang-code-0 = No words (no code)
+home-lang-code-1-3 = Codes joined with \`/\` (e.g. \`Len/de\`)
+home-lang-code-4-plus = Total count in parens (e.g. \`L(12)\`)
 
 # Input devices
 device-m = Mouse
@@ -90,55 +89,57 @@ device-o-full = Other input
 # Categories
 cat-g = game
 cat-s = software
+cat-w = website
+cat-v = service
+cat-e = experience
 cat-t = thing
 
 # Tag explainer & parser
-explainer-no-tag = No VAIL tag provided
-explainer-hint-other = Put the type of thing first (using + between words), then =, then the VAIL tag after the #.
-explainer-hint-default = Put the VAIL tag after the # in the URL.
-explainer-rejected-notice = Custom product label was replaced with "{ $label }" because only plain, safe words are shown.
+explainer-no-tag = No VAIL tag given
+explainer-hint-default = Put the VAIL tag after \`#\` in the URL.
 explainer-invalid-title = Invalid VAIL Tag
-explainer-expected-format = Expected format: V[tier][*]:A[tier][*]:I[tier][*][methods]:L[tier][*][langs]
+explainer-expected-format = Expected format: V[level][*]:A[level][*]:I[level][*][devices]:L[level][*][langs]
 explainer-read-overview = Read the VAIL overview
 tag-aria = VAIL tag { $tag }
 
 error-empty-tag = Empty VAIL tag.
-error-slot-count = Expected 4 colon-separated slots (V:A:I:L), found { $count }.
-error-invalid-input-tier = Input (I) cannot use tier 0 or 1; input is always required.
-error-invalid-syntax = One or more slots do not match the VAIL syntax.
+error-slot-count = Expected 4 parts separated by colons (V:A:I:L), found { $count }.
+error-invalid-input-tier = Input (I) cannot use 0 or 1; input is always needed.
+error-invalid-syntax = One or more parts do not match the VAIL format.
 
-desc-v-0 = This { $category } needs no vision at all. Blind users can experience and discuss everything in it.
-desc-v-1 = This { $category } has visuals that add atmosphere or feel, but it is fully usable without sight.
-desc-v-low = This { $category } only needs basic sight, using large shapes, high contrast, and minimal UI.
-desc-v-std = This { $category } expects standard vision for typical UI, text, and visual cues.
-desc-v-heavy = This { $category } has high visual demand, such as tiny UI, color-only cues, or visual clutter.
+subject = This { $category }
+subject-mid = this { $category }
 
-desc-a-0 = This { $category } needs no audio at all. Deaf users can experience and discuss everything in it.
-desc-a-1 = This { $category } has audio that adds atmosphere or feel, but it is fully usable without sound.
-desc-a-low = This { $category } only needs minimal audio awareness.
-desc-a-std = This { $category } expects standard hearing for typical dialogue and sound cues.
-desc-a-heavy = This { $category } requires audio, such as rhythm timing or directional sound cues.
+desc-v-0 = { $subject } needs no sight at all. Blind users can use and talk about everything in it.
+desc-v-1 = { $subject } has visuals that add meaning or feel, but works fully without sight.
+desc-v-low = { $subject } only needs basic sight, with large shapes, high contrast, and simple UI.
+desc-v-std = { $subject } uses normal vision for typical menus, text, and visual cues.
+desc-v-heavy = { $subject } has high visual demand, like tiny UI, color-only cues, or busy screens.
 
-desc-i-0 = Input is always required to use this { $category }.
-desc-i-1 = Input is always required to use this { $category }.
-desc-i-low = This { $category } uses relaxed, simple actions with low cognitive load.
-desc-i-std = This { $category } uses standard pacing and typical real-time interaction.
-desc-i-heavy = This { $category } demands strict reflexes, tight timers, or heavy cognitive and motor load.
+desc-a-0 = { $subject } needs no sound at all. Deaf users can use and talk about everything in it.
+desc-a-1 = { $subject } has sound that adds meaning or feel, but works fully without sound.
+desc-a-low = { $subject } only needs basic sound awareness.
+desc-a-std = { $subject } uses normal hearing for typical speech and sound cues.
+desc-a-heavy = { $subject } requires sound, like rhythm timing or listening for sound direction.
 
-desc-l-0 = This { $category } is completely language-free with no words anywhere.
-desc-l-1 = This { $category } includes words, but it is usable through icons and visuals alone.
-desc-l-low = This { $category } only uses basic words, short UI labels, and simple prompts.
-desc-l-std = This { $category } expects standard reading for normal dialogue and menus.
-desc-l-heavy = This { $category } has heavy language demand, such as dense prose, wordplay, or fast reading.
+desc-i-low = { $subject } uses calm, simple actions.
+desc-i-std = { $subject } uses normal speed and everyday controls.
+desc-i-heavy = { $subject } needs fast reactions, strict timers, or intense controls.
 
-assisted-v = Includes visual accommodations like colorblind modes or scalable UI.
-assisted-a = Includes audio accommodations like captions or separate volume sliders.
-assisted-i = Includes input accommodations like remappable controls or assist modes.
-assisted-l = Includes language accommodations like dyslexia-friendly fonts or plain-language modes.
+desc-l-0 = { $subject } has no words anywhere.
+desc-l-1 = { $subject } has words, but works using icons and visuals alone.
+desc-l-low = { $subject } only uses simple words, short labels, and clear prompts.
+desc-l-std = { $subject } uses normal reading for everyday menus and text.
+desc-l-heavy = { $subject } has heavy reading, like long text, wordplay, or fast reading.
+
+assisted-v = Includes vision options like colorblind modes or resizable UI.
+assisted-a = Includes sound options like captions or separate volume sliders.
+assisted-i = Includes input options like custom keybinds or assist modes.
+assisted-l = Includes reading options like dyslexia-friendly fonts or plain language.
 
 extra-accepted-input = Accepted input: { $methods }.
 extra-or = or
-extra-no-lang = No written or spoken language.
+extra-no-lang = No written or spoken words.
 extra-lang-count = Supports { $count } languages.
 extra-lang-list = Supported { $count ->
     [one] language
@@ -148,8 +149,8 @@ extra-lang-list = Supported { $count ->
 # Search page
 search-title = Search Registry - VAIL
 search-empty-title = No matching entries found
-search-empty-body = Don't see what you're looking for? You can add a game, software, or thing to registry.csv by opening a pull request on GitHub.
-search-empty-cta = Add via GitHub PR
+search-empty-body = Can't find what you need? You can add a game, software, or thing to registry.csv on GitHub.
+search-empty-cta = Add on GitHub
 search-inspect-tag = Inspect VAIL tag
 search-pagination = Pagination
 search-prev = Previous
@@ -164,50 +165,53 @@ search-status-empty = No matching entries found.
 # Quiz page
 quiz-title = Create a VAIL Tag - VAIL
 quiz-step-status = Step { $current } of { $total }
-quiz-cat-heading = What is it that we are talking about?
+quiz-cat-heading = What is this for?
 quiz-cat-game = Game
 quiz-cat-game-desc = Video game or interactive game
 quiz-cat-software = Software
-quiz-cat-software-desc = App, tool, or web service
+quiz-cat-software-desc = App, tool, or program
+quiz-cat-website = Website
+quiz-cat-website-desc = Web page or online store
+quiz-cat-service = Service
+quiz-cat-service-desc = Banking, booking, travel, or support
+quiz-cat-experience = Experience
+quiz-cat-experience-desc = VR/AR, escape room, or museum
 quiz-cat-thing = Thing
-quiz-cat-thing-desc = General interactive object or media
-quiz-cat-other = Other
-quiz-cat-other-placeholder = e.g. board game, kiosk
-quiz-cat-other-error = Please enter plain words (letters, numbers, spaces), up to 40 characters, without symbols or blocked words.
+quiz-cat-thing-desc = Device, ticket machine, or other thing
 
-quiz-v-tier-heading = How much vision does this { $category } require?
-quiz-v-assisted-heading = Does this { $category } include visual accommodations?
-quiz-v-assisted-yes-desc = Colorblind palettes, scalable UI, high contrast, or menu narration
-quiz-v-assisted-no-desc = No built-in visual accommodations
+quiz-v-tier-heading = How much sight does { $subject } need?
+quiz-v-assisted-heading = Does { $subject } include vision options?
+quiz-v-assisted-yes-desc = Colorblind modes, resizable UI, high contrast, or screen narration
+quiz-v-assisted-no-desc = No built-in vision options
 
-quiz-a-tier-heading = How much audio/hearing does this { $category } require?
-quiz-a-assisted-heading = Does this { $category } include audio accommodations?
-quiz-a-assisted-yes-desc = Captions, visual sound radars, or separate volume sliders
-quiz-a-assisted-no-desc = No built-in audio accommodations
+quiz-a-tier-heading = How much hearing does { $subject } need?
+quiz-a-assisted-heading = Does { $subject } include sound options?
+quiz-a-assisted-yes-desc = Captions, visual sound cues, or separate volume sliders
+quiz-a-assisted-no-desc = No built-in sound options
 
-quiz-i-tier-heading = What is the motor & pacing demand for this { $category }?
-quiz-i-tier-note = Input is always required, so 0 and 1 do not apply.
-quiz-i-assisted-heading = Does this { $category } include input accommodations?
-quiz-i-assisted-yes-desc = Remappable controls, toggle-to-hold, speed sliders, or assist modes
-quiz-i-assisted-no-desc = No built-in input accommodations
-quiz-i-methods-heading = Which input methods are supported?
+quiz-i-tier-heading = How demanding are the controls and timing for { $subject }?
+quiz-i-tier-note = Input is always needed, so \`0\` and \`1\` do not apply.
+quiz-i-assisted-heading = Does { $subject } include control options?
+quiz-i-assisted-yes-desc = Custom keybinds, toggle instead of hold, speed sliders, or assist modes
+quiz-i-assisted-no-desc = No built-in control options
+quiz-i-methods-heading = Which input devices work with it?
 quiz-i-methods-placeholder = e.g. Mouse + Keyboard, Touch
 quiz-i-methods-group = Input option { $index }
 quiz-i-methods-remove = Remove input option
 quiz-i-methods-add = + Add another input option
 
-quiz-l-tier-heading = How much reading/language does this { $category } require?
-quiz-l-assisted-heading = Does this { $category } include language accommodations?
-quiz-l-assisted-yes-desc = Dyslexia-friendly fonts, plain-language modes, or term glossaries
-quiz-l-assisted-no-desc = No built-in language accommodations
-quiz-l-count-heading = How many languages does this { $category } support?
+quiz-l-tier-heading = How much reading does { $subject } need?
+quiz-l-assisted-heading = Does { $subject } include reading options?
+quiz-l-assisted-yes-desc = Dyslexia-friendly fonts, plain language, or word guides
+quiz-l-assisted-no-desc = No built-in reading options
+quiz-l-count-heading = How many languages does { $subject } have?
 quiz-l-count-aria = Number of supported languages
 quiz-l-count-error = Enter a whole number of 1 or more.
-quiz-l-count-note = Written as ({ $count }).
-quiz-l-codes-heading = Which ISO 639-1 { $count ->
-    [one] language code
-   *[other] language codes
-} does this { $category } support?
+quiz-l-count-note = Written as \`({ $count })\`.
+quiz-l-codes-heading = Which { $count ->
+    [one] language
+   *[other] languages
+} does { $subject } have?
 quiz-l-search-placeholder = Search languages (e.g. English, ja, Spanish)
 quiz-l-search-aria = Search languages
 quiz-l-selected-count = { $selected } / { $total } selected
@@ -227,4 +231,4 @@ quiz-back = Back
 quiz-start-over = Start Over
 quiz-continue = Continue
 quiz-finish = Finish
-`,J=[`en`,`de`],Y=`vail-locale-v1`,ve=Object.assign({"./locales/de.ftl":()=>e(()=>import(`./BrB1Gnqw.js`).then(e=>e.default),[],import.meta.url)});function X(e,t){let n=new ie(e,{useIsolating:!1});return n.addResource(new fe(t)),n}var Z=X(`en`,_e),Q=new Map([[`en`,Z]]);function ye(e){try{if(typeof Intl<`u`&&Intl.DisplayNames){let t=new Intl.DisplayNames([e],{type:`language`}).of(e);if(t)return t.charAt(0).toUpperCase()+t.slice(1)}}catch{}return e.toUpperCase()}function $(e){return e===`en`||e===`de`}var be=new class{#e=n(`en`);get locale(){return r(this.#e)}set locale(e){i(this.#e,e,!0)}#t=n(t(Z));get activeBundle(){return r(this.#t)}set activeBundle(e){i(this.#t,e,!0)}initialized=!1;t(e,t){let n=this.activeBundle.getMessage(e);if(n?.value)return this.activeBundle.formatPattern(n.value,t);let r=Z.getMessage(e);return r?.value?Z.formatPattern(r.value,t):e}async init(){if(this.initialized||typeof window>`u`)return;this.initialized=!0;let e=`en`,t=!1;try{let n=localStorage.getItem(Y);$(n)&&(e=n,t=!0)}catch{}if(!t&&typeof navigator<`u`){let t=ge(navigator.languages?.length?navigator.languages:[navigator.language],J,{defaultLocale:`en`});t.length>0&&$(t[0])&&(e=t[0])}e===`en`?document.documentElement.lang=`en`:await this.setLocale(e,{persist:!1})}async setLocale(e,t={}){let{persist:n=!0}=t,r=Q.get(e);if(!r){let t=ve[`./locales/${e}.ftl`];t?(r=X(e,await t()),Q.set(e,r)):r=Z}if(this.locale=e,this.activeBundle=r,typeof document<`u`&&(document.documentElement.lang=e),n)try{localStorage.setItem(Y,e)}catch{}}};export{ye as n,be as r,J as t};
+`,J=[`en`,`de`],Y=`vail-locale-v1`,ve=Object.assign({"./locales/de.ftl":()=>e(()=>import(`./grqgjqNv.js`).then(e=>e.default),[],import.meta.url)});function X(e,t){let n=new ie(e,{useIsolating:!1});return n.addResource(new fe(t)),n}var Z=X(`en`,_e),Q=new Map([[`en`,Z]]);function ye(e){try{if(typeof Intl<`u`&&Intl.DisplayNames){let t=new Intl.DisplayNames([e],{type:`language`}).of(e);if(t)return t.charAt(0).toUpperCase()+t.slice(1)}}catch{}return e.toUpperCase()}function $(e){return e===`en`||e===`de`}var be=new class{#e=n(`en`);get locale(){return r(this.#e)}set locale(e){i(this.#e,e,!0)}#t=n(t(Z));get activeBundle(){return r(this.#t)}set activeBundle(e){i(this.#t,e,!0)}initialized=!1;has(e){return!!(this.activeBundle.getMessage(e)?.value||Z.getMessage(e)?.value)}t(e,t){let n=this.activeBundle.getMessage(e);if(n?.value)return this.activeBundle.formatPattern(n.value,t);let r=Z.getMessage(e);return r?.value?Z.formatPattern(r.value,t):e}async init(){if(this.initialized||typeof window>`u`)return;this.initialized=!0;let e=`en`,t=!1;try{let n=localStorage.getItem(Y);$(n)&&(e=n,t=!0)}catch{}if(!t&&typeof navigator<`u`){let t=ge(navigator.languages?.length?navigator.languages:[navigator.language],J,{defaultLocale:`en`});t.length>0&&$(t[0])&&(e=t[0])}e===`en`?document.documentElement.lang=`en`:await this.setLocale(e,{persist:!1})}async setLocale(e,t={}){let{persist:n=!0}=t,r=Q.get(e);if(!r){let t=ve[`./locales/${e}.ftl`];t?(r=X(e,await t()),Q.set(e,r)):r=Z}if(this.locale=e,this.activeBundle=r,typeof document<`u`&&(document.documentElement.lang=e),n)try{localStorage.setItem(Y,e)}catch{}}};export{ye as n,be as r,J as t};

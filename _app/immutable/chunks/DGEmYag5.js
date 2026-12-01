@@ -1,1 +1,0 @@
-import{$ as e}from"./D0ZonpBH.js";var t=e({query:``});export{t};

@@ -1,0 +1,1 @@
+import"../chunks/BFYlsmip.js";import{t as e}from"../chunks/B-tcJJnV.js";function t(t){e(t,{categoryLabel:`game`,categorySlug:`g`})}export{t as component};

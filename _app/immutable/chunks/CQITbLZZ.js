@@ -1,0 +1,1 @@
+import{$ as e}from"./BFYlsmip.js";var t=e({query:``});export{t};

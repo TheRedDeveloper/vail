@@ -1,0 +1,1 @@
+import"../chunks/BFYlsmip.js";import{t as e}from"../chunks/D7FESf6w.js";function t(t){e(t,{categoryLabel:`experience`,categorySlug:`e`})}export{t as component};

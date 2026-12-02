@@ -217,6 +217,20 @@
 
 <svelte:head>
   <title>{i18n.t('search-title')}</title>
+  <meta
+    name="description"
+    content="Search games, software, websites, services, experiences, and things by title or VAIL accessibility tag."
+  />
+  <meta property="og:title" content={i18n.t('search-title')} />
+  <meta
+    property="og:description"
+    content="Search games, software, websites, services, experiences, and things by title or VAIL accessibility tag."
+  />
+  <meta name="twitter:title" content={i18n.t('search-title')} />
+  <meta
+    name="twitter:description"
+    content="Search games, software, websites, services, experiences, and things by title or VAIL accessibility tag."
+  />
 </svelte:head>
 
 <section class="search-page" bind:this={resultsTop} tabindex="-1" aria-label={i18n.t('nav-search')}>

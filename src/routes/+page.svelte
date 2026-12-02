@@ -42,8 +42,19 @@
 </script>
 
 <svelte:head>
-  <title>{i18n.t('site-title')}</title>
+  <title>VAIL - Vision · Audio · Input · Language</title>
   <meta name="description" content={i18n.t('site-description')} />
+  <meta property="og:title" content="VAIL - Vision · Audio · Input · Language" />
+  <meta property="og:description" content={i18n.t('site-description')} />
+  <meta name="twitter:title" content="VAIL - Vision · Audio · Input · Language" />
+  <meta name="twitter:description" content={i18n.t('site-description')} />
+  {@html `<script type="application/ld+json">${JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: 'VAIL',
+    url: 'https://thereddeveloper.github.io/vail/',
+    description: 'VAIL is a short, easy-to-read accessibility tag for games, software, and interactive things.'
+  })}<\/script>`}
 </svelte:head>
 
 <div class="page">

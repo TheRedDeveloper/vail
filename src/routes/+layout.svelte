@@ -10,7 +10,14 @@
   import { resolve } from '$app/paths';
   import { mdiCheck, mdiEye, mdiFormSelect, mdiMagnify, mdiTranslate } from '@mdi/js';
   import VailLogo from '#lib/components/VailLogo.svelte';
-  import { i18n, SUPPORTED_LOCALES, getNativeLanguageName, type Locale } from '#lib/i18n/index.svelte';
+  import VailTag from '#lib/components/VailTag.svelte';
+  import {
+    i18n,
+    isAiLocale,
+    SUPPORTED_LOCALES,
+    getNativeLanguageName,
+    type Locale
+  } from '#lib/i18n/index.svelte';
   import {
     a11yPrefs,
     type FontPreference,
@@ -41,7 +48,8 @@
     const q = langQuery.trim().toLowerCase();
     const items = SUPPORTED_LOCALES.map((code) => ({
       code,
-      nativeName: getNativeLanguageName(code)
+      nativeName: getNativeLanguageName(code),
+      isAi: isAiLocale(code)
     }));
     if (!q) return items;
     return items.filter(
@@ -123,12 +131,32 @@
     { value: 'default', labelKey: 'a11y-font-default' },
     { value: 'hyperlegible', labelKey: 'a11y-font-hyperlegible' }
   ];
+  const SITE_URL = 'https://thereddeveloper.github.io/vail';
+  const basePrefix = resolve('/').replace(/\/$/, '');
+  const canonicalPath = $derived(
+    basePrefix && page.url.pathname.startsWith(basePrefix)
+      ? page.url.pathname.slice(basePrefix.length) || '/'
+      : page.url.pathname
+  );
+  const canonicalUrl = $derived(`${SITE_URL}${canonicalPath}`);
+  const ogImageUrl = `${SITE_URL}/og-image.png`;
 </script>
 
 <svelte:window onkeydown={handleWindowKeydown} onclick={handleWindowClick} />
 
 <svelte:head>
-  <title>{i18n.t('site-title')}</title>
+  <title>VAIL - Vision · Audio · Input · Language</title>
+  <link rel="canonical" href={canonicalUrl} />
+  <meta name="theme-color" content="#0d0f12" />
+  <meta property="og:site_name" content="VAIL" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content={canonicalUrl} />
+  <meta property="og:image" content={ogImageUrl} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="VAIL - Vision · Audio · Input · Language" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content={ogImageUrl} />
 </svelte:head>
 
 <div class="shell">
@@ -201,7 +229,12 @@
                       aria-selected={active}
                       onclick={() => selectLocale(item.code)}
                     >
-                      <span>{item.nativeName} <span class="muted">({item.code})</span></span>
+                      <span class="lang-option-label">
+                        <span>{item.nativeName} <span class="muted">({item.code})</span></span>
+                        {#if item.isAi}
+                          <span class="ai-badge">AI</span>
+                        {/if}
+                      </span>
                       {#if active}
                         <svg class="icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
                           <path fill="currentColor" d={mdiCheck} />
@@ -341,6 +374,15 @@
     <span>·</span>
     <a href="https://github.com/TheRedDeveloper/vail" target="_blank" rel="noopener noreferrer">
       GitHub<span class="sr-only"> {i18n.t('opens-new-tab')}</span>
+    </a>
+    <span>·</span>
+    <a
+      class="footer-tag-link"
+      href={`${resolve('/w')}#V1*:A0:I-m/k/t:L-*(64)`}
+      title={i18n.t('search-inspect-tag')}
+      aria-label={`${i18n.t('search-inspect-tag')}: V1*:A0:I-m/k/t:L-*(64)`}
+    >
+      <VailTag tag="V1*:A0:I-m/k/t:L-*(64)" size="sm" />
     </a>
   </footer>
 </div>
@@ -501,6 +543,26 @@
     border-color: var(--link);
   }
 
+  .lang-option-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-width: 0;
+  }
+
+  .ai-badge {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    font-weight: 600;
+    line-height: 1;
+    padding: 0.14rem 0.32rem;
+    border-radius: 4px;
+    border: 1px solid var(--border-strong);
+    color: var(--muted);
+    background-color: var(--surface-2);
+    flex-shrink: 0;
+  }
+
   .popover-empty {
     margin: 0;
     padding: 0.5rem;
@@ -628,7 +690,16 @@
     font-size: 0.85rem;
     color: var(--muted);
     display: flex;
+    align-items: center;
     justify-content: center;
+    flex-wrap: wrap;
     gap: 0.5rem;
+  }
+
+  .footer-tag-link {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    border-radius: 4px;
   }
 </style>

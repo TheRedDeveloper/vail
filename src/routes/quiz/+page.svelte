@@ -6,6 +6,7 @@
   import VailTag from '#lib/components/VailTag.svelte';
   import { i18n } from '#lib/i18n/index.svelte';
   import { getLanguageOptions } from '#lib/languages';
+  import { a11yPrefs, type ThemePreference } from '#lib/preferences.svelte';
   import {
     describePillar,
     formatSubject,
@@ -62,6 +63,8 @@
 
   let origin = $state('');
   let copiedKey = $state<string | null>(null);
+  let snippetThemeOverride = $state<ThemePreference | null>(null);
+  const snippetTheme = $derived(snippetThemeOverride ?? a11yPrefs.theme);
 
   const languageOptions = $derived(getLanguageOptions(i18n.locale));
   const languageByCode = $derived(new Map(languageOptions.map((l) => [l.code, l.name])));
@@ -81,7 +84,8 @@
     void i18n.locale;
     const categoryType = categoryChoice ?? 't';
     return {
-      subject: formatSubject(categoryType, 'mid'),
+      subject: formatSubject(categoryType, 'start'),
+      'subject-mid': formatSubject(categoryType, 'mid'),
       categoryType
     };
   });
@@ -203,13 +207,35 @@
 
   const explainerPath = $derived(`${resolve(`/${categoryChoice ?? 't'}`)}#${generatedTag}`);
 
-  const TIER_HEX: Record<Tier, string> = {
-    '0': '#22c55e',
-    '1': '#a3e635',
-    '-': '#facc15',
-    '': '#fb923c',
-    '!': '#f87171'
+  const SNIPPET_PALETTES: Record<
+    ThemePreference,
+    { bg: string; border: string; colon: string; tiers: Record<Tier, string> }
+  > = {
+    dark: {
+      bg: '#111318',
+      border: '#262b36',
+      colon: '#fff',
+      tiers: { '0': '#22c55e', '1': '#a3e635', '-': '#facc15', '': '#fb923c', '!': '#f87171' }
+    },
+    light: {
+      bg: '#f1f5f9',
+      border: '#cbd5e1',
+      colon: '#0f172a',
+      tiers: { '0': '#15803d', '1': '#4d7c0f', '-': '#a16207', '': '#c2410c', '!': '#b91c1c' }
+    },
+    'high-contrast': {
+      bg: '#000',
+      border: '#a3a3a3',
+      colon: '#fff',
+      tiers: { '0': '#4ade80', '1': '#bef264', '-': '#fde047', '': '#fdba74', '!': '#fca5a5' }
+    }
   };
+
+  const SNIPPET_THEME_OPTIONS: Array<{ value: ThemePreference; labelKey: string }> = [
+    { value: 'dark', labelKey: 'a11y-theme-dark' },
+    { value: 'light', labelKey: 'a11y-theme-light' },
+    { value: 'high-contrast', labelKey: 'a11y-theme-high-contrast' }
+  ];
 
   const TIER_CLASS: Record<Tier, string> = {
     '0': 'tier-0',
@@ -228,13 +254,19 @@
     return groups.join(', ');
   });
   const markdownSnippet = $derived(`[${generatedTag}](${explainerUrl})`);
-  const htmlSnippet = $derived.by(() => {
+  const activePalette = $derived(SNIPPET_PALETTES[snippetTheme]);
+  const htmlParts = $derived.by(() => {
     const parts = generatedTag.split(':');
     const tiers: Tier[] = [vTier ?? '', aTier ?? '', iTier ?? '', lTier ?? ''];
-    const spans = parts
-      .map((part, idx) => `<span style="color:${TIER_HEX[tiers[idx]]}">${part}</span>`)
-      .join('<span style="color:#ffffff">:</span>');
-    return `<a href="${explainerUrl}" style="display:inline-block;font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-weight:600;background:#111318;border:1px solid #262b36;border-radius:4px;padding:0.15em 0.45em;text-decoration:none;white-space:nowrap">${spans}</a>`;
+    return parts.map((part, idx) => ({
+      part,
+      color: activePalette.tiers[tiers[idx]]
+    }));
+  });
+  const htmlSnippet = $derived.by(() => {
+    const spans = htmlParts.map((p) => `<span style="color:${p.color}">${p.part}</span>`).join(':');
+    const aria = i18n.t('tag-aria', { tag: generatedTag }).replace(/"/g, '&quot;');
+    return `<a href="${explainerUrl}" aria-label="${aria}" style="display:inline-block;font-family:ui-monospace,monospace;font-weight:600;letter-spacing:0.02em;color:${activePalette.colon};background:${activePalette.bg};border:1px solid ${activePalette.border};border-radius:4px;padding:0.15em 0.45em;text-decoration:none;white-space:nowrap">${spans}</a>`;
   });
 
   function isTier(value: unknown, allowed: readonly Tier[]): value is Tier {
@@ -449,6 +481,30 @@
 
 <svelte:head>
   <title>{i18n.t('quiz-title')}</title>
+  <meta
+    name="description"
+    content="Answer a few simple questions to create a VAIL accessibility tag and get Markdown, HTML, and shareable links."
+  />
+  <meta property="og:title" content={i18n.t('quiz-title')} />
+  <meta
+    property="og:description"
+    content="Answer a few simple questions to create a VAIL accessibility tag and get Markdown, HTML, and shareable links."
+  />
+  <meta name="twitter:title" content={i18n.t('quiz-title')} />
+  <meta
+    name="twitter:description"
+    content="Answer a few simple questions to create a VAIL accessibility tag and get Markdown, HTML, and shareable links."
+  />
+  {@html `<script type="application/ld+json">${JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'VAIL Tag Creator',
+    applicationCategory: 'UtilitiesApplication',
+    operatingSystem: 'Any',
+    isAccessibleForFree: true,
+    description:
+      'Answer a few simple questions to create a VAIL accessibility tag and get Markdown, HTML, and shareable links.'
+  })}<\/script>`}
 </svelte:head>
 
 <div class="quiz-page">
@@ -876,7 +932,7 @@
       <div class="snippets">
         <div class="snippet-block">
           <div class="snippet-header">
-            <strong>{i18n.t('quiz-snippet-md')}</strong>
+            <strong>Markdown</strong>
             <button
               type="button"
               class="btn btn-sm"
@@ -890,7 +946,24 @@
 
         <div class="snippet-block">
           <div class="snippet-header">
-            <strong>{i18n.t('quiz-snippet-html')}</strong>
+            <div class="snippet-header-left">
+              <strong>HTML</strong>
+              <div class="snippet-themes" role="radiogroup" aria-label={i18n.t('a11y-theme-label')}>
+                {#each SNIPPET_THEME_OPTIONS as opt}
+                  {@const active = snippetTheme === opt.value}
+                  <button
+                    type="button"
+                    class="btn btn-sm snippet-theme-btn"
+                    class:active
+                    role="radio"
+                    aria-checked={active}
+                    onclick={() => (snippetThemeOverride = opt.value)}
+                  >
+                    {i18n.t(opt.labelKey)}
+                  </button>
+                {/each}
+              </div>
+            </div>
             <button
               type="button"
               class="btn btn-sm"
@@ -900,6 +973,15 @@
             </button>
           </div>
           <pre class="snippet-code"><code>{htmlSnippet}</code></pre>
+          <div class="snippet-preview">
+            <a
+              href={explainerUrl}
+              aria-label={i18n.t('tag-aria', { tag: generatedTag })}
+              style={`display:inline-block;font-family:ui-monospace,monospace;font-weight:600;letter-spacing:0.02em;color:${activePalette.colon};background:${activePalette.bg};border:1px solid ${activePalette.border};border-radius:4px;padding:0.15em 0.45em;text-decoration:none;white-space:nowrap`}
+            >
+              {#each htmlParts as p, idx}{#if idx > 0}:{/if}<span style={`color:${p.color}`}>{p.part}</span>{/each}
+            </a>
+          </div>
         </div>
 
         <div class="snippet-block">
@@ -1277,7 +1359,26 @@
     justify-content: space-between;
     align-items: center;
     gap: 0.5rem;
+    flex-wrap: wrap;
     font-size: 0.88rem;
+  }
+
+  .snippet-header-left {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    flex-wrap: wrap;
+  }
+
+  .snippet-themes {
+    display: inline-flex;
+    gap: 0.25rem;
+    flex-wrap: wrap;
+  }
+
+  .snippet-theme-btn.active {
+    background-color: var(--surface-selected);
+    border-color: var(--link);
   }
 
   .snippet-code {
@@ -1285,6 +1386,12 @@
     overflow-x: auto;
     font-size: 0.86rem;
     color: var(--text-soft);
+  }
+
+  .snippet-preview {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
   }
 
   .quiz-nav {

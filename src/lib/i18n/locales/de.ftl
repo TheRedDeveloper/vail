@@ -31,7 +31,6 @@ lang-search-aria = Oberflächensprachen durchsuchen
 lang-empty = Keine passenden Sprachen
 
 # Home page
-site-title = VAIL - Vision · Audio · Input · Language
 site-description = VAIL ist ein kurzer, leicht lesbarer Tag für Barrierefreiheit bei Spielen, Software und interaktiven Dingen.
 home-lead = Ein kompakter Tag für Barrierefreiheit bei Spielen, Software und interaktiven Dingen. Ein VAIL-Tag zeigt dir vorab, was etwas von deinem Sehen, Hören, deiner Eingabe und deinem Sprachverständnis erwartet.
 home-example = Beispiel:
@@ -39,7 +38,7 @@ home-example-aria = Beispiel-VAIL-Tag { $tag } ansehen
 
 home-demands = Anforderungen
 pillar-vision = Sehen
-pillar-vision-desc = Wie viel Sehen nötig ist, von blind spielbar bis zu vollen Bildschirmen.
+pillar-vision-desc = Wie viel Sehen nötig ist, von blind spielbar bis zu überladenen Bildschirmen.
 pillar-audio = Hören
 pillar-audio-desc = Wie viel Hören nötig ist, von komplett lautlos bis zu wichtigen Soundhinweisen.
 pillar-input = Eingabe
@@ -49,7 +48,7 @@ pillar-language-desc = Wie komplex die Sprache ist und welche Sprachen enthalten
 
 home-scale = Skala
 tier-0-label = Nicht nötig
-tier-0-desc = Für das volle Erlebnis nicht nötig; nichts geht verloren (z. B. `A0` lautlos oder mit Untertiteln, `L0` ohne Wörter).
+tier-0-desc = Für das volle Erlebnis nicht nötig; nichts geht verloren (z. B. `A0` lautlos oder vollständig untertitelt, `L0` ohne Wörter).
 tier-1-label = Optional
 tier-1-desc = Fügt Bedeutung, Atmosphäre oder Spielgefühl hinzu, funktioniert aber komplett ohne (z. B. Musik bei `A1`, Grafik bei `V1`).
 tier-low-label = Gering
@@ -57,7 +56,7 @@ tier-low-desc = Sehr wenig nötig: große Oberfläche, ruhiges Tempo oder kurze,
 tier-std-label = Standard
 tier-std-desc = Normale Anforderungen für alltägliche Software oder Spiele.
 tier-heavy-label = Hoch
-tier-heavy-desc = Hohe Anforderung: knappe Timer, nötige Soundhinweise, winzige UI oder komplexe Sprache.
+tier-heavy-desc = Hohe Anforderung: knappe Timer, nötige Soundhinweise, winzige Oberfläche oder komplexe Sprache.
 tier-assisted-label = Unterstützt
 tier-assisted-desc = Überall anhängen, wenn eingebaute Barrierefreiheits-Optionen vorhanden sind.
 
@@ -120,13 +119,13 @@ desc-v-0 = { $subject } braucht überhaupt kein Sehen. Blinde Menschen können a
 desc-v-1 = { $subject } hat Grafik, die Bedeutung oder Gefühl hinzufügt, klappt aber komplett ohne Sehen.
 desc-v-low = { $subject } braucht nur grobes Sehen, mit großen Formen, hohem Kontrast und einfacher Oberfläche.
 desc-v-std = { $subject } nutzt normales Sehen für übliche Menüs, Texte und Hinweise.
-desc-v-heavy = { $subject } stellt hohe visuelle Anforderungen, z. B. durch winzige UI, reine Farbcodes oder volle Bildschirme.
+desc-v-heavy = { $subject } stellt hohe visuelle Anforderungen, z. B. durch winzige UI, reine Farbcodes oder überladene Bildschirme.
 
 desc-a-0 = { $subject } braucht überhaupt keinen Ton. Gehörlose Menschen können alles nutzen und mitreden.
 desc-a-1 = { $subject } hat Ton, der Bedeutung oder Gefühl hinzufügt, klappt aber komplett ohne Ton.
 desc-a-low = { $subject } braucht nur grobe akustische Wahrnehmung.
 desc-a-std = { $subject } nutzt normales Hören für übliche Sprache und Soundhinweise.
-desc-a-heavy = { $subject } braucht zwingend Ton, z. B. für Rhythmus oder das Hören der Richtung.
+desc-a-heavy = { $subject } braucht gutes Hören, z. B. für Rhythmus oder das Hören der Richtung.
 
 desc-i-low = { $subject } nutzt ruhige, einfache Aktionen ohne Zeitdruck.
 desc-i-std = { $subject } nutzt normales Tempo und alltägliche Steuerung.
@@ -138,7 +137,7 @@ desc-l-low = { $subject } nutzt nur einfache Wörter, kurze Beschriftungen und k
 desc-l-std = { $subject } nutzt normale Sprache für übliche Menüs und Dialoge.
 desc-l-heavy = { $subject } nutzt komplexe Sprache, z. B. lange Texte, Wortspiele oder schnelles Sprechen.
 
-assisted-v = Bietet Sehhilfen wie Farbenblind-Optionen oder anpassbare UI.
+assisted-v = Bietet Sehhilfen wie Optionen für Farbenblindheit oder anpassbare Oberfläche.
 assisted-a = Bietet Tonhilfen wie Untertitel oder getrennte Lautstärkeregler.
 assisted-i = Bietet Steuerungshilfen wie frei belegbare Tasten oder Hilfsfunktionen.
 assisted-l = Bietet Sprachhilfen wie legastheniefreundliche Schriften oder Leichte Sprache.
@@ -185,22 +184,22 @@ quiz-cat-experience-desc = VR/AR, Escape Room oder Ausstellung
 quiz-cat-thing = Sache
 quiz-cat-thing-desc = Gerät, Automat oder etwas anderes
 
-quiz-v-tier-heading = Wie viel Sehen braucht { $subject }?
-quiz-v-assisted-heading = Bietet { $subject } Sehhilfen?
-quiz-v-assisted-yes-desc = Farbenblind-Optionen, anpassbare UI, hoher Kontrast oder Vorlesen
+quiz-v-tier-heading = Wie viel Sehen braucht { $subject-mid }?
+quiz-v-assisted-heading = Bietet { $subject-mid } Sehhilfen?
+quiz-v-assisted-yes-desc = Optionen für Farbenblindheit, anpassbare Oberfläche, hoher Kontrast oder Vorlesen
 quiz-v-assisted-no-desc = Keine eingebauten Sehhilfen
 
-quiz-a-tier-heading = Wie viel Hören braucht { $subject }?
-quiz-a-assisted-heading = Bietet { $subject } Tonhilfen?
+quiz-a-tier-heading = Wie viel Hören braucht { $subject-mid }?
+quiz-a-assisted-heading = Bietet { $subject-mid } Tonhilfen?
 quiz-a-assisted-yes-desc = Untertitel, visuelle Tonhinweise oder getrennte Lautstärkeregler
 quiz-a-assisted-no-desc = Keine eingebauten Tonhilfen
 
 quiz-i-tier-heading = Wie anspruchsvoll sind Steuerung und Tempo für { $categoryType ->
     [v] diesen Dienst
-   *[other] { $subject }
+   *[other] { $subject-mid }
 }?
 quiz-i-tier-note = Eingabe ist immer nötig, daher fallen `0` und `1` weg.
-quiz-i-assisted-heading = Bietet { $subject } Steuerungshilfen?
+quiz-i-assisted-heading = Bietet { $subject-mid } Steuerungshilfen?
 quiz-i-assisted-yes-desc = Frei belegbare Tasten, Umschalten statt Halten, Tempo-Regler oder Hilfsfunktionen
 quiz-i-assisted-no-desc = Keine eingebauten Steuerungshilfen
 quiz-i-methods-heading = Welche Eingabegeräte funktionieren damit?
@@ -209,18 +208,25 @@ quiz-i-methods-group = Eingabeoption { $index }
 quiz-i-methods-remove = Eingabeoption entfernen
 quiz-i-methods-add = + Weitere Eingabeoption hinzufügen
 
-quiz-l-tier-heading = Wie komplex ist die Sprache in { $subject }?
-quiz-l-assisted-heading = Bietet { $subject } Sprachhilfen?
+quiz-l-tier-heading = Wie komplex ist die Sprache { $categoryType ->
+    [g] in diesem Spiel
+    [s] in dieser Software
+    [w] auf dieser Website
+    [v] in diesem Dienst
+    [e] in diesem Erlebnis
+   *[t] in dieser Sache
+}?
+quiz-l-assisted-heading = Bietet { $subject-mid } Sprachhilfen?
 quiz-l-assisted-yes-desc = Legastheniefreundliche Schriften, Leichte Sprache oder Wort-Erklärungen
 quiz-l-assisted-no-desc = Keine eingebauten Sprachhilfen
-quiz-l-count-heading = Wie viele Sprachen hat { $subject }?
+quiz-l-count-heading = Wie viele Sprachen hat { $subject-mid }?
 quiz-l-count-aria = Anzahl unterstützter Sprachen
 quiz-l-count-error = Gib eine ganze Zahl ab 1 ein.
 quiz-l-count-note = Wird als `({ $count })` geschrieben.
 quiz-l-codes-heading = Welche { $count ->
     [one] Sprache hat
    *[other] Sprachen hat
-} { $subject }?
+} { $subject-mid }?
 quiz-l-search-placeholder = Sprachen suchen (z. B. Deutsch, ja, Spanisch)
 quiz-l-search-aria = Sprachen durchsuchen
 quiz-l-selected-count = { $selected } / { $total } ausgewählt
@@ -229,10 +235,8 @@ quiz-l-empty = Keine Sprachen passen zu „{ $query }“.
 quiz-yes = Ja
 quiz-no = Nein
 quiz-result-heading = Dein VAIL-Tag ist fertig
-quiz-open-explainer = Im Explainer öffnen
-quiz-snippet-md = Markdown
-quiz-snippet-html = HTML
-quiz-snippet-url = Explainer-Link
+quiz-open-explainer = Im Erklärer öffnen
+quiz-snippet-url = Erklärer-Link
 quiz-snippet-tag = Nur der Tag
 quiz-copy = Kopieren
 quiz-copied = Kopiert!

@@ -9,7 +9,7 @@ const STATIC_DIR = path.join(ROOT, 'static');
 const LOCAL_CACHE_PATH = path.join(ROOT, '.registry-cache.json');
 const STATIC_CACHE_PATH = path.join(STATIC_DIR, 'registry-cache.json');
 const OUTPUT_PATH = path.join(STATIC_DIR, 'registry.json');
-const REMOTE_CACHE_URL = 'https://vail.cc.cd/registry-cache.json';
+const REMOTE_CACHE_URL = 'https://thereddeveloper.github.io/vail/registry-cache.json';
 
 const THIRTY_DAYS_MS = 30 * 24 * 60 * 60 * 1000;
 const FETCH_TIMEOUT_MS = 8000;

@@ -31,7 +31,6 @@ lang-search-aria = o alasa e toki pi ilo ni
 lang-empty = toki ni li lon ala
 
 # Home page
-site-title = VAIL - Vision · Audio · Input · Language
 site-description = VAIL li sitelen lili pi lukin pona tawa musi, tawa ilo, tawa ijo ante.
 home-lead = sitelen lili tawa musi, tawa ilo, tawa ijo ante. sitelen VAIL li pana e sona ni: ijo li wile e lukin seme, e kute seme, e nasin luka seme, e nasin toki seme.
 home-example = ijo lukin:
@@ -59,7 +58,7 @@ tier-std-desc = wile pi tenpo ale tawa ilo anu musi.
 tier-heavy-label = suli
 tier-heavy-desc = wile wawa: tenpo lili taso, kalama wile, sitelen lili mute, anu toki suli.
 tier-assisted-label = pona
-tier-assisted-desc = o pana e ni lon suli wile ale tan ni: nasin pi ken kepeken li lon.
+tier-assisted-desc = nasin pi pona kepeken li lon la, o pana e ni lon suli wile ale.
 
 home-devices-title = sitelen pi ilo luka
 home-devices-note = poka = en (`mk`), palisa = anu (`m/t`).
@@ -95,7 +94,7 @@ explainer-read-overview = o lukin e sona VAIL
 tag-aria = sitelen VAIL { $tag }
 
 error-empty-tag = sitelen VAIL li jo ala e insa.
-error-slot-count = mi wile e kipisi 4 kepeken `:` (V:A:I:L), taso { $count } li lon.
+error-slot-count = mi wile e kipisi 4 kepeken sitelen ":" (V:A:I:L), taso { $count } li lon.
 error-invalid-input-tier = luka (I) li ken ala kepeken 0 anu 1; pali luka li wile lon tenpo ale.
 error-invalid-syntax = kipisi li sama ala nasin VAIL.
 
@@ -104,7 +103,7 @@ subject = { $categoryType ->
     [s] ilo ni
     [w] lipu linluwi ni
     [v] pali ni
-    [e] pilin ni
+    [e] pilin ma ni
    *[t] ijo ni
 }
 subject-mid = { $categoryType ->
@@ -195,7 +194,7 @@ quiz-i-assisted-heading = { $subject } li jo e nasin pi pona luka anu seme?
 quiz-i-assisted-yes-desc = ante nena, ken luka wan, ante tenpo, anu ilo pona
 quiz-i-assisted-no-desc = nasin pi pona luka li lon ala
 quiz-i-methods-heading = ilo luka seme li ken kepeken?
-quiz-i-methods-placeholder = sama: ilo tawa luka + ilo sitelen, luka supa
+quiz-i-methods-placeholder = sama: ilo luka + ilo sitelen, luka supa
 quiz-i-methods-group = nasin luka { $index }
 quiz-i-methods-remove = o weka e nasin luka
 quiz-i-methods-add = + o pana e nasin luka ante
@@ -218,8 +217,6 @@ quiz-yes = lon
 quiz-no = ala
 quiz-result-heading = sitelen VAIL sina li pini
 quiz-open-explainer = o open lon ilo sona
-quiz-snippet-md = Markdown
-quiz-snippet-html = HTML
 quiz-snippet-url = linluwi pi ilo sona
 quiz-snippet-tag = sitelen taso
 quiz-copy = o pana tawa poki
@@ -393,7 +390,7 @@ lang-ti = toki Sikinja
 lang-tk = toki Tukimen
 lang-tl = toki Takalo
 lang-tn = toki Suwana
-lang-to = toki Tonka 
+lang-to = toki Tonka
 lang-tp = toki pona
 lang-tr = toki Tuki
 lang-ts = toki Sonka pi ma Apika

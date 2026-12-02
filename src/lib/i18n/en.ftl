@@ -31,7 +31,6 @@ lang-search-aria = Search interface languages
 lang-empty = No matching languages
 
 # Home page
-site-title = VAIL - Vision · Audio · Input · Language
 site-description = VAIL is a short, easy-to-read accessibility tag for games, software, and interactive things.
 home-lead = A short accessibility tag for games, software, and interactive things. A VAIL tag shows what something needs from your sight, hearing, physical input, and language.
 home-example = Example:
@@ -185,39 +184,39 @@ quiz-cat-experience-desc = VR/AR, escape room, or museum
 quiz-cat-thing = Thing
 quiz-cat-thing-desc = Device, ticket machine, or other thing
 
-quiz-v-tier-heading = How much sight does { $subject } need?
-quiz-v-assisted-heading = Does { $subject } include vision options?
+quiz-v-tier-heading = How much sight does { $subject-mid } need?
+quiz-v-assisted-heading = Does { $subject-mid } include vision options?
 quiz-v-assisted-yes-desc = Colorblind modes, resizable UI, high contrast, or screen narration
 quiz-v-assisted-no-desc = No built-in vision options
 
-quiz-a-tier-heading = How much hearing does { $subject } need?
-quiz-a-assisted-heading = Does { $subject } include sound options?
+quiz-a-tier-heading = How much hearing does { $subject-mid } need?
+quiz-a-assisted-heading = Does { $subject-mid } include sound options?
 quiz-a-assisted-yes-desc = Captions, visual sound cues, or separate volume sliders
 quiz-a-assisted-no-desc = No built-in sound options
 
-quiz-i-tier-heading = How demanding are the controls and timing for { $subject }?
+quiz-i-tier-heading = How demanding are the controls and timing for { $subject-mid }?
 quiz-i-tier-note = Input is always needed, so `0` and `1` do not apply.
-quiz-i-assisted-heading = Does { $subject } include control options?
+quiz-i-assisted-heading = Does { $subject-mid } include input options?
 quiz-i-assisted-yes-desc = Custom keybinds, toggle instead of hold, speed sliders, or assist modes
-quiz-i-assisted-no-desc = No built-in control options
+quiz-i-assisted-no-desc = No built-in input options
 quiz-i-methods-heading = Which input devices work with it?
 quiz-i-methods-placeholder = e.g. Mouse + Keyboard, Touch
 quiz-i-methods-group = Input option { $index }
 quiz-i-methods-remove = Remove input option
 quiz-i-methods-add = + Add another input option
 
-quiz-l-tier-heading = How complex is the language in { $subject }?
-quiz-l-assisted-heading = Does { $subject } include language options?
+quiz-l-tier-heading = How complex is the language in { $subject-mid }?
+quiz-l-assisted-heading = Does { $subject-mid } include language options?
 quiz-l-assisted-yes-desc = Dyslexia-friendly fonts, plain language, or word guides
 quiz-l-assisted-no-desc = No built-in language options
-quiz-l-count-heading = How many languages does { $subject } have?
+quiz-l-count-heading = How many languages does { $subject-mid } have?
 quiz-l-count-aria = Number of supported languages
 quiz-l-count-error = Enter a whole number of 1 or more.
 quiz-l-count-note = Written as `({ $count })`.
 quiz-l-codes-heading = Which { $count ->
     [one] language
    *[other] languages
-} does { $subject } have?
+} does { $subject-mid } have?
 quiz-l-search-placeholder = Search languages (e.g. English, ja, Spanish)
 quiz-l-search-aria = Search languages
 quiz-l-selected-count = { $selected } / { $total } selected
@@ -227,8 +226,6 @@ quiz-yes = Yes
 quiz-no = No
 quiz-result-heading = Your VAIL tag is ready
 quiz-open-explainer = Open in Explainer
-quiz-snippet-md = Markdown
-quiz-snippet-html = HTML
 quiz-snippet-url = Explainer Link
 quiz-snippet-tag = Plain Tag
 quiz-copy = Copy

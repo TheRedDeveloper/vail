@@ -31,7 +31,6 @@ lang-search-aria = Chercher parmi les langues de l'interface
 lang-empty = Aucune langue correspondante
 
 # Home page
-site-title = VAIL - Vision · Audio · Input · Language
 site-description = VAIL est un tag d'accessibilité court et facile à lire pour les jeux, logiciels et choses interactives.
 home-lead = Un tag d'accessibilité court pour les jeux, logiciels et choses interactives. Un tag VAIL montre ce que quelque chose demande en vue, en ouïe, en contrôles et en langue.
 home-example = Exemple :
@@ -39,16 +38,16 @@ home-example-aria = Inspecter le tag VAIL d'exemple { $tag }
 
 home-demands = Critères
 pillar-vision = Vue
-pillar-vision-desc = Combien de vue est nécessaire, du jouable à l'aveugle aux visuels chargés.
+pillar-vision-desc = Quel niveau de vue est nécessaire, du jouable à l'aveugle aux visuels chargés.
 pillar-audio = Son
-pillar-audio-desc = Combien d'écoute est nécessaire, du sans-son aux indices sonores.
+pillar-audio-desc = Quel niveau d'audition est nécessaire, du sans-son aux indices sonores.
 pillar-input = Contrôles
 pillar-input-desc = À quel point les contrôles sont rapides ou complexes, plus les appareils compatibles.
 pillar-language = Langue
 pillar-language-desc = À quel point la langue est complexe et quelles langues sont incluses.
 
 home-scale = Échelle
-tier-0-label = Inutile
+tier-0-label = Non nécessaire
 tier-0-desc = Pas nécessaire pour l'expérience complète ; rien n'est perdu sans (ex. `A0` silencieux ou entièrement sous-titré, `L0` sans mots).
 tier-1-label = Optionnel
 tier-1-desc = Ajoute du sens, de l'ambiance ou du ressenti, mais fonctionne entièrement sans (ex. musique en `A1`, visuels en `V1`).
@@ -61,7 +60,7 @@ tier-heavy-desc = Forte demande : chronos stricts, indices sonores obligatoires,
 tier-assisted-label = Assisté
 tier-assisted-desc = À ajouter à n'importe quel niveau quand des options d'aide intégrées sont incluses.
 
-home-devices-title = Codes des appareils d'entrée
+home-devices-title = Codes des périphériques d'entrée
 home-devices-note = Ensemble = ET (`mk`), barre oblique = OU (`m/t`).
 home-lang-codes-title = Codes de langue
 home-lang-codes-note = Les codes de langue à deux lettres suivent le niveau `L`.
@@ -126,19 +125,19 @@ desc-a-0 = { $subject } ne demande aucun son. Les personnes sourdes peuvent tout
 desc-a-1 = { $subject } a du son qui ajoute du sens ou du ressenti, mais fonctionne entièrement sans entendre.
 desc-a-low = { $subject } ne demande qu'une écoute basique.
 desc-a-std = { $subject } utilise une audition normale pour des dialogues et indices sonores classiques.
-desc-a-heavy = { $subject } exige le son, par exemple pour le rythme ou pour repérer la direction d'un bruit.
+desc-a-heavy = { $subject } demande une bonne audition, par exemple pour le rythme ou pour repérer la direction d'un bruit.
 
 desc-i-low = { $subject } utilise des actions calmes et simples.
 desc-i-std = { $subject } utilise une vitesse normale et des contrôles courants.
 desc-i-heavy = { $subject } demande des réflexes rapides, des chronos stricts ou des contrôles intenses.
 
-desc-l-0 = { $subject } ne contient aucun mot nulle part.
+desc-l-0 = { $subject } ne contient aucun mot.
 desc-l-1 = { $subject } contient des mots, mais fonctionne uniquement avec des icônes et des images.
 desc-l-low = { $subject } utilise seulement des mots simples, des libellés courts et des indications claires.
 desc-l-std = { $subject } utilise une langue normale pour des menus et dialogues courants.
 desc-l-heavy = { $subject } utilise une langue exigeante, comme de longs textes, des jeux de mots ou un débit rapide.
 
-assisted-v = Inclut des options visuelles comme des modes daltoniens ou une interface redimensionnable.
+assisted-v = Inclut des options visuelles comme des modes pour daltoniens ou une interface redimensionnable.
 assisted-a = Inclut des options sonores comme des sous-titres ou des réglages de volume séparés.
 assisted-i = Inclut des options de contrôle comme des touches personnalisables ou des aides.
 assisted-l = Inclut des options de langue comme des polices adaptées à la dyslexie ou un langage simple.
@@ -162,10 +161,10 @@ search-pagination = Pagination
 search-prev = Précédent
 search-next = Suivant
 search-page-of = Page { $current } sur { $total }
-search-status = Affichage de { $shown } sur { $total } { $total ->
+search-status = Affichage de { $shown } { $total ->
     [one] entrée
    *[other] entrées
-}, page { $current } sur { $totalPages }.
+} sur { $total }, page { $current } sur { $totalPages }.
 search-status-empty = Aucune entrée correspondante.
 
 # Quiz page
@@ -185,51 +184,52 @@ quiz-cat-experience-desc = VR/AR, escape game ou musée
 quiz-cat-thing = Chose
 quiz-cat-thing-desc = Appareil, borne de tickets ou autre chose
 
-quiz-v-tier-heading = De combien de vue { $subject } a besoin ?
-quiz-v-assisted-heading = Est-ce que { $subject } inclut des options visuelles ?
-quiz-v-assisted-yes-desc = Modes daltoniens, interface redimensionnable, contraste élevé ou lecture d'écran
+quiz-v-tier-heading = Quel niveau de vue faut-il pour { $subject-mid } ?
+quiz-v-assisted-heading = Est-ce que { $subject-mid } inclut des options visuelles ?
+quiz-v-assisted-yes-desc = Modes pour daltoniens, interface redimensionnable, contraste élevé ou lecture d'écran
 quiz-v-assisted-no-desc = Aucune option visuelle intégrée
 
-quiz-a-tier-heading = De combien d'écoute { $subject } a besoin ?
-quiz-a-assisted-heading = Est-ce que { $subject } inclut des options sonores ?
+quiz-a-tier-heading = Quel niveau d'audition faut-il pour { $subject-mid } ?
+quiz-a-assisted-heading = Est-ce que { $subject-mid } inclut des options sonores ?
 quiz-a-assisted-yes-desc = Sous-titres, indices sonores visuels ou volumes séparés
 quiz-a-assisted-no-desc = Aucune option sonore intégrée
 
-quiz-i-tier-heading = À quel point les contrôles et le rythme sont exigeants pour { $subject } ?
+quiz-i-tier-heading = À quel point les contrôles et le rythme sont-ils exigeants pour { $subject-mid } ?
 quiz-i-tier-note = Une entrée est toujours nécessaire, donc `0` et `1` ne s'appliquent pas.
-quiz-i-assisted-heading = Est-ce que { $subject } inclut des options de contrôle ?
+quiz-i-assisted-heading = Est-ce que { $subject-mid } inclut des options de contrôle ?
 quiz-i-assisted-yes-desc = Touches personnalisables, bascule au lieu de maintenir, vitesse réglable ou aides
 quiz-i-assisted-no-desc = Aucune option de contrôle intégrée
-quiz-i-methods-heading = Quels appareils d'entrée fonctionnent avec ?
+quiz-i-methods-heading = Quels périphériques d'entrée sont compatibles ?
 quiz-i-methods-placeholder = ex. Souris + Clavier, Tactile
 quiz-i-methods-group = Option d'entrée { $index }
 quiz-i-methods-remove = Supprimer l'option d'entrée
 quiz-i-methods-add = + Ajouter une autre option d'entrée
 
-quiz-l-tier-heading = À quel point la langue est complexe dans { $subject } ?
-quiz-l-assisted-heading = Est-ce que { $subject } inclut des options de langue ?
+quiz-l-tier-heading = À quel point la langue est-elle complexe dans { $subject-mid } ?
+quiz-l-assisted-heading = Est-ce que { $subject-mid } inclut des options de langue ?
 quiz-l-assisted-yes-desc = Polices pour la dyslexie, langage simple ou guides de mots
 quiz-l-assisted-no-desc = Aucune option de langue intégrée
-quiz-l-count-heading = Combien de langues { $subject } propose ?
+quiz-l-count-heading = Combien de langues sont disponibles dans { $subject-mid } ?
 quiz-l-count-aria = Nombre de langues prises en charge
 quiz-l-count-error = Entre un nombre entier à partir de 1.
 quiz-l-count-note = S'écrit `({ $count })`.
 quiz-l-codes-heading = { $count ->
-    [one] Quelle langue
-   *[other] Quelles langues
-} { $subject } propose ?
+    [one] Quelle langue est disponible
+   *[other] Quelles langues sont disponibles
+} dans { $subject-mid } ?
 quiz-l-search-placeholder = Chercher des langues (ex. Français, ja, Espagnol)
 quiz-l-search-aria = Chercher des langues
-quiz-l-selected-count = { $selected } / { $total } sélectionnées
+quiz-l-selected-count = { $selected } / { $total } { $selected ->
+    [one] sélectionnée
+   *[other] sélectionnées
+}
 quiz-l-empty = Aucune langue ne correspond à « { $query } ».
 
 quiz-yes = Oui
 quiz-no = Non
 quiz-result-heading = Ton tag VAIL est prêt
-quiz-open-explainer = Ouvrir dans l'explicateur
-quiz-snippet-md = Markdown
-quiz-snippet-html = HTML
-quiz-snippet-url = Lien d'explication
+quiz-open-explainer = Ouvrir dans l'analyseur
+quiz-snippet-url = Lien de l'analyseur
 quiz-snippet-tag = Tag brut
 quiz-copy = Copier
 quiz-copied = Copié !

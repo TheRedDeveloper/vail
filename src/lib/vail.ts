@@ -357,6 +357,7 @@ export function describePillar(
   };
 
   const subject = formatSubject(categorySlug, 'start');
+  const subjectMid = formatSubject(categorySlug, 'mid');
   const tierSuffix = TIER_KEY_SUFFIX[pillar.tier];
   const codeLower = pillar.code.toLowerCase();
 
@@ -375,6 +376,7 @@ export function describePillar(
         ? i18n.t('error-invalid-input-tier')
         : i18n.t(`desc-${codeLower}-${tierSuffix}`, {
             subject,
+            'subject-mid': subjectMid,
             categoryType: categorySlug
           }),
     assistedText: pillar.assisted ? i18n.t(`assisted-${codeLower}`) : null,

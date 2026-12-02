@@ -1,0 +1,1 @@
+import{tt as e}from"./DxdCDtxI.js";var t=e({query:``});export{t};

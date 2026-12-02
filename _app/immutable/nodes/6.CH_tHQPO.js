@@ -1,1 +1,0 @@
-import"../chunks/BDM50-0u.js";import{t as e}from"../chunks/C51Gf_mq.js";function t(t){e(t,{categoryLabel:`software`,categorySlug:`s`})}export{t as component};

@@ -6,6 +6,7 @@
   import '@fontsource-variable/atkinson-hyperlegible-mono';
   import '../app.css';
   import { onMount, tick } from 'svelte';
+  import { afterNavigate } from '$app/navigation';
   import { page } from '$app/state';
   import { resolve } from '$app/paths';
   import { mdiCheck, mdiEye, mdiFormSelect, mdiMagnify, mdiTranslate } from '@mdi/js';
@@ -140,6 +141,13 @@
   );
   const canonicalUrl = $derived(`${SITE_URL}${canonicalPath}`);
   const ogImageUrl = `${SITE_URL}/og-image.png`;
+
+  afterNavigate(({ from }) => {
+    if (!from) return;
+    window.goatcounter?.count({
+      path: location.pathname + location.search
+    });
+  });
 </script>
 
 <svelte:window onkeydown={handleWindowKeydown} onclick={handleWindowClick} />

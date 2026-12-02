@@ -2,11 +2,13 @@ import { FluentBundle, FluentResource } from '@fluent/bundle';
 import { negotiateLanguages } from '@fluent/langneg';
 import enFtl from './en.ftl?raw';
 
-export const SUPPORTED_LOCALES = ['en', 'de'] as const;
+export const SUPPORTED_LOCALES = ['en', 'de', 'fr', 'tp'] as const;
 export type Locale = (typeof SUPPORTED_LOCALES)[number];
 
 /** Optional native-name overrides for languages not in browser CLDR (e.g. conlangs). */
-const LANGUAGE_ENDONYMS: Partial<Record<Locale, string>> = {};
+const LANGUAGE_ENDONYMS: Partial<Record<Locale, string>> = {
+  tp: 'toki pona'
+};
 
 export const LOCALE_STORAGE_KEY = 'vail-locale-v1';
 
@@ -69,15 +71,29 @@ class I18nStore {
 
     let target: Locale = 'en';
     let hasSaved = false;
+    let fromUrl = false;
 
     try {
-      const saved = localStorage.getItem(LOCALE_STORAGE_KEY);
-      if (isSupportedLocale(saved)) {
-        target = saved;
+      const urlLang = new URLSearchParams(window.location.search).get('lang')?.trim().toLowerCase();
+      if (isSupportedLocale(urlLang)) {
+        target = urlLang;
         hasSaved = true;
+        fromUrl = true;
       }
     } catch {
-      // ignore storage errors
+      // ignore invalid URL search
+    }
+
+    if (!hasSaved) {
+      try {
+        const saved = localStorage.getItem(LOCALE_STORAGE_KEY);
+        if (isSupportedLocale(saved)) {
+          target = saved;
+          hasSaved = true;
+        }
+      } catch {
+        // ignore storage errors
+      }
     }
 
     if (!hasSaved && typeof navigator !== 'undefined') {
@@ -90,8 +106,8 @@ class I18nStore {
       }
     }
 
-    if (target !== 'en') {
-      await this.setLocale(target, { persist: false });
+    if (target !== 'en' || fromUrl) {
+      await this.setLocale(target, { persist: fromUrl });
     } else {
       document.documentElement.lang = 'en';
     }

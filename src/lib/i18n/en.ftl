@@ -1,3 +1,5 @@
+# Made by me (RedDev)
+
 # Shared / Navigation
 skip-to-main = Skip to main content
 nav-primary = Primary
@@ -31,7 +33,7 @@ lang-empty = No matching languages
 # Home page
 site-title = VAIL - Vision · Audio · Input · Language
 site-description = VAIL is a short, easy-to-read accessibility tag for games, software, and interactive things.
-home-lead = A short accessibility tag for games, software, and interactive things. A VAIL tag shows what something needs from your sight, hearing, physical input, and reading.
+home-lead = A short accessibility tag for games, software, and interactive things. A VAIL tag shows what something needs from your sight, hearing, physical input, and language.
 home-example = Example:
 home-example-aria = Inspect example VAIL tag { $tag }
 
@@ -43,7 +45,7 @@ pillar-audio-desc = How much hearing is needed, from silent-friendly to sound-ba
 pillar-input = Input
 pillar-input-desc = How fast or complex the controls are, plus supported devices.
 pillar-language = Language
-pillar-language-desc = How much reading is needed and which languages are included.
+pillar-language-desc = How complex the language is and which languages are included.
 
 home-scale = Scale
 tier-0-label = Unnecessary
@@ -55,13 +57,13 @@ tier-low-desc = Very light need: big UI, relaxed pace, or short simple labels.
 tier-std-label = Standard
 tier-std-desc = Normal everyday expectations for software or games.
 tier-heavy-label = Heavy
-tier-heavy-desc = High demand: strict timers, required sound cues, tiny UI, or lots of reading.
+tier-heavy-desc = High demand: strict timers, required sound cues, tiny UI, or heavy language.
 tier-assisted-label = Assisted
 tier-assisted-desc = Add to any level when built-in accessibility options are included.
 
-home-devices-title = Input Device Codes (I)
+home-devices-title = Input Device Codes
 home-devices-note = Together = AND (`mk`), slash = OR (`m/t`).
-home-lang-codes-title = Language Codes (L)
+home-lang-codes-title = Language Codes
 home-lang-codes-note = Two-letter language codes follow the `L` level.
 home-lang-code-0 = No words (no code)
 home-lang-code-1-3 = Codes joined with `/` (e.g. `Len/de`)
@@ -124,7 +126,7 @@ desc-a-0 = { $subject } needs no sound at all. Deaf users can use and talk about
 desc-a-1 = { $subject } has sound that adds meaning or feel, but works fully without sound.
 desc-a-low = { $subject } only needs basic sound awareness.
 desc-a-std = { $subject } uses normal hearing for typical speech and sound cues.
-desc-a-heavy = { $subject } requires sound, like rhythm timing or listening for sound direction.
+desc-a-heavy = { $subject } requires good hearing, like rhythm timing or listening for sound direction.
 
 desc-i-low = { $subject } uses calm, simple actions.
 desc-i-std = { $subject } uses normal speed and everyday controls.
@@ -133,13 +135,13 @@ desc-i-heavy = { $subject } needs fast reactions, strict timers, or intense cont
 desc-l-0 = { $subject } has no words anywhere.
 desc-l-1 = { $subject } has words, but works using icons and visuals alone.
 desc-l-low = { $subject } only uses simple words, short labels, and clear prompts.
-desc-l-std = { $subject } uses normal reading for everyday menus and text.
-desc-l-heavy = { $subject } has heavy reading, like long text, wordplay, or fast reading.
+desc-l-std = { $subject } uses normal language for everyday menus and dialogue.
+desc-l-heavy = { $subject } uses heavy language, like long text, wordplay, or fast speech.
 
 assisted-v = Includes vision options like colorblind modes or resizable UI.
 assisted-a = Includes sound options like captions or separate volume sliders.
 assisted-i = Includes input options like custom keybinds or assist modes.
-assisted-l = Includes reading options like dyslexia-friendly fonts or plain language.
+assisted-l = Includes language options like dyslexia-friendly fonts or plain language.
 
 extra-accepted-input = Accepted input: { $methods }.
 extra-or = or
@@ -204,10 +206,10 @@ quiz-i-methods-group = Input option { $index }
 quiz-i-methods-remove = Remove input option
 quiz-i-methods-add = + Add another input option
 
-quiz-l-tier-heading = How much reading does { $subject } need?
-quiz-l-assisted-heading = Does { $subject } include reading options?
+quiz-l-tier-heading = How complex is the language in { $subject }?
+quiz-l-assisted-heading = Does { $subject } include language options?
 quiz-l-assisted-yes-desc = Dyslexia-friendly fonts, plain language, or word guides
-quiz-l-assisted-no-desc = No built-in reading options
+quiz-l-assisted-no-desc = No built-in language options
 quiz-l-count-heading = How many languages does { $subject } have?
 quiz-l-count-aria = Number of supported languages
 quiz-l-count-error = Enter a whole number of 1 or more.
@@ -235,3 +237,6 @@ quiz-back = Back
 quiz-start-over = Start Over
 quiz-continue = Continue
 quiz-finish = Finish
+
+# Toki Pona lacks CLDR data
+lang-tp = Toki Pona

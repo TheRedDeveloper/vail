@@ -1,3 +1,5 @@
+# Made by me (RedDev)
+
 # Shared / Navigation
 skip-to-main = Zum Hauptinhalt springen
 nav-primary = Hauptnavigation
@@ -31,7 +33,7 @@ lang-empty = Keine passenden Sprachen
 # Home page
 site-title = VAIL - Vision · Audio · Input · Language
 site-description = VAIL ist ein kurzer, leicht lesbarer Tag für Barrierefreiheit bei Spielen, Software und interaktiven Dingen.
-home-lead = Ein kompakter Tag für Barrierefreiheit bei Spielen, Software und interaktiven Dingen. Ein VAIL-Tag zeigt dir vorab, was etwas von deinem Sehen, Hören, deiner Eingabe und deinem Lesen erwartet.
+home-lead = Ein kompakter Tag für Barrierefreiheit bei Spielen, Software und interaktiven Dingen. Ein VAIL-Tag zeigt dir vorab, was etwas von deinem Sehen, Hören, deiner Eingabe und deinem Sprachverständnis erwartet.
 home-example = Beispiel:
 home-example-aria = Beispiel-VAIL-Tag { $tag } ansehen
 
@@ -43,7 +45,7 @@ pillar-audio-desc = Wie viel Hören nötig ist, von komplett lautlos bis zu wich
 pillar-input = Eingabe
 pillar-input-desc = Wie schnell oder schwer die Steuerung ist, plus unterstützte Geräte.
 pillar-language = Sprache
-pillar-language-desc = Wie viel Lesen nötig ist und welche Sprachen enthalten sind.
+pillar-language-desc = Wie komplex die Sprache ist und welche Sprachen enthalten sind.
 
 home-scale = Skala
 tier-0-label = Nicht nötig
@@ -55,13 +57,13 @@ tier-low-desc = Sehr wenig nötig: große Oberfläche, ruhiges Tempo oder kurze,
 tier-std-label = Standard
 tier-std-desc = Normale Anforderungen für alltägliche Software oder Spiele.
 tier-heavy-label = Hoch
-tier-heavy-desc = Hohe Anforderung: knappe Timer, nötige Soundhinweise, winzige UI oder viel Text.
+tier-heavy-desc = Hohe Anforderung: knappe Timer, nötige Soundhinweise, winzige UI oder komplexe Sprache.
 tier-assisted-label = Unterstützt
 tier-assisted-desc = Überall anhängen, wenn eingebaute Barrierefreiheits-Optionen vorhanden sind.
 
-home-devices-title = Eingabegeräte-Codes (I)
+home-devices-title = Eingabegeräte-Codes
 home-devices-note = Zusammen = UND (`mk`), Schrägstrich = ODER (`m/t`).
-home-lang-codes-title = Sprachcodes (L)
+home-lang-codes-title = Sprachcodes
 home-lang-codes-note = Sprachcodes mit 2 Buchstaben folgen der `L`-Stufe.
 home-lang-code-0 = Ohne Wörter (kein Code)
 home-lang-code-1-3 = Codes mit `/` verbunden (z. B. `Len/de`)
@@ -133,13 +135,13 @@ desc-i-heavy = { $subject } braucht schnelle Reaktionen, knappe Timer oder anspr
 desc-l-0 = { $subject } enthält nirgendwo Wörter.
 desc-l-1 = { $subject } enthält Wörter, klappt aber allein über Symbole und Bilder.
 desc-l-low = { $subject } nutzt nur einfache Wörter, kurze Beschriftungen und klare Hinweise.
-desc-l-std = { $subject } nutzt normales Lesen für übliche Menüs und Texte.
-desc-l-heavy = { $subject } hat viel Text, z. B. lange Passagen, Wortspiele oder schnelles Lesen.
+desc-l-std = { $subject } nutzt normale Sprache für übliche Menüs und Dialoge.
+desc-l-heavy = { $subject } nutzt komplexe Sprache, z. B. lange Texte, Wortspiele oder schnelles Sprechen.
 
 assisted-v = Bietet Sehhilfen wie Farbenblind-Optionen oder anpassbare UI.
 assisted-a = Bietet Tonhilfen wie Untertitel oder getrennte Lautstärkeregler.
 assisted-i = Bietet Steuerungshilfen wie frei belegbare Tasten oder Hilfsfunktionen.
-assisted-l = Bietet Lesehilfen wie legastheniefreundliche Schriften oder Leichte Sprache.
+assisted-l = Bietet Sprachhilfen wie legastheniefreundliche Schriften oder Leichte Sprache.
 
 extra-accepted-input = Unterstützte Eingabe: { $methods }.
 extra-or = oder
@@ -207,10 +209,10 @@ quiz-i-methods-group = Eingabeoption { $index }
 quiz-i-methods-remove = Eingabeoption entfernen
 quiz-i-methods-add = + Weitere Eingabeoption hinzufügen
 
-quiz-l-tier-heading = Wie viel Lesen braucht { $subject }?
-quiz-l-assisted-heading = Bietet { $subject } Lesehilfen?
+quiz-l-tier-heading = Wie komplex ist die Sprache in { $subject }?
+quiz-l-assisted-heading = Bietet { $subject } Sprachhilfen?
 quiz-l-assisted-yes-desc = Legastheniefreundliche Schriften, Leichte Sprache oder Wort-Erklärungen
-quiz-l-assisted-no-desc = Keine eingebauten Lesehilfen
+quiz-l-assisted-no-desc = Keine eingebauten Sprachhilfen
 quiz-l-count-heading = Wie viele Sprachen hat { $subject }?
 quiz-l-count-aria = Anzahl unterstützter Sprachen
 quiz-l-count-error = Gib eine ganze Zahl ab 1 ein.

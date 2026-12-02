@@ -26,7 +26,7 @@ const ISO_639_1_CODES = [
   'qu',
   'rm', 'rn', 'ro', 'ru', 'rw',
   'sa', 'sc', 'sd', 'se', 'sg', 'si', 'sk', 'sl', 'sm', 'sn', 'so', 'sq', 'sr', 'ss', 'st', 'su', 'sv', 'sw',
-  'ta', 'te', 'tg', 'th', 'ti', 'tk', 'tl', 'tn', 'to', 'tr', 'ts', 'tt', 'tw', 'ty',
+  'ta', 'te', 'tg', 'th', 'ti', 'tk', 'tl', 'tn', 'to', 'tp', 'tr', 'ts', 'tt', 'tw', 'ty',
   'ug', 'uk', 'ur', 'uz',
   've', 'vi', 'vo',
   'wa', 'wo',

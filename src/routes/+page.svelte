@@ -135,7 +135,7 @@
 
   <section class="section two-col">
     <div class="card">
-      <h3>{i18n.t('home-devices-title')}</h3>
+      <h3>{i18n.t('home-devices-title')} (<code>I</code>)</h3>
       <p class="muted device-note"><RichText text={i18n.t('home-devices-note')} /></p>
       <div class="device-grid">
         {#each deviceKeys as [code, key]}
@@ -145,7 +145,7 @@
     </div>
 
     <div class="card">
-      <h3>{i18n.t('home-lang-codes-title')}</h3>
+      <h3>{i18n.t('home-lang-codes-title')} (<code>L</code>)</h3>
       <p class="muted device-note"><RichText text={i18n.t('home-lang-codes-note')} /></p>
       <div class="lang-list">
         <span class="device-item"><code>0</code><span><RichText text={i18n.t('home-lang-code-0')} /></span></span>

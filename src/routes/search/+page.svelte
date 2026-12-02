@@ -43,6 +43,7 @@
 
   let loadedAllItems = $state<RegistryEntry[] | null>(null);
   const allItems = $derived(loadedAllItems ?? data.initialItems);
+  let proxyFallbackImages = $state<Record<string, boolean>>({});
   const fullLoaded = $derived(loadedAllItems !== null || data.totalCount <= PAGE_SIZE);
   let page = $state(1);
   let failedImages = $state<Record<string, boolean>>({});
@@ -204,7 +205,17 @@
     filtered.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE)
   );
 
+  function getImageSrc(item: RegistryEntry): string | null {
+    if (!item.image) return null;
+    if (proxyFallbackImages[item.url]) return item.image;
+    return `https://wsrv.nl/?url=${encodeURIComponent(item.image)}&w=640&output=webp`;
+  }
+
   function handleImageError(url: string) {
+    if (!proxyFallbackImages[url]) {
+      proxyFallbackImages = { ...proxyFallbackImages, [url]: true };
+      return;
+    }
     failedImages = { ...failedImages, [url]: true };
   }
 
@@ -264,6 +275,7 @@
     <div class="results-grid">
       {#each pagedItems as { item } (item.url)}
         {@const categorySlug = (item.category ?? 't') as CategorySlug}
+        {@const imageSrc = getImageSrc(item)}
         <article class="card entry-card">
           <a
             class="entry-link"
@@ -273,12 +285,13 @@
             aria-label={`${item.title} ${i18n.t('opens-new-tab')}`}
           ></a>
           <div class="entry-media">
-            {#if item.image && !failedImages[item.url]}
+            {#if imageSrc && !failedImages[item.url]}
               <img
                 class="entry-img"
-                src={item.image}
+                src={imageSrc}
                 referrerpolicy="no-referrer"
                 loading="lazy"
+                decoding="async"
                 alt=""
                 onerror={() => handleImageError(item.url)}
               />

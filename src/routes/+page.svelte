@@ -52,7 +52,7 @@
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     name: 'VAIL',
-    url: 'https://thereddeveloper.github.io/vail/',
+    url: 'https://vail.cc.cd/',
     description: 'VAIL is a short, easy-to-read accessibility tag for games, software, and interactive things.'
   })}<\/script>`}
 </svelte:head>

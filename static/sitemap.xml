@@ -1,39 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://thereddeveloper.github.io/vail/</loc>
+    <loc>https://vail.cc.cd/</loc>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://thereddeveloper.github.io/vail/quiz/</loc>
+    <loc>https://vail.cc.cd/quiz/</loc>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://thereddeveloper.github.io/vail/search/</loc>
+    <loc>https://vail.cc.cd/search/</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thereddeveloper.github.io/vail/g/</loc>
+    <loc>https://vail.cc.cd/g/</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://thereddeveloper.github.io/vail/s/</loc>
+    <loc>https://vail.cc.cd/s/</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://thereddeveloper.github.io/vail/w/</loc>
+    <loc>https://vail.cc.cd/w/</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://thereddeveloper.github.io/vail/v/</loc>
+    <loc>https://vail.cc.cd/v/</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://thereddeveloper.github.io/vail/e/</loc>
+    <loc>https://vail.cc.cd/e/</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://thereddeveloper.github.io/vail/t/</loc>
+    <loc>https://vail.cc.cd/t/</loc>
     <priority>0.6</priority>
   </url>
 </urlset>

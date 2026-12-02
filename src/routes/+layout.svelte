@@ -131,7 +131,7 @@
     { value: 'default', labelKey: 'a11y-font-default' },
     { value: 'hyperlegible', labelKey: 'a11y-font-hyperlegible' }
   ];
-  const SITE_URL = 'https://thereddeveloper.github.io/vail';
+  const SITE_URL = 'https://vail.cc.cd';
   const basePrefix = resolve('/').replace(/\/$/, '');
   const canonicalPath = $derived(
     basePrefix && page.url.pathname.startsWith(basePrefix)

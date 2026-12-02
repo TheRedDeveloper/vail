@@ -1,0 +1,268 @@
+var e=`# Made by AI, improvements welcome
+
+# Shared / Navigation
+skip-to-main = Preskoči na glavni sadržaj
+nav-primary = Glavna navigacija
+nav-create = Napravi
+nav-create-aria = Napravi VAIL oznaku
+nav-search = Pretraži
+nav-search-aria = Pretraži registar
+nav-search-placeholder = Pretraži po nazivu ili VAIL oznaci (npr. Celeste, L0, I!*)
+nav-a11y-aria = Opcije prikaza i čitanja
+nav-lang-aria = Jezik: { $name }
+opens-new-tab = (otvara se u novoj kartici)
+
+# Accessibility menu
+a11y-menu-title = Prikaz i čitanje
+a11y-theme-label = Tema
+a11y-theme-dark = Tamna
+a11y-theme-light = Svijetla
+a11y-theme-high-contrast = Visoki kontrast
+a11y-scale-label = Veličina teksta
+a11y-font-label = Font za čitanje
+a11y-font-default = Zadani
+a11y-font-hyperlegible = Hyperlegible
+a11y-reset = Vrati na zadano
+
+# Language menu
+lang-menu-title = Jezik
+lang-search-placeholder = Pretraži jezike...
+lang-search-aria = Pretraži jezike interfejsa
+lang-empty = Nema podudarajućih jezika
+
+# Home page
+site-description = VAIL je kratka, lako čitljiva oznaka pristupačnosti za igre, softver i interaktivne stvari.
+home-lead = Kratka oznaka pristupačnosti za igre, softver i interaktivne stvari. VAIL oznaka pokazuje šta nešto traži od tvog vida, sluha, fizičkog unosa i jezika.
+home-example = Primjer:
+home-example-aria = Pregledaj primjer VAIL oznake { $tag }
+
+home-demands = Zahtjevi
+pillar-vision = Vid
+pillar-vision-desc = Koliko vida je potrebno, od igranja bez vida do pretrpanih ekrana.
+pillar-audio = Sluh
+pillar-audio-desc = Koliko sluha je potrebno, od korištenja bez zvuka do obaveznih zvučnih signala.
+pillar-input = Unos
+pillar-input-desc = Koliko su kontrole brze ili složene i koji uređaji su podržani.
+pillar-language = Jezik
+pillar-language-desc = Koliko je jezik složen i koji jezici su uključeni.
+
+home-scale = Skala
+tier-0-label = Nepotrebno
+tier-0-desc = Nije potrebno za puno iskustvo; bez toga se ništa ne gubi (npr. \`A0\` bez zvuka ili s potpunim titlovima, \`L0\` bez riječi).
+tier-1-label = Opciono
+tier-1-desc = Dodaje značenje, atmosferu ili osjećaj, ali u potpunosti radi i bez toga (npr. muzika u \`A1\`, vizuali u \`V1\`).
+tier-low-label = Nisko
+tier-low-desc = Veoma blagi zahtjevi: veliki interfejs, miran tempo ili kratke, jednostavne oznake.
+tier-std-label = Standardno
+tier-std-desc = Uobičajena svakodnevna očekivanja za softver ili igre.
+tier-heavy-label = Visoko
+tier-heavy-desc = Visoki zahtjevi: strogi tajmeri, obavezni zvučni signali, sitan interfejs ili zahtjevan jezik.
+tier-assisted-label = Uz podršku
+tier-assisted-desc = Dodaj bilo kojem nivou kada su uključene ugrađene opcije pristupačnosti.
+
+home-devices-title = Kodovi ulaznih uređaja
+home-devices-note = Zajedno = I (\`mk\`), kosa crta = ILI (\`m/t\`).
+home-lang-codes-title = Kodovi jezika
+home-lang-codes-note = Dvoslovni kodovi jezika slijede nakon nivoa \`L\`.
+home-lang-code-0 = Bez riječi (bez koda)
+home-lang-code-1-3 = Kodovi spojeni s \`/\` (npr. \`Len/de\`)
+home-lang-code-4-plus = Ukupan broj u zagradama (npr. \`L(12)\`)
+
+# Input devices
+device-m = Miš
+device-k = Tastatura
+device-t = Dodir
+device-p = Olovka
+device-g = Kontroler
+device-w = Volan
+device-w-full = Trkaći volan
+device-n = Pokret
+device-b = Tijelo
+device-c = Kamera
+device-v = Glas
+device-s = Prekidač
+device-s-full = Prilagodljivi prekidač
+device-o = Ostalo
+device-o-full = Ostali unos
+
+# Tag explainer & parser
+explainer-no-tag = Nije zadana VAIL oznaka
+explainer-hint-default = Stavi VAIL oznaku nakon \`#\` u URL-u.
+explainer-invalid-title = Nevažeća VAIL oznaka
+explainer-expected-format = Očekivani format: V[nivo][*]:A[nivo][*]:I[nivo][*][uređaji]:L[nivo][*][jezici]
+explainer-read-overview = Pročitaj pregled VAIL-a
+tag-aria = VAIL oznaka { $tag }
+
+error-empty-tag = Prazna VAIL oznaka.
+error-slot-count = Očekivana 4 dijela odvojena dvotačkama (V:A:I:L), pronađeno { $count }.
+error-invalid-input-tier = Unos (I) ne može koristiti 0 ni 1; unos je uvijek potreban.
+error-invalid-syntax = Jedan ili više dijelova ne odgovara VAIL formatu.
+
+subject = { $categoryType ->
+    [g] Ova igra
+    [s] Ovaj softver
+    [w] Ova web-stranica
+    [v] Ova usluga
+    [e] Ovo iskustvo
+   *[t] Ova stvar
+}
+subject-mid = { $categoryType ->
+    [g] ova igra
+    [s] ovaj softver
+    [w] ova web-stranica
+    [v] ova usluga
+    [e] ovo iskustvo
+   *[t] ova stvar
+}
+
+desc-v-0 = { $subject } uopće ne zahtijeva vid. Slijepi korisnici mogu koristiti i razgovarati o svemu u { $categoryType ->
+    [s] njemu
+    [e] njemu
+   *[other] njoj
+}.
+desc-v-1 = { $subject } ima vizuale koji dodaju značenje ili osjećaj, ali u potpunosti radi i bez vida.
+desc-v-low = { $subject } zahtijeva samo osnovni vid, s velikim oblicima, visokim kontrastom i jednostavnim interfejsom.
+desc-v-std = { $subject } koristi uobičajeni vid za tipične menije, tekst i vizuelne signale.
+desc-v-heavy = { $subject } ima visoke zahtjeve za vid, poput sitnog interfejsa, signala samo bojom ili pretrpanih ekrana.
+
+desc-a-0 = { $subject } uopće ne zahtijeva zvuk. Gluhi korisnici mogu koristiti i razgovarati o svemu u { $categoryType ->
+    [s] njemu
+    [e] njemu
+   *[other] njoj
+}.
+desc-a-1 = { $subject } ima zvuk koji dodaje značenje ili osjećaj, ali u potpunosti radi i bez sluha.
+desc-a-low = { $subject } zahtijeva samo osnovno prepoznavanje zvuka.
+desc-a-std = { $subject } koristi uobičajeni sluh za tipičan govor i zvučne signale.
+desc-a-heavy = { $subject } zahtijeva dobar sluh, poput praćenja ritma ili slušanja smjera zvuka.
+
+desc-i-low = { $subject } koristi mirne, jednostavne radnje.
+desc-i-std = { $subject } koristi uobičajenu brzinu i svakodnevne kontrole.
+desc-i-heavy = { $subject } zahtijeva brze reakcije, stroge tajmere ili intenzivne kontrole.
+
+desc-l-0 = { $subject } nigdje ne sadrži riječi.
+desc-l-1 = { $subject } sadrži riječi, ali radi samo pomoću ikona i slika.
+desc-l-low = { $subject } koristi samo jednostavne riječi, kratke oznake i jasne upute.
+desc-l-std = { $subject } koristi uobičajeni jezik za svakodnevne menije i dijaloge.
+desc-l-heavy = { $subject } koristi zahtjevan jezik, poput dugih tekstova, igara riječima ili brzog govora.
+
+assisted-v = Uključuje opcije za vid poput režima za daltoniste ili interfejsa prilagodljive veličine.
+assisted-a = Uključuje opcije za zvuk poput titlova ili zasebnih klizača jačine zvuka.
+assisted-i = Uključuje opcije unosa poput prilagođenih tipki ili pomoćnih režima.
+assisted-l = Uključuje jezičke opcije poput fontova prilagođenih disleksiji ili jednostavnog jezika.
+
+extra-accepted-input = Prihvaćeni unos: { $methods }.
+extra-or = ili
+extra-no-lang = Nema pisanih ni izgovorenih riječi.
+extra-lang-count = Podržava { $count } { $count ->
+    [one] jezik
+    [few] jezika
+   *[other] jezika
+}.
+extra-lang-list = { $count ->
+    [one] Podržani jezik
+   *[other] Podržani jezici
+}: { $list }.
+
+# Search page
+search-title = Pretraži registar - VAIL
+search-empty-title = Nema pronađenih unosa
+search-empty-body = Ne možeš pronaći što tražiš? Možeš dodati igru, softver ili stvar u registry.csv na GitHubu.
+search-empty-cta = Dodaj na GitHubu
+search-inspect-tag = Pregledaj VAIL oznaku
+search-pagination = Straničenje
+search-prev = Prethodna
+search-next = Sljedeća
+search-page-of = Stranica { $current } od { $total }
+search-status = Prikazuje se { $shown } od { $total } { $total ->
+    [one] unosa
+    [few] unosa
+   *[other] unosa
+}, stranica { $current } od { $totalPages }.
+search-status-empty = Nema pronađenih unosa.
+
+# Quiz page
+quiz-title = Napravi VAIL oznaku - VAIL
+quiz-step-status = Korak { $current } od { $total }
+quiz-cat-heading = Za šta je ovo?
+quiz-cat-game = Igra
+quiz-cat-game-desc = Videoigra ili interaktivna igra
+quiz-cat-software = Softver
+quiz-cat-software-desc = Aplikacija, alat ili program
+quiz-cat-website = Web-stranica
+quiz-cat-website-desc = Web-stranica ili online prodavnica
+quiz-cat-service = Usluga
+quiz-cat-service-desc = Bankarstvo, rezervacije, putovanja ili podrška
+quiz-cat-experience = Iskustvo
+quiz-cat-experience-desc = VR/AR, escape room ili muzej
+quiz-cat-thing = Stvar
+quiz-cat-thing-desc = Uređaj, automat za karte ili druga stvar
+
+quiz-v-tier-heading = Koliko vida zahtijeva { $subject-mid }?
+quiz-v-assisted-heading = Uključuje li { $subject-mid } opcije za vid?
+quiz-v-assisted-yes-desc = Režimi za daltoniste, interfejs prilagodljive veličine, visoki kontrast ili čitanje ekrana
+quiz-v-assisted-no-desc = Nema ugrađenih opcija za vid
+
+quiz-a-tier-heading = Koliko sluha zahtijeva { $subject-mid }?
+quiz-a-assisted-heading = Uključuje li { $subject-mid } opcije za zvuk?
+quiz-a-assisted-yes-desc = Titlovi, vizuelni zvučni signali ili zasebni klizači jačine zvuka
+quiz-a-assisted-no-desc = Nema ugrađenih opcija za zvuk
+
+quiz-i-tier-heading = Koliko su zahtjevni kontrole i tajming { $categoryType ->
+    [g] u ovoj igri
+    [s] u ovom softveru
+    [w] na ovoj web-stranici
+    [v] u ovoj usluzi
+    [e] u ovom iskustvu
+   *[t] u ovoj stvari
+}?
+quiz-i-tier-note = Unos je uvijek potreban, pa \`0\` i \`1\` ne vrijede.
+quiz-i-assisted-heading = Uključuje li { $subject-mid } opcije unosa?
+quiz-i-assisted-yes-desc = Prilagođene tipke, prebacivanje umjesto držanja, klizači brzine ili pomoćni režimi
+quiz-i-assisted-no-desc = Nema ugrađenih opcija unosa
+quiz-i-methods-heading = Koji ulazni uređaji rade s { $categoryType ->
+    [s] njim
+    [e] njim
+   *[other] njom
+}?
+quiz-i-methods-placeholder = npr. Miš + Tastatura, Dodir
+quiz-i-methods-group = Opcija unosa { $index }
+quiz-i-methods-remove = Ukloni opciju unosa
+quiz-i-methods-add = + Dodaj drugu opciju unosa
+
+quiz-l-tier-heading = Koliko je složen jezik { $categoryType ->
+    [g] u ovoj igri
+    [s] u ovom softveru
+    [w] na ovoj web-stranici
+    [v] u ovoj usluzi
+    [e] u ovom iskustvu
+   *[t] u ovoj stvari
+}?
+quiz-l-assisted-heading = Uključuje li { $subject-mid } jezičke opcije?
+quiz-l-assisted-yes-desc = Fontovi prilagođeni disleksiji, jednostavan jezik ili vodiči za riječi
+quiz-l-assisted-no-desc = Nema ugrađenih jezičkih opcija
+quiz-l-count-heading = Koliko jezika ima { $subject-mid }?
+quiz-l-count-aria = Broj podržanih jezika
+quiz-l-count-error = Unesi cijeli broj 1 ili veći.
+quiz-l-count-note = Piše se kao \`({ $count })\`.
+quiz-l-codes-heading = { $count ->
+    [one] Koji jezik
+   *[other] Koje jezike
+} ima { $subject-mid }?
+quiz-l-search-placeholder = Pretraži jezike (npr. bosanski, ja, španski)
+quiz-l-search-aria = Pretraži jezike
+quiz-l-selected-count = Odabrano { $selected } / { $total }
+quiz-l-empty = Nijedan jezik ne odgovara upitu „{ $query }“.
+
+quiz-yes = Da
+quiz-no = Ne
+quiz-result-heading = Tvoja VAIL oznaka je spremna
+quiz-open-explainer = Otvori u objašnjavaču
+quiz-snippet-url = Link do objašnjavača
+quiz-snippet-tag = Obična oznaka
+quiz-copy = Kopiraj
+quiz-copied = Kopirano!
+quiz-back = Nazad
+quiz-start-over = Počni ispočetka
+quiz-continue = Nastavi
+quiz-finish = Završi
+`;export{e as default};

@@ -1,0 +1,1 @@
+import{tt as e}from"./BDM50-0u.js";var t=e({query:``});export{t};

@@ -19,5 +19,12 @@
     "category": "g",
     "url": "https://tetris.com/",
     "image": "https://www.datocms-assets.com/145957/1737126334-kura2-blogroll-688x387-1-688x387_688x387.png?auto=format&fit=max&w=1200"
+  },
+  {
+    "title": "VAIL",
+    "vail": "V1*:A0:I-m/k/t:L-*(64)",
+    "category": "w",
+    "url": "https://thereddeveloper.github.io/vail",
+    "image": "https://thereddeveloper.github.io/vail/og-image.png"
   }
 ]

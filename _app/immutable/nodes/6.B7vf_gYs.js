@@ -1,1 +1,0 @@
-import"../chunks/BFYlsmip.js";import{t as e}from"../chunks/D7FESf6w.js";function t(t){e(t,{categoryLabel:`software`,categorySlug:`s`})}export{t as component};

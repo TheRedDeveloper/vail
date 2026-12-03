@@ -10,7 +10,7 @@ export interface RegistryEntry {
   image: string | null;
 }
 
-const PAGE_SIZE = 50;
+const PAGE_SIZE = 48;
 
 export async function load() {
   const registryPath = path.resolve('static/registry.json');

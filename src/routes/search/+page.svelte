@@ -19,7 +19,7 @@
     score: number;
   }
 
-  const PAGE_SIZE = 50;
+  const PAGE_SIZE = 48;
 
   const CATEGORY_KEY: Record<CategorySlug, string> = {
     g: 'quiz-cat-game',
@@ -273,9 +273,10 @@
     </div>
   {:else}
     <div class="results-grid">
-      {#each pagedItems as { item } (item.url)}
+      {#each pagedItems as { item }, idx (`${idx}:${item.url}:${item.title}`)}
         {@const categorySlug = (item.category ?? 't') as CategorySlug}
         {@const imageSrc = getImageSrc(item)}
+        {@const hasImage = Boolean(imageSrc && !failedImages[item.url])}
         <article class="card entry-card">
           <a
             class="entry-link"
@@ -284,8 +285,8 @@
             rel="noopener noreferrer"
             aria-label={`${item.title} ${i18n.t('opens-new-tab')}`}
           ></a>
-          <div class="entry-media">
-            {#if imageSrc && !failedImages[item.url]}
+          {#if hasImage}
+            <div class="entry-media">
               <img
                 class="entry-img"
                 src={imageSrc}
@@ -295,23 +296,39 @@
                 alt=""
                 onerror={() => handleImageError(item.url)}
               />
-            {/if}
-            <a
-              class="entry-tag"
-              href={`${resolve(`/${categorySlug}`)}#${item.vail}`}
-              title={i18n.t('search-inspect-tag')}
-              aria-label={`${i18n.t('search-inspect-tag')}: ${item.vail}`}
-            >
-              <VailTag tag={item.vail} size="md" highlightTokens={queryTokens} />
-            </a>
-          </div>
-          <div class="entry-body">
-            <h2 class="entry-title">
-              {#each splitHighlights(item.title, queryTokens) as seg}
-                {#if seg.hit}<mark class="title-mark">{seg.text}</mark>{:else}{seg.text}{/if}
-              {/each}
-            </h2>
-          </div>
+              <a
+                class="entry-tag"
+                href={`${resolve(`/${categorySlug}`)}#${item.vail}`}
+                title={i18n.t('search-inspect-tag')}
+                aria-label={`${i18n.t('search-inspect-tag')}: ${item.vail}`}
+              >
+                <VailTag tag={item.vail} size="md" highlightTokens={queryTokens} />
+              </a>
+            </div>
+            <div class="entry-body">
+              <h2 class="entry-title">
+                {#each splitHighlights(item.title, queryTokens) as seg}
+                  {#if seg.hit}<mark class="title-mark">{seg.text}</mark>{:else}{seg.text}{/if}
+                {/each}
+              </h2>
+            </div>
+          {:else}
+            <div class="entry-plain">
+              <h2 class="entry-title">
+                {#each splitHighlights(item.title, queryTokens) as seg}
+                  {#if seg.hit}<mark class="title-mark">{seg.text}</mark>{:else}{seg.text}{/if}
+                {/each}
+              </h2>
+              <a
+                class="entry-tag-inline"
+                href={`${resolve(`/${categorySlug}`)}#${item.vail}`}
+                title={i18n.t('search-inspect-tag')}
+                aria-label={`${i18n.t('search-inspect-tag')}: ${item.vail}`}
+              >
+                <VailTag tag={item.vail} size="md" highlightTokens={queryTokens} />
+              </a>
+            </div>
+          {/if}
         </article>
       {/each}
     </div>
@@ -363,6 +380,7 @@
     overflow: hidden;
     display: flex;
     flex-direction: column;
+    min-height: 209px;
   }
 
   .entry-card:hover {
@@ -413,9 +431,28 @@
     min-width: 0;
   }
 
+  .entry-plain {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.65rem;
+    padding: 1rem;
+    min-width: 0;
+  }
+
+  .entry-tag-inline {
+    position: relative;
+    z-index: 2;
+    text-decoration: none;
+    border-radius: 4px;
+  }
+
   .entry-title {
     margin: 0;
     font-size: 1rem;
+    max-width: 100%;
     text-align: center;
     white-space: nowrap;
     overflow: hidden;

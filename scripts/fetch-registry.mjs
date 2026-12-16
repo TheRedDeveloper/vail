@@ -244,6 +244,8 @@ async function main() {
     entries.push({ title, vail, category, url, image });
   }
 
+  entries.sort((a, b) => a.title.localeCompare(b.title));
+
   const cacheJson = JSON.stringify(cache, null, 2) + '\n';
   await fs.mkdir(STATIC_DIR, { recursive: true });
   await fs.writeFile(LOCAL_CACHE_PATH, cacheJson, 'utf8');

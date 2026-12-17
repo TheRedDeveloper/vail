@@ -11,11 +11,11 @@ Minecraft: Java Edition,V*:A*:I*mk:L(148),g,https://www.minecraft.net/en-us/stor
 Slay the Spire,V:A1*:I-m/k/g:L(19),g,https://store.steampowered.com/app/646570/Slay_the_Spire/,PC/Steam release.
 Balatro,V*:A1*:I-m/g:L(15),g,https://www.playbalatro.com/,PC/Steam release.
 Baba Is You,V:A1:I-*k/g:Len,g,https://www.hempuli.com/baba/,"PC/Steam release. Menus/UI are localized in 18 languages, while core in-game puzzle word blocks are English-only."
-Wikipedia,V*:A0:I-m/k/t:L!(348),w,https://www.wikipedia.org/,""
-GitHub,V*:A0:I*m/k/t:Len,w,https://github.com/,Platform UI is English; user-generated repository content and docs.github.com span many languages.
-Lichess,V*:A1*:I*m/k/t/v:L-(96),w,https://lichess.org/,Exact interface language count needs verification; search results report 'over 140 languages'.
+Wikipedia,V1*:A0:I-m/k/t:L!(348),w,https://www.wikipedia.org/,""
+GitHub,V1*:A0:I*m/k/t:Len,w,https://github.com/,Platform UI is English; user-generated repository content and docs.github.com span many languages.
+Lichess,V1*:A1*:I*m/k/t/v:L-(96),w,https://lichess.org/,Exact interface language count needs verification; search results report 'over 140 languages'.
 Duolingo,V:A:Im/k/t:L(28),w,https://www.duolingo.com/,Web version tagged; mobile apps have different VoiceOver behavior.
-Desmos Graphing Calculator,V*:A0*:I*m/k/t:L-(30),w,https://www.desmos.com/calculator,Exact language count requires inspecting Desmos.supportedLanguages.
+Desmos Graphing Calculator,V1*:A0*:I*m/k/t:L-(30),w,https://www.desmos.com/calculator,Exact language count requires inspecting Desmos.supportedLanguages.
 Excalidraw,V:A0:I-m/k/t/p:L-(30),w,https://excalidraw.com/,Exact language count needs verification from excalidraw/excalidraw locales directory.
 Wordle,V*:A0:I-*m/k/t:L!en,w,https://www.nytimes.com/games/wordle/index.html,""
 Photopea,V!:A0:Imk/t/p:L(51),w,https://www.photopea.com/,Exact language count needs verification from Photopea's More > Language menu.
@@ -53,12 +53,12 @@ League of Legends,V*:A*:I!*mk/g:L(27),g,https://www.leagueoflegends.com/,PC vers
 Valorant,V*:A!*:I!*mk:L(13),g,https://playvalorant.com/,PC version (Riot Client); console controller support is separate.
 Google Maps,V*:A0:Imk/t:L(74),w,https://maps.google.com/,""
 YouTube,V*:A*:Imk/t:L(83),w,https://www.youtube.com/,""
-Reddit,V*:A1:Imk/t:L(45),w,https://www.reddit.com/,""
-Stack Overflow,V*:A0:Imk/t:Len,w,https://stackoverflow.com/,Canonical stackoverflow.com is English-only; localized editions exist on separate subdomains.
-MDN Web Docs,V*:A0:Imk/t:L(8),w,https://developer.mozilla.org/,8 languages (9 locales including zh-CN and zh-TW); English is the primary complete locale.
-Internet Archive,V*:A1:Imk/t:Len,w,https://archive.org/,UI is English-only; archived collections span many languages.
+Reddit,V1*:A1:Imk/t:L(45),w,https://www.reddit.com/,""
+Stack Overflow,V1*:A0:Imk/t:Len,w,https://stackoverflow.com/,Canonical stackoverflow.com is English-only; localized editions exist on separate subdomains.
+MDN Web Docs,V1*:A0:Imk/t:L(8),w,https://developer.mozilla.org/,8 languages (9 locales including zh-CN and zh-TW); English is the primary complete locale.
+Internet Archive,V1*:A1:Imk/t:Len,w,https://archive.org/,UI is English-only; archived collections span many languages.
 WolframAlpha,V*:A0:Imk/t:L(5),w,https://www.wolframalpha.com/,""
-Trello,V*:A0:I*mk/t:L(21),w,https://trello.com/,""
+Trello,V1*:A0:I*mk/t:L(21),w,https://trello.com/,""
 CodePen,V:A0:I*mk/t:Len,w,https://codepen.io/,""
 GeoGuessr,V!:A1:Imk/t:L(11),w,https://www.geoguessr.com/,In-game Street View imagery shows native signage worldwide as visual clues.
 Monkeytype,V*:A1*:I!mk/t:L*en,w,https://monkeytype.com/,UI is English-only; typing word lists support 200+ languages.
@@ -89,8 +89,8 @@ HandBrake,V:A0:Imk:L(30),s,https://handbrake.fr/,Canonical HandBrake desktop GUI
 calibre,V*:A0:I*mk:L(16),s,https://calibre-ebook.com/,"Many supposed languages lack full translation (28 over 50%, 16 over 75%)."
 Scratch,V*:A1:Imk/t:L(82),w,https://scratch.mit.edu/,""
 itch.io,V:A0:Imk/t:Len,w,https://itch.io/,"Individual hosted indie games vary widely in language, input, and accessibility support."
-Khan Academy,V*:A*:I-mk/t:L(50),w,https://www.khanacademy.org/,""
-Project Gutenberg,V*:A0:I-mk/t:Len,w,https://www.gutenberg.org/,Interface is English-only; hosted ebook catalog contains works in many languages.
+Khan Academy,V1*:A*:I-mk/t:L(50),w,https://www.khanacademy.org/,""
+Project Gutenberg,V1*:A0:I-mk/t:Len,w,https://www.gutenberg.org/,Interface is English-only; hosted ebook catalog contains works in many languages.
 OpenStreetMap,V:A0:Imk/t:L(114),w,https://www.openstreetmap.org/,""
 Twitch,V:A*:Imk/t:L(30),v,https://www.twitch.tv/,""
 Proton Mail,V:A0:Imk/t:L(28),v,https://proton.me/mail,""
@@ -342,10 +342,10 @@ Microsoft Excel,V*:A0:Imk/t/p:L(30),s,https://www.microsoft.com/microsoft-365/ex
 Microsoft PowerPoint,V*:A0*:Imk/t/p/v:L(30),s,https://www.microsoft.com/microsoft-365/powerpoint,Desktop Windows Microsoft 365 scope; web supports 100+ languages and Mac supports 30.
 Microsoft Outlook,V*:A0:Imk/t/p/v:L*(30),s,https://www.microsoft.com/microsoft-365/outlook,Desktop Windows Microsoft 365 scope; web supports 100+ languages and Mac supports 30.
 Microsoft Teams,V*:A*:Imk/t/v:L*(48),s,https://www.microsoft.com/microsoft-teams/,""
-Google Docs,V*:A0:Imk/t/v:L(83),w,https://docs.google.com/,""
-Google Sheets,V*:A0:Imk/t:L(83),w,https://sheets.google.com/,""
+Google Docs,V1*:A0:Imk/t/v:L(83),w,https://docs.google.com/,""
+Google Sheets,V1*:A0:Imk/t:L(83),w,https://sheets.google.com/,""
 Google Slides,V*:A0:Imk/t:L(83),w,https://slides.google.com/,""
-Google Drive,V*:A0:Imk/t:L(151),w,https://drive.google.com/,""
+Google Drive,V1*:A0:Imk/t:L(151),w,https://drive.google.com/,""
 Linear,V:A0:I*mk:Len,w,https://linear.app/,""
 Jira,V*:A0:Imk:L(15),w,https://www.atlassian.com/software/jira,""
 Microsoft Flight Simulator (2020),V!*:A*:I*mk/g/o/s:L!(12),g,https://store.steampowered.com/app/1250410/Microsoft_Flight_Simulator/,""
@@ -462,11 +462,11 @@ Proton VPN,V:A0:I-mk:L(37),s,https://protonvpn.com/,Canonical desktop release (W
 Malwarebytes,V:A0:I-mk:L(30),s,https://www.malwarebytes.com/,Canonical desktop release (Windows/macOS).
 TikTok,V*:A*:Imk/t:L(50),v,https://www.tiktok.com/,Auto-captions and translation tools support a core subset of 9+ languages; general UI is 50 languages per Wikipedia.
 Instagram,V*:A*:Imk/t:L(33),v,https://www.instagram.com/,""
-LinkedIn,V*:A1*:Imk/t:L*(36),w,https://www.linkedin.com/,""
+LinkedIn,V1*:A1*:Imk/t:L*(36),w,https://www.linkedin.com/,""
 Pinterest,V*:A1:Imk/t:L(41),w,https://www.pinterest.com/,""
-Amazon,V*:A0:Imk/t:L(14),v,https://www.amazon.com/,Scope is the Amazon retail service at amazon.com; Alexa/Fire/Kindle hardware ecosystems have separate feature sets.
+Amazon,V1*:A0:Imk/t:L(14),v,https://www.amazon.com/,Scope is the Amazon retail service at amazon.com; Alexa/Fire/Kindle hardware ecosystems have separate feature sets.
 Bandcamp,V:A:Imk/t:Len,w,https://bandcamp.com/,""
-SoundCloud,V:A:Imk/t:L(9),w,https://soundcloud.com/,""
+SoundCloud,V1:A:Imk/t:L(9),w,https://soundcloud.com/,""
 Letterboxd,V:A0:Imk/t:Len,w,https://letterboxd.com/,""
 Goodreads,V:A0:Imk/t:Len,w,https://www.goodreads.com/,""
 Notion Calendar,V*:A0:Imk/t:L(12),s,https://www.notion.com/product/calendar,""
@@ -497,8 +497,8 @@ Apple Keynote,V*:A0:I*mk:L(33),s,https://www.apple.com/keynote/,Canonical macOS 
 Microsoft OneDrive,V*:A0:I-*mk:L(33),s,https://www.microsoft.com/en-us/microsoft-365/onedrive/online-cloud-storage,Canonical desktop release (Windows/macOS).
 iCloud,V:A0:I-mk:L(39),s,https://apps.microsoft.com/detail/9pktq5699m62,Tagged for iCloud for Windows desktop client.
 Netflix,V*:A*:I*mk/t/g/o:L(35),v,https://www.netflix.com/,Audio descriptions span 34+ languages; using 35 as the lowest verified count from the itemized UI language list.
-X,V*:A1*:Imk/t:L(33),v,https://x.com/,""
-eBay,V*:A0:Imk/t:L(25),v,https://www.ebay.com/,""
+X,V1*:A1*:Imk/t:L(33),v,https://x.com/,""
+eBay,V1*:A0:Imk/t:L(25),v,https://www.ebay.com/,""
 Assassin's Creed II,V:A*:I!*mk/g:L(11),g,https://store.steampowered.com/app/33230/,PC Steam release; native controller support is finicky on modern XInput controllers without Steam Input or community fixes.
 Assassin's Creed IV: Black Flag,V:A*:I!*mk/g:L(16),g,https://store.steampowered.com/app/242050/,PC Steam release; language availability can vary by regional package.
 Assassin's Creed Odyssey,V:A*:I!*mk/g:L(15),g,https://store.steampowered.com/app/812140/,PC Steam release.
@@ -706,17 +706,17 @@ Tailscale,V:A0:I-mk/t:Len,s,https://tailscale.com/,""
 VMware Workstation Pro,V*:A1:Imk:L(4),s,https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion,""
 MobaXterm,V*:A0:Imk:Len,s,https://mobaxterm.mobatek.net/,""
 Microsoft PowerToys,V*:A0:I*mk:L(20),s,https://learn.microsoft.com/en-us/windows/powertoys/,"20 distinct ISO 639-1 languages across 22 locales (zh-CN/zh-TW, pt-PT/pt-BR)."
-Google Search,V*:A0:I-mk/t/v:L(144),w,https://www.google.com/,""
-Bing,V*:A0:I-mk/t/v:L(40),w,https://www.bing.com/,Main Bing search UI supports 40 languages; integrated AI/Q&A features support over 100.
-DuckDuckGo,V*:A0:I-mk/t/v:L(64),w,https://duckduckgo.com/,""
-Claude,V*:A0:I-mk/t/v:L(11),v,https://claude.ai/,Official UI supports 11 languages (10 distinct ISO 639-1 codes if grouping Spanish variants); model supports dozens of languages in chat.
+Google Search,V1*:A0:I-mk/t/v:L(144),w,https://www.google.com/,""
+Bing,V1*:A0:I-mk/t/v:L(40),w,https://www.bing.com/,Main Bing search UI supports 40 languages; integrated AI/Q&A features support over 100.
+DuckDuckGo,V1*:A0:I-mk/t/v:L(64),w,https://duckduckgo.com/,""
+Claude,V1*:A0:I-mk/t/v:L(11),v,https://claude.ai/,Official UI supports 11 languages (10 distinct ISO 639-1 codes if grouping Spanish variants); model supports dozens of languages in chat.
 Hugging Face,V:A0:I-mk/t:Len,w,https://huggingface.co/,""
-npm,V*:A0:I-mk/t:Len,w,https://www.npmjs.com/,""
-PyPI,V*:A0:I-mk/t:Len,w,https://pypi.org/,""
-Hacker News,V:A0:I-mk/t:Len,w,https://news.ycombinator.com/,Plain semantic HTML makes it inherently screen-reader and keyboard friendly despite lacking dedicated accessibility settings.
-Substack,V*:A0:I-mk/t:L(17),w,https://substack.com/,Publication UI supports 17 distinct languages (19 locale options); global reader account settings remain English-only.
-Medium,V*:A0:I-mk/t:Len,w,https://medium.com/,Web UI is English-only; mobile apps adapt to some OS locales.
-Patreon,V*:A1*:I-mk/t:L(18),v,https://www.patreon.com/,""
+npm,V1*:A0:I-mk/t:Len,w,https://www.npmjs.com/,""
+PyPI,V1*:A0:I-mk/t:Len,w,https://pypi.org/,""
+Hacker News,V1:A0:I-mk/t:Len,w,https://news.ycombinator.com/,Plain semantic HTML makes it inherently screen-reader and keyboard friendly despite lacking dedicated accessibility settings.
+Substack,V1*:A0:I-mk/t:L(17),w,https://substack.com/,Publication UI supports 17 distinct languages (19 locale options); global reader account settings remain English-only.
+Medium,V1*:A0:I-mk/t:Len,w,https://medium.com/,Web UI is English-only; mobile apps adapt to some OS locales.
+Patreon,V1*:A1*:I-mk/t:L(18),v,https://www.patreon.com/,""
 Ko-fi,V:A0:I-mk/t:Len,v,https://ko-fi.com/,""
 Assassin's Creed Mirage,V*:A*:I*mk/g:L(14),g,https://store.steampowered.com/app/3035570/Assassins_Creed_Mirage/,""
 Far Cry 4,V:A*:I*mk/g:L(19),g,https://store.steampowered.com/app/298110/Far_Cry_4/,""
@@ -910,16 +910,16 @@ PowerShell,V*:A0:Ik:Len,s,https://learn.microsoft.com/en-us/powershell/,""
 Windows Terminal,V*:A0:I*mk:L(11),s,https://learn.microsoft.com/en-us/windows/terminal/,""
 VeraCrypt,V*:A0:Imk:L(43),s,https://veracrypt.fr/,""
 ONLYOFFICE,V*:A0:I*mk:L(20),s,https://www.onlyoffice.com/,Official localization table lists 42 app / 45 editor languages total; 20 distinct languages exceed 75% editor completion (and 27 exceed 50%).
-Google Translate,V:A1:I-mk/t:L(249),w,https://translate.google.com/,""
-Coda,V*:A0:I-mk/t:Len,w,https://coda.io/,""
+Google Translate,V1:A1:I-mk/t:L(249),w,https://translate.google.com/,""
+Coda,V1*:A0:I-mk/t:Len,w,https://coda.io/,""
 Airtable,V:A0:I-mk/t:Len,w,https://www.airtable.com/,""
-Readwise,V*:A1:I-*mk/t:Len,v,https://readwise.io/,Customizable typography and OpenDyslexic font also aid readability.
-IMDb,V:A1:I-mk/t:L(7),w,https://www.imdb.com/,""
-Rotten Tomatoes,V:A1*:I-mk/t:Len,w,https://www.rottentomatoes.com/,""
-Metacritic,V:A1:I-mk/t:Len,w,https://www.metacritic.com/,""
-HowLongToBeat,V*:A0:I-mk/t:Len,w,https://howlongtobeat.com/,""
-PCGamingWiki,V:A0:I-mk/t:Len,w,https://www.pcgamingwiki.com/,""
-Archive of Our Own,V*:A0:I-mk/t:Len,w,https://archiveofourown.org/,"User-submitted works span 130+ languages, though the core site UI is English-only."
+Readwise,V1*:A1:I-*mk/t:Len,v,https://readwise.io/,Customizable typography and OpenDyslexic font also aid readability.
+IMDb,V1:A1:I-mk/t:L(7),w,https://www.imdb.com/,""
+Rotten Tomatoes,V1:A1*:I-mk/t:Len,w,https://www.rottentomatoes.com/,""
+Metacritic,V1:A1:I-mk/t:Len,w,https://www.metacritic.com/,""
+HowLongToBeat,V1*:A0:I-mk/t:Len,w,https://howlongtobeat.com/,""
+PCGamingWiki,V1:A0:I-mk/t:Len,w,https://www.pcgamingwiki.com/,""
+Archive of Our Own,V1*:A0:I-mk/t:Len,w,https://archiveofourown.org/,"User-submitted works span 130+ languages, though the core site UI is English-only."
 Tumblr,V*:A1:I-mk/t:L(15),v,https://www.tumblr.com/,""
 Metal Gear Solid 3: Snake Eater,V:A*:I*mk/g:L(6),g,https://store.steampowered.com/app/2131650/,Master Collection Version on Steam; lowest verified core language count used.
 Tales of Arise,V!:A*:I!*mk/g:L!(11),g,https://store.steampowered.com/app/740130/Tales_of_ARISE/,Steam Deck Verified.
@@ -959,7 +959,7 @@ Clipchamp,V*:A*:Imk:L(109),s,https://clipchamp.com/,Windows 10/11 desktop app vi
 GarageBand,V*:A*:I*mk/mko:L(31),s,https://www.apple.com/mac/garageband/,macOS canonical desktop release.
 Serato DJ Pro,V*:A!*:I!*mk/o:L(7),s,https://serato.com/dj/pro,""
 VirtualDJ,V:A!*:I!*mk/o:L(7),s,https://www.virtualdj.com/,""
-Google Meet,V*:A*:Imk/t:L(151),w,https://meet.google.com/,UI language is inherited from Google Account / browser settings.
+Google Meet,V1*:A*:Imk/t:L(151),w,https://meet.google.com/,UI language is inherited from Google Account / browser settings.
 Mario Kart Wii,V:A-:I*n/g:L(7),g,https://en.wikipedia.org/wiki/Mario_Kart_Wii,"Merged unique languages across PAL, NTSC-U, NTSC-J, and NTSC-K discs."
 Wii Sports,V-:A-:In:L-(8),g,https://en.wikipedia.org/wiki/Wii_Sports,"Merged unique languages across PAL, NTSC-U, NTSC-J, NTSC-K, and Taiwan/HK discs."
 Rhythm Heaven Fever,V:A!:I!g:L(7),g,https://en.wikipedia.org/wiki/Rhythm_Heaven_Fever,"Merged unique languages across PAL, NTSC-U, NTSC-J, and NTSC-K discs."
@@ -971,9 +971,9 @@ TeamViewer,V*:A1:Imk/t:L(33),s,https://www.teamviewer.com/,""
 WireGuard,V-:A0:I-mk/t:L(39),s,https://www.wireguard.com/,""
 VirtualBox,V*:A1:I*mk:L(3),s,https://www.virtualbox.org/,Some community Qt translations may be partial; VBoxManage CLI is primarily English.
 WinSCP,V*:A0:Imk:L(38),s,https://winscp.net/,""
-ChatGPT,V*:A0:I-mk/t/v:L(66),v,https://chatgpt.com/,UI supports ~58-59 languages; underlying models handle 80-95+ languages.
-Perplexity,V*:A0:I-mk/t/v:L(53),v,https://www.perplexity.ai/,""
-Apple Music,V*:A!*:I-mk/t:L(54),v,https://music.apple.com/,Available in 172 countries; UI language follows OS/storefront settings.
+ChatGPT,V1*:A0:I-mk/t/v:L(66),v,https://chatgpt.com/,UI supports ~58-59 languages; underlying models handle 80-95+ languages.
+Perplexity,V1*:A0:I-mk/t/v:L(53),v,https://www.perplexity.ai/,""
+Apple Music,V1*:A!*:I-mk/t:L(54),v,https://music.apple.com/,Available in 172 countries; UI language follows OS/storefront settings.
 Apache NetBeans,V*:A0:I*mk:L(36),s,https://netbeans.apache.org/,Lowest verified estimate (20) used for historical 20+ community UI localizations; English can be forced via --locale en:US.
 Code::Blocks,V:A0:Imk:L(18),s,https://www.codeblocks.org/,Lowest verified estimate (14) based on English + 13 documented locale packs.
 Lazarus,V:A0:I*mk:L(27),s,https://www.lazarus-ide.org/,Lowest verified estimate (13) based on English + 12 explicitly cited .po locales in lazarus/languages/.
@@ -995,7 +995,1007 @@ HWiNFO,V*:A1:Imk:L(25),s,https://www.hwinfo.com/,""
 MSI Afterburner,V:A0:Imk:L(10),s,https://www.msi.com/Landing/afterburner/graphics-cards,""
 Rainmeter,V:A0:Imk:L(15),s,https://www.rainmeter.net/,""
 Mullvad VPN,V:A0:Imk/t:L(12),s,https://mullvad.net/,""
-DeepL,V*:A1:I-mk/t:L(36),w,https://www.deepl.com/translator,Core UI is localized in ~13 languages; translation engine expanded from 36 GA languages toward 100+ in late 2025.
-Grammarly,V*:A0:I-mk/t:L(23),v,https://www.grammarly.com/,""
+DeepL,V1*:A1:I-mk/t:L(36),w,https://www.deepl.com/translator,Core UI is localized in ~13 languages; translation engine expanded from 36 GA languages toward 100+ in late 2025.
+Grammarly,V1*:A0:I-mk/t:L(23),v,https://www.grammarly.com/,""
 Kick,V:A*:Imk/t:L(76),v,https://kick.com/,""
 The Elder Scrolls III: Morrowind,V:A-*:I*mk:Len/fr/de,g,https://store.steampowered.com/app/22320/The_Elder_Scrolls_III_Morrowind_Game_of_the_Year_Edition/,"Vanilla PC/Steam GOTY release lacks native controller support (often added via OpenMW or Steam Input)."
+Minecraft: Bedrock Edition,V*:A*:I*mk/g/t:L(29),g,https://www.minecraft.net/,Tagged for Minecraft: Bedrock Edition (cross-platform); Java Edition has 100+ community-translated languages.
+Grand Theft Auto: San Andreas,V:A*:I!*mk/g:L(6),g,https://www.rockstargames.com/games/sanandreas,Original 2004/2005 release; The Definitive Edition expands text localization to 13 languages.
+Grand Theft Auto: Vice City,V:A*:I!*mk/g:L(6),g,https://www.rockstargames.com/games/vicecity,Original 2002/2003 release; The Definitive Edition expands text localization.
+Grand Theft Auto IV,V:A*:I!*mk/g:L(7),g,https://www.rockstargames.com/games/IV,""
+Grand Theft Auto III,V:A*:I!*mk/g:L(6),g,https://www.rockstargames.com/games/grandtheftauto3,Original 2001/2002 release; The Definitive Edition expands text localization.
+Grand Theft Auto Online,V:A*:I!*mk/g:L(13),g,https://www.rockstargames.com/gta-online,""
+The Sims 2,V:A1*:I-mk:L(20),g,https://www.ea.com/games/the-sims/the-sims-2,In-game character speech is Simlish across all regions.
+The Sims 3,V:A1*:I-mk:L(17),g,https://store.steampowered.com/app/47890/The_Sims_3/,In-game character speech is Simlish across all regions.
+RollerCoaster Tycoon,V:A1:I-mk:L(5),g,https://store.steampowered.com/app/285310/RollerCoaster_Tycoon_Deluxe/,""
+The Elder Scrolls II: Daggerfall,V:A1*:I*mk:Len,g,https://store.steampowered.com/app/1812390/The_Elder_Scrolls_II_Daggerfall/,Tagged for the official vanilla DOS release on Steam/GOG; Daggerfall Unity adds modern controls and community translations.
+The Elder Scrolls: Arena,V:A1:Imk:Len,g,https://store.steampowered.com/app/1812380/The_Elder_Scrolls_Arena/,""
+Fallout,V:A1*:I-mk:L(4),g,https://store.steampowered.com/app/38400/Fallout_A_Post_Nuclear_Role_Playing_Game/,""
+Fallout 2,V:A1*:I-mk:Len/fr/de,g,https://store.steampowered.com/app/38410/Fallout_2_A_Post_Nuclear_Role_Playing_Game/,""
+Fallout 76,V*:A*:I*mk/g:L(14),g,https://fallout.bethesda.net/,""
+Team Fortress Classic,V!:A:I!*mk:L(8),g,https://store.steampowered.com/app/20/Team_Fortress_Classic/,Steam store lists 9 language entries (Simplified and Traditional Chinese merged as zh). Controller use relies on external Steam Input.
+Half-Life: Blue Shift,V:A:I!*mk:Len/fr/de,g,https://store.steampowered.com/app/130/HalfLife_Blue_Shift/,Controller support is only via external Steam Input remapping.
+Day of Defeat: Source,V*:A*:I!*mk:Len,g,https://store.steampowered.com/app/300/Day_of_Defeat_Source/,"Legacy Source engine localization files exist for additional languages via Steam/config overrides, but Steam store officially lists English only."
+Halo: Combat Evolved,V*:A*:I!*mk/g:L(10),g,https://store.steampowered.com/app/1064221/Halo_Combat_Evolved_Anniversary/,Tagged via canonical Halo: The Master Chief Collection Steam release (12 Steam language entries; Spanish variants and Chinese variants merged).
+Halo 2,V*:A*:I!*mk/g:L(10),g,https://store.steampowered.com/app/1064270/Halo_2_Anniversary/,Tagged via canonical Halo: The Master Chief Collection Steam release (12 Steam language entries; Spanish variants and Chinese variants merged).
+Halo 3,V*:A*:I!*mk/g:L(10),g,https://store.steampowered.com/app/1064271/Halo_3/,Tagged via canonical Halo: The Master Chief Collection Steam release (12 Steam language entries; Spanish variants and Chinese variants merged).
+Halo 3: ODST,V*:A*:I!*mk/g:L(10),g,https://store.steampowered.com/app/1064272/Halo_3_ODST/,Tagged via canonical Halo: The Master Chief Collection Steam release (12 Steam language entries; Spanish variants and Chinese variants merged).
+Halo: Reach,V*:A*:I!*mk/g:L(10),g,https://store.steampowered.com/app/1064220/Halo_Reach/,Tagged via canonical Halo: The Master Chief Collection Steam release (12 Steam language entries; Spanish variants and Chinese variants merged).
+Halo 4,V*:A*:I!*mk/g:L(10),g,https://store.steampowered.com/app/1064273/Halo_4/,Tagged via canonical Halo: The Master Chief Collection Steam release (12 Steam language entries; Spanish variants and Chinese variants merged).
+Halo Wars: Definitive Edition,V:A*:I*mk/g:L(12),g,https://store.steampowered.com/app/459220/Halo_Wars_Definitive_Edition/,""
+Gears 5,V*:A*:I!*mk/g:L(13),g,https://store.steampowered.com/app/1097840/Gears_5/,SteamDB lists 15 language entries (Spanish variants and Chinese variants merged into 13 unique ISO 639-1 codes).
+Gears Tactics,V*:A*:I*mk/g:L(11),g,https://store.steampowered.com/app/1184050/Gears_Tactics/,11 Steam language entries correspond to 10 unique ISO 639-1 codes (Spanish - Spain and Spanish - Latin America).
+Forza Horizon 3,V:A*:I!*mk/g/w:L(11),g,https://forza.net/games/forza-horizon-3,Official support lists 13 regional language entries (including both European/Mexican Spanish and Simplified/Traditional Chinese variants).
+Fable Anniversary,V:A*:Imk/g:L(10),g,https://store.steampowered.com/app/288470/Fable_Anniversary/,""
+Fable III,V:A*:I*mk/g:L(11),g,https://store.steampowered.com/app/105400/Fable_III/,""
+Age of Empires: Definitive Edition,V*:A*:I!*mk:L(11),g,https://store.steampowered.com/app/1017900/Age_of_Empires_Definitive_Edition/,Steam lists 13 entries counting Spanish (Spain & Latin America) and Simplified/Traditional Chinese separately.
+Age of Empires III: Definitive Edition,V*:A*:I!*mk:L(13),g,https://store.steampowered.com/app/933110/Age_of_Empires_III_Definitive_Edition/,Steam lists 14 entries counting Simplified and Traditional Chinese separately.
+Command & Conquer: Red Alert 3,V:A*:I!*mk:L(9),g,https://store.steampowered.com/app/17480/Command__Conquer_Red_Alert_3/,""
+Command & Conquer: Generals,V:A*:I!mk:L(9),g,https://store.steampowered.com/app/2229870/Command__Conquer_Generals/,""
+Command & Conquer: Tiberian Sun,V:A:I!mk:L(4),g,https://store.steampowered.com/app/2229880/Command__Conquer_Tiberian_Sun_and_Firestorm/,""
+Command & Conquer 3: Tiberium Wars,V:A*:I!*mk:L(15),g,https://store.steampowered.com/app/24790/Command__Conquer_3_Tiberium_Wars/,""
+StarCraft,V:A:I!mk:L(6),g,https://starcraft.blizzard.com/,"Tagged for original StarCraft (1998). StarCraft: Remastered expands support to 12 unique ISO 639-1 languages (13 regional entries) plus UI scaling, color indicators, and remappable hotkeys."
+Warcraft: Orcs & Humans,V:A-:Imk:Len,g,https://shop.battle.net/en-us/product/warcraft-orcs-and-humans,Original 1994 MS-DOS/Mac RTS; modern digital release via Battle.net.
+Diablo,V:A-:I!mk:Len,g,https://www.gog.com/game/diablo,Tagging canonical PC/GOG digital release; 1998 PlayStation port added gamepad support and regional localizations.
+Diablo II: Resurrected,V*:A*:I!*mk/g:L(13),g,https://diablo2.blizzard.com/,13 Battle.net locales (11 unique ISO 639-1 language codes).
+Diablo III,V:A*:I!*mk:L(11),g,https://us.diablo3.blizzard.com/,Tagging canonical PC Battle.net version (mk); console editions support gamepad (g).
+Diablo IV,V*:A*:I!*mk/g:L(14),g,https://diablo4.blizzard.com/,""
+Overwatch,V*:A*:I!*mk/g:L(13),g,https://overwatch.blizzard.com/,Originally released as Overwatch (2016); transitioned to Overwatch 2 at overwatch.blizzard.com.
+Heroes of the Storm,V*:A*:I!*mk:L(12),g,https://heroesofthestorm.blizzard.com/,""
+Sid Meier's Civilization,V:A-:I-mk:L!en/de/ja,g,https://en.wikipedia.org/wiki/Civilization_(video_game),Original 1991 MS-DOS release and regional ports.
+Sid Meier's Civilization II,V:A-:I-mk:L!(6),g,https://en.wikipedia.org/wiki/Civilization_II,Original 1996 PC release.
+Sid Meier's Civilization III,V:A-:I-mk:L!(5),g,https://store.steampowered.com/app/3910/Sid_Meiers_Civilization_III_Complete/,Merged 5 languages across 2001 retail regional releases; digital Steam/GOG Complete edition is English-only.
+Sid Meier's Civilization VII,V*:A*:I-*mk/g:L!(12),g,https://store.steampowered.com/app/1295660/Sid_Meiers_Civilization_VII/,""
+Sid Meier's Pirates!,V:A-:Imk:L(5),g,https://store.steampowered.com/app/3920/Sid_Meiers_Pirates/,Tagging canonical 2004 remake at Steam URL.
+SimCity (1989),V:A-:I-mk:L(6),g,https://en.wikipedia.org/wiki/SimCity_(1989_video_game),""
+SimCity (2013),V:A-:I-mk:L(18),g,https://www.ea.com/games/simcity/simcity,Merged across EA/Origin Rest-of-World and regional editions.
+Spore,V:A-:Imk:L(15),g,https://store.steampowered.com/app/17390/SPORE/,""
+Dungeon Keeper,V:A:Imk:L(8),g,https://store.steampowered.com/app/1996630/Dungeon_Keeper_Gold/,Tagged via Dungeon Keeper Gold on Steam.
+Dungeon Keeper 2,V:A:Imk:L(9),g,https://store.steampowered.com/app/2616460/Dungeon_Keeper_2/,""
+Theme Hospital,V:A-:Imk:L(5),g,https://www.gog.com/en/game/theme_hospital,""
+Theme Park,V:A-:Imk:L(8),g,https://www.gog.com/en/game/theme_park,""
+Mass Effect,V:A*:I*mk:L(5),g,https://store.steampowered.com/app/17460/Mass_Effect_2007/,Tagged for original 2007 PC release.
+Mass Effect 2,V:A*:I*mk:L(9),g,https://store.steampowered.com/app/24980/Mass_Effect_2_2010/,Tagged for original 2010 PC release.
+Mass Effect 3,V:A*:I*mk:L(8),g,https://store.steampowered.com/app/1238020/Mass_Effect_3_N7_Digital_Deluxe_Edition_2012/,Tagged for original 2012 PC release.
+Mass Effect: Andromeda,V:A*:I*mk/g:L(8),g,https://store.steampowered.com/app/1238000/Mass_Effect_Andromeda_Deluxe_Edition/,""
+Dragon Age II,V:A*:I*mk:L(7),g,https://store.steampowered.com/app/1238040/Dragon_Age_II_Ultimate_Edition/,""
+Dragon Age: The Veilguard,V*:A*:I*mk/g:L(11),g,https://store.steampowered.com/app/1845910/Dragon_Age_The_Veilguard/,"Steam lists 13 entries (including Spain/LatAm Spanish and Simplified/Traditional Chinese), which map to 11 unique ISO 639-1 languages."
+Star Wars: Knights of the Old Republic,V:A*:I*mk:Len,g,https://store.steampowered.com/app/32370/STAR_WARS_Knights_of_the_Old_Republic/,Canonical Steam/GOG PC release is English-only.
+Star Wars: Knights of the Old Republic II - The Sith Lords,V:A*:I*mk/g:L(5),g,https://store.steampowered.com/app/208580/STAR_WARS_Knights_of_the_Old_Republic_II__The_Sith_Lords/,""
+Star Wars: The Old Republic,V*:A*:I*mk:Len/fr/de,g,https://store.steampowered.com/app/1286830/STAR_WARS_The_Old_Republic/,""
+Jade Empire,V:A*:I*mk:L(5),g,https://store.steampowered.com/app/7110/Jade_Empire_Special_Edition/,Tagged for Steam Special Edition (PC); native gamepad support on PC requires manual .ini edits or community fixes.
+Baldur's Gate: Enhanced Edition,V*:A*:I*mk:L(15),g,https://store.steampowered.com/app/228280/Baldurs_Gate_Enhanced_Edition/,Tagged for PC/Steam version; console ports have native gamepad UI.
+Baldur's Gate II: Enhanced Edition,V*:A*:I*mk:L(12),g,https://store.steampowered.com/app/257350/Baldurs_Gate_II_Enhanced_Edition/,Tagged for PC/Steam version; console ports have native gamepad UI.
+Neverwinter Nights: Enhanced Edition,V*:A*:I*mk:L(6),g,https://store.steampowered.com/app/704450/Neverwinter_Nights_Enhanced_Edition/,Tagged for PC/Steam version; console ports have native gamepad UI.
+Planescape: Torment: Enhanced Edition,V*:A*:I*mk:L!(5),g,https://store.steampowered.com/app/466300/Planescape_Torment_Enhanced_Edition/,"Later patches added community-translated localizations (PT-BR, IT, RU, UK, ZH-CN), while the Steam store page officially lists 5 languages."
+Icewind Dale: Enhanced Edition,V*:A*:I*mk:L(12),g,https://store.steampowered.com/app/321800/Icewind_Dale_Enhanced_Edition/,Tagged for PC/Steam version; console ports have native gamepad UI.
+Dark Souls,V:A*:I!*mk/g:L(12),g,https://store.steampowered.com/app/570940/DARK_SOULS_REMASTERED/,Tagged for Dark Souls: Remastered (canonical modern PC/Steam release).
+Demon's Souls,V:A*:I!g:L(18),g,https://www.playstation.com/games/demons-souls/,"Tagged for PS5 remake; regional PlayStation Store releases split European, Americas, and Asian language packs."
+Armored Core VI: Fires of Rubicon,V!:A*:I!*mk/g:L(13),g,https://store.steampowered.com/app/1888160/ARMORED_CORE_VI_FIRES_OF_RUBICON/,""
+Monster Hunter Rise,V*:A*:I!*mk/g:L(14),g,https://store.steampowered.com/app/1446780/MONSTER_HUNTER_RISE/,""
+Monster Hunter Wilds,V*:A*:I!*mk/g:L(15),g,https://store.steampowered.com/app/2246340/Monster_Hunter_Wilds/,""
+Monster Hunter Generations Ultimate,V:A:I!g:L(8),g,https://www.nintendo.com/us/store/products/monster-hunter-generations-ultimate-switch/,Japanese release (Monster Hunter XX) is sold as a separate SKU with Japanese only.
+Monster Hunter 4 Ultimate,V:A:I!gt:L(7),g,https://game.capcom.com/manual/MH4U/,3DS release; supports Circle Pad Pro or New 3DS C-Stick as well as touchscreen virtual D-pad.
+Resident Evil 0,V:A*:I*mk/g:L(8),g,https://store.steampowered.com/app/339340/Resident_Evil_0/,Tagged for Steam HD Remaster.
+Resident Evil Code: Veronica X,V:A*:Ig:L(5),g,https://www.playstation.com/,Tagged for PS4/PS5 digital PlayStation Store release (PS2 Classics emulation).
+Resident Evil 6,V:A*:I!*mk/g:L(8),g,https://store.steampowered.com/app/221040/Resident_Evil_6/,""
+Resident Evil Revelations,V:A*:I!*mk/g:L(13),g,https://store.steampowered.com/app/222480/Resident_Evil_Revelations/,""
+Resident Evil Revelations 2,V:A*:I!*mk/g:L(11),g,https://store.steampowered.com/app/287290/Resident_Evil_Revelations_2/,""
+Resident Evil Requiem,V*:A*:I!*mk/g:L(14),g,https://www.residentevil.com/requiem/,"Available on PC (Steam/Epic), PS5, and Xbox Series X/S."
+Devil May Cry,V:A:I!g:L(6),g,https://en.wikipedia.org/wiki/Devil_May_Cry_(video_game),"Canonical 2001 PS2 release. Also available in Devil May Cry HD Collection (mk/g, 8 languages)."
+Devil May Cry 3: Special Edition,V:A*:I!k/g:L(6),g,https://store.steampowered.com/app/6550/Devil_May_Cry_3_Special_Edition/,Standalone Steam PC port. Nintendo Switch release adds Simplified/Traditional Chinese (8 languages) and Style Switching.
+Devil May Cry 4: Special Edition,V:A*:I!*mk/g:L(8),g,https://store.steampowered.com/app/329050/Devil_May_Cry_4_Special_Edition/,""
+Okami HD,V:A1:Imk/g:L(4),g,https://store.steampowered.com/app/587620/Okami_HD/,""
+Dragon's Dogma: Dark Arisen,V:A*:I!*mk/g:L(7),g,https://store.steampowered.com/app/367500/Dragons_Dogma_Dark_Arisen/,""
+Phoenix Wright: Ace Attorney - Dual Destinies,V:A1:I-t/g:Len/ja,g,https://en.wikipedia.org/wiki/Phoenix_Wright:_Ace_Attorney_-_Dual_Destinies,"Standalone 3DS/iOS/Android release. Also included in Apollo Justice: Ace Attorney Trilogy (7 languages, Story Mode)."
+Phoenix Wright: Ace Attorney - Spirit of Justice,V:A1:I-t/g:Len/ja,g,https://en.wikipedia.org/wiki/Phoenix_Wright:_Ace_Attorney_%E2%80%93_Spirit_of_Justice,"Standalone 3DS/iOS/Android release. Also included in Apollo Justice: Ace Attorney Trilogy (7 languages, Story Mode)."
+Apollo Justice: Ace Attorney Trilogy,V*:A1*:I-*mk/g:L(7),g,https://store.steampowered.com/app/2187220/Apollo_Justice_Ace_Attorney_Trilogy/,""
+Ace Attorney Investigations Collection,V:A1*:I-*mk/g:L(7),g,https://store.steampowered.com/app/2401970/Ace_Attorney_Investigations_Collection/,""
+Mega Man 2,V:A1:I!g:Len/ja,g,https://en.wikipedia.org/wiki/Mega_Man_2,"Original 1988/1989 NES release. Also available in Mega Man Legacy Collection (6 languages, Rewind & Save States)."
+Mega Man 11,V:A1:I!*mk/g:L(10),g,https://store.steampowered.com/app/742300/Mega_Man_11/,""
+Mega Man X,V:A1:I!g:Len/ja,g,https://en.wikipedia.org/wiki/Mega_Man_X_(video_game),"Original 1993 SNES release. Also available in Mega Man X Legacy Collection (7 languages, Rookie Hunter mode)."
+Mega Man Battle Network Legacy Collection,V:A1:I*mk/g:L(4),g,https://store.steampowered.com/sub/821963/,""
+Street Fighter II,V:A:I!g:L-en/ja,g,https://en.wikipedia.org/wiki/Street_Fighter_II,Canonical 1991 arcade / 1992 SNES release; SNES Option Mode includes button remapping and difficulty levels.
+Street Fighter IV,V:A*:I!*k/g:L(12),g,https://store.steampowered.com/app/45760/Ultra_Street_Fighter_IV/,Tagged via Ultra Street Fighter IV on Steam.
+Ultimate Marvel vs. Capcom 3,V!:A*:I!*k/g:L(6),g,https://store.steampowered.com/app/357190/ULTIMATE_MARVEL_VS_CAPCOM_3/,""
+Dead Rising,V:A*:I!mk/g:L(9),g,https://store.steampowered.com/app/427190/DEAD_RISING/,Tagged via 2016 Steam port of the 2006 original.
+Dead Rising Deluxe Remaster,V:A*:I*mk/g:L(14),g,https://store.steampowered.com/app/2527390/Dead_Rising_Deluxe_Remaster/,""
+Onimusha: Warlords,V:A*:I*mk/g:L(14),g,https://store.steampowered.com/app/761600/Onimusha_Warlords/,Tagged via 2019 HD Remaster on Steam.
+Onimusha: Way of the Sword,V*:A*:I!*mk/g:L(14),g,https://www.capcom-games.com/onimusha/ws/,""
+Metal Gear Solid,V:A*:I*g:L(6),g,https://en.wikipedia.org/wiki/Metal_Gear_Solid_(1998_video_game),"Canonical 1998 PS1 release; languages merged across JP, NA, and PAL discs."
+Metal Gear Solid 4: Guns of the Patriots,V:A*:I*g:L(6),g,https://en.wikipedia.org/wiki/Metal_Gear_Solid_4:_Guns_of_the_Patriots,"Canonical 2008 PS3 release; languages merged across JP, NA, and PAL discs."
+Metal Gear Solid: Peace Walker,V:A*:I*g:L(6),g,https://en.wikipedia.org/wiki/Metal_Gear_Solid:_Peace_Walker,"Languages merged across JP, NA, and PAL releases."
+Metal Gear Rising: Revengeance,V:A*:I!*mk/g:L(7),g,https://store.steampowered.com/app/235460/METAL_GEAR_RISING_REVENGEANCE/,""
+Castlevania: Symphony of the Night,V:A:I*g:Len/ja,g,https://en.wikipedia.org/wiki/Castlevania:_Symphony_of_the_Night,Canonical 1997 PS1 release.
+Castlevania: Aria of Sorrow,V:A1:Ig:L(4),g,https://en.wikipedia.org/wiki/Castlevania:_Aria_of_Sorrow,"Canonical 2003 GBA release; languages merged across JP, NA, and PAL cartridges."
+Castlevania Advance Collection,V:A1:I*k/g:L(4),g,https://store.steampowered.com/app/1552550/Castlevania_Advance_Collection/,""
+Castlevania Dominus Collection,V:A1:I*mk/g/t:L(6),g,https://store.steampowered.com/app/2369900/Castlevania_Dominus_Collection/,""
+Contra,V:A1:I!g:L-en/ja,g,https://en.wikipedia.org/wiki/Contra_(video_game),Canonical 1987 arcade / 1988 NES release.
+Suikoden I&II HD Remaster,V:A1*:I-*k/g:L(31),g,https://store.steampowered.com/app/1932640/,Tagged for Steam PC release (Gate Rune and Dunan Unification Wars).
+Silent Hill f,V*:A*:I!*mk/g:L(13),g,https://store.steampowered.com/app/2947440/SILENT_HILL_f/,""
+Silent Hill: Shattered Memories,V:A*:I!g/gn:L(6),g,https://en.wikipedia.org/wiki/Silent_Hill:_Shattered_Memories,Lead platform Wii uses motion+pointer; PS2/PSP ports use standard gamepad.
+eFootball,V*:A1*:I!*mk/g:L(19),g,https://store.steampowered.com/app/1665460/eFootball/,Tagged for Steam PC version.
+Final Fantasy,V:A1:I-*mk/g:L(12),g,https://store.steampowered.com/app/1173770/FINAL_FANTASY/,Tagged for canonical modern Pixel Remaster release on Steam.
+Final Fantasy II,V:A1:I-*mk/g:L(12),g,https://store.steampowered.com/app/1173780/FINAL_FANTASY_II/,Tagged for canonical modern Pixel Remaster release on Steam.
+Final Fantasy III,V:A1:I-*mk/g:L(12),g,https://store.steampowered.com/app/1173790/FINAL_FANTASY_III/,Tagged for canonical modern Pixel Remaster release on Steam.
+Final Fantasy IV,V:A1:I*mk/g:L(12),g,https://store.steampowered.com/app/1173800/FINAL_FANTASY_IV/,Tagged for canonical modern Pixel Remaster release on Steam.
+Final Fantasy V,V:A1:I*mk/g:L(12),g,https://store.steampowered.com/app/1173810/FINAL_FANTASY_V/,Tagged for canonical modern Pixel Remaster release on Steam.
+Final Fantasy VII Rebirth,V:A*:I!*mk/g:L(8),g,https://store.steampowered.com/app/2909400/,""
+Final Fantasy XI,V:A1*:Imk/g:L!en/ja,g,https://www.playonline.com/,Includes built-in Auto-Translate dictionary between English and Japanese.
+Final Fantasy XIII,V:A*:I*mk/g:L(6),g,https://store.steampowered.com/app/292120/,""
+Crisis Core -Final Fantasy VII- Reunion,V:A*:I!*mk/g:L(9),g,https://store.steampowered.com/app/1608070/,""
+Kingdom Hearts,V*:A*:I!*mk/g:L(6),g,https://store.steampowered.com/app/2552430/,Tagged via canonical modern release KINGDOM HEARTS -HD 1.5+2.5 ReMIX- on Steam.
+Kingdom Hearts II,V*:A*:I!*mk/g:L(6),g,https://store.steampowered.com/app/2552430/,Tagged via canonical modern release KINGDOM HEARTS -HD 1.5+2.5 ReMIX- on Steam.
+Kingdom Hearts Birth by Sleep,V:A*:I!*g:L(6),g,https://www.square-enix.co.jp/kingdom/bbs/,Tagged canonical PSP release; also included in Kingdom Hearts HD 1.5 + 2.5 ReMIX on modern platforms.
+Dragon Quest III HD-2D Remake,V:A*:I*mk/g:L*(10),g,https://store.steampowered.com/app/2701660/DRAGON_QUEST_III_HD2D_Remake/,""
+Dragon Quest VIII: Journey of the Cursed King,V:A*:I-g:L(6),g,https://en.wikipedia.org/wiki/Dragon_Quest_VIII,Tagged canonical PS2 release; 3DS port adds bottom touch-screen map/shortcuts and camera inversion options.
+Chrono Cross: The Radical Dreamers Edition,V:A:I*mk/g:L(6),g,https://store.steampowered.com/app/1133760/CHRONO_CROSS_THE_RADICAL_DREAMERS_EDITION/,""
+Secret of Mana,V:A:Ig:L(4),g,https://en.wikipedia.org/wiki/Secret_of_Mana,Tagged canonical 1993 SNES release; the 2018 3D remake on Steam (app/637670) supports 9 languages and mk/g input.
+Trials of Mana,V:A*:I*mk/g:L(8),g,https://store.steampowered.com/app/924980/Trials_of_Mana/,Tagged the 2020 3D remake on Steam; the 1995 SNES original (Seiken Densetsu 3) was officially localized under this title in Collection of Mana (2019).
+Bravely Default,V:A*:I*gt:L*(6),g,https://en.wikipedia.org/wiki/Bravely_Default,""
+Valkyrie Profile: Lenneth,V:A:Ig:Len/ja,g,https://en.wikipedia.org/wiki/Valkyrie_Profile:_Lenneth,"Tagged canonical PSP release; PS4/PS5 port adds Rewind, Quick Save/Load, and display filter presets."
+Star Ocean The Second Story R,V*:A*:I*mk/g:L(9),g,https://store.steampowered.com/app/2238900/STAR_OCEAN_THE_SECOND_STORY_R/,""
+Xenogears,V:A:Ig:L!en/ja,g,https://en.wikipedia.org/wiki/Xenogears,""
+Parasite Eve,V:A:Ig:Len/ja,g,https://en.wikipedia.org/wiki/Parasite_Eve_(video_game),""
+Vagrant Story,V:A:I!g:L!(4),g,https://en.wikipedia.org/wiki/Vagrant_Story,""
+Tomb Raider I-III Remastered,V:A*:I*mk/g:L(21),g,https://store.steampowered.com/app/2478970/Tomb_Raider_IIII_Remastered_Starring_Lara_Croft/,""
+Legacy of Kain: Soul Reaver 1&2 Remastered,V:A*:I*mk/g:L(8),g,https://store.steampowered.com/app/2521380/Legacy_of_Kain_Soul_Reaver_12_Remastered/,""
+Deus Ex,V:A*:I*mk:Len,g,https://store.steampowered.com/app/6910/Deus_Ex_Game_of_the_Year_Edition/,"Tagged Steam GOTY Edition; European physical retail releases had separate localized versions (e.g., French, German, Spanish)."
+Thief: The Dark Project,V:A!:I*mk:Len,g,https://store.steampowered.com/app/211600/Thief_Gold/,"Tagged Steam Thief Gold edition; European physical retail releases had separate localized versions (e.g., French, German, Italian)."
+Thief II: The Metal Age,V:A!:I*mk:Len,g,https://store.steampowered.com/app/211740/Thief_II_The_Metal_Age/,Vanilla Steam release; community T2Fix/NewDark patch adds subtitles and modern OS/resolution support.
+Just Cause 4,V:A*:I!*mk/g:L(11),g,https://store.steampowered.com/app/517630/Just_Cause_4_Reloaded/,""
+Life is Strange,V:A*:Imk/g:L(7),g,https://store.steampowered.com/app/319630/Life_is_Strange_Episode_1/,Original 2015 release; later Remastered Collection added expanded accessibility options.
+Life is Strange 2,V:A*:I*mk/g:L(9),g,https://store.steampowered.com/app/532210/Life_is_Strange_2/,""
+Life is Strange: True Colors,V*:A*:I*mk/g:L(9),g,https://store.steampowered.com/app/936790/Life_is_Strange_True_Colors/,""
+Life is Strange: Double Exposure,V*:A*:I*mk/g:L(10),g,https://store.steampowered.com/app/1874000/Life_is_Strange_Double_Exposure/,""
+Marvel's Guardians of the Galaxy,V*:A*:I!*mk/g:L(12),g,https://store.steampowered.com/app/1088850/Marvels_Guardians_of_the_Galaxy/,""
+Persona 3 Portable,V:A*:I*mk/g:L(8),g,https://store.steampowered.com/app/1809700/Persona_3_Portable/,""
+Persona 4 Arena Ultimax,V!:A*:I!*mk/g:L(8),g,https://store.steampowered.com/app/1602010/Persona_4_Arena_Ultimax/,""
+Persona 5,V:A*:I*g:L(4),g,https://atlus.com/persona5/,Original 2016/2017 PS3/PS4 release; Persona 5 Royal added additional European text languages.
+Shin Megami Tensei III Nocturne HD Remaster,V:A*:I*mk/g:L(8),g,https://store.steampowered.com/app/1413480/Shin_Megami_Tensei_III_Nocturne_HD_Remaster/,""
+Catherine Classic,V:A*:I!*mk/g:L(6),g,https://store.steampowered.com/app/893180/Catherine_Classic/,""
+13 Sentinels: Aegis Rim,V:A*:I*g:L(8),g,https://atlus.com/game/13-sentinels-aegis-rim/,""
+Unicorn Overlord,V:A*:I*g:L(8),g,https://unicornoverlord.atlus.com/,""
+Odin Sphere Leifthrasir,V:A*:I!*g:L(8),g,https://atlus.com/osl/,""
+Dragon's Crown Pro,V!:A*:I!g:L(8),g,https://www.playstation.com/en-us/games/dragons-crown-pro/,"PS4/PS5 console exclusive remaster; language count merges official NA/EU, JP, and Asia regional releases."
+Etrian Odyssey Origins Collection,V:A1*:I-*mk/g:L(9),g,https://store.steampowered.com/bundle/29538/Etrian_Odyssey_Origins_Collection/,"Steam bundle containing Etrian Odyssey HD, II HD, and III HD."
+Yakuza Kiwami,V:A*:I!*mk/g:L(12),g,https://store.steampowered.com/app/3717330/Yakuza_Kiwami/,Tagged for the current updated Steam release (12 languages; Legacy edition had fewer).
+Yakuza Kiwami 2,V:A*:I!*mk/g:L(12),g,https://store.steampowered.com/app/3717340/Yakuza_Kiwami_2/,Tagged for the current updated Steam release (12 languages; Legacy edition had fewer).
+Yakuza 5 Remastered,V:A*:I!mk/g:L(4),g,https://store.steampowered.com/app/1105510/Yakuza_5_Remastered/,""
+Yakuza 6: The Song of Life,V:A*:I!mk/g:Len/ja/zh,g,https://store.steampowered.com/app/1388590/Yakuza_6_The_Song_of_Life/,""
+Judgment,V:A*:I!*mk/g:L(9),g,https://store.steampowered.com/app/2058180/Judgment/,""
+Lost Judgment,V:A*:I!*mk/g:L(9),g,https://store.steampowered.com/app/2058190/Lost_Judgment/,""
+Like a Dragon Gaiden: The Man Who Erased His Name,V:A*:I!*mk/g:L(12),g,https://store.steampowered.com/app/2375550/Like_a_Dragon_Gaiden_The_Man_Who_Erased_His_Name/,""
+Like a Dragon: Ishin!,V*:A*:I!*mk/g:L(9),g,https://store.steampowered.com/app/1805480/Like_a_Dragon_Ishin/,""
+Sonic the Hedgehog,V:A1:I!g:L-en,g,https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game),Canonical 1991 Sega Genesis / Mega Drive release.
+Sonic the Hedgehog 2,V:A1:I!g:L-en,g,https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2,Canonical 1992 Sega Genesis / Mega Drive release.
+Sonic 3 & Knuckles,V:A1:I!g:L-en,g,https://en.wikipedia.org/wiki/Sonic_%26_Knuckles,Canonical 1994 Sega Genesis / Mega Drive lock-on release.
+Sonic Mania,V:A1*:I!*k/g:L-(9),g,https://store.steampowered.com/app/584400/Sonic_Mania/,""
+Sonic Generations,V:A*:I!*k/g:L(6),g,https://store.steampowered.com/app/71340/Sonic_Generations_Collection/,Original 2011 Steam release (delisted/bundled into Sonic X Shadow Generations in 2024).
+Sonic X Shadow Generations,V:A*:I!mk/g:L(13),g,https://store.steampowered.com/app/2513280/SONIC_X_SHADOW_GENERATIONS/,""
+Sonic Frontiers,V:A*:I!*mk/g:L(12),g,https://store.steampowered.com/app/1237320/Sonic_Frontiers/,""
+Sonic Adventure,V:A*:I!*k/g:L(6),g,https://store.steampowered.com/app/71250/Sonic_Adventure_DX/,Tagged from the canonical PC/Steam release Sonic Adventure DX.
+Sonic Adventure 2,V:A*:I!k/g:L(6),g,https://store.steampowered.com/app/213610/Sonic_Adventure_2/,""
+Super Monkey Ball Banana Mania,V:A*:I!*mk/g:L-(9),g,https://store.steampowered.com/app/1316910/Super_Monkey_Ball_Banana_Mania/,""
+Jet Set Radio,V:A*:I!k/g:L(4),g,https://store.steampowered.com/app/205950/Jet_Set_Radio/,Steam PC port (delisted December 2024).
+Shenmue I & II,V:A*:Imk/g:L(7),g,https://store.steampowered.com/app/758330/Shenmue_I__II/,""
+Crazy Taxi,V:A1:I!*k/g:L-(5),g,https://store.steampowered.com/app/71230/Crazy_Taxi/,Steam PC port (delisted December 2024).
+Bayonetta,V:A*:I!*mk/g:L(6),g,https://store.steampowered.com/app/460790/Bayonetta/,""
+Bayonetta 2,V:A*:I!*g/t:L(9),g,https://www.nintendo.com/store/products/bayonetta-2-switch/,""
+Bayonetta 3,V:A*:I!*g:L(10),g,https://www.nintendo.com/store/products/bayonetta-3-switch/,Includes Naive Angel Mode to tone down suggestive visuals.
+Vanquish,V:A*:I!*mk/g:L(6),g,https://store.steampowered.com/app/460810/Vanquish/,""
+Total War: EMPIRE,V!:A*:I*mk:L!(8),g,https://store.steampowered.com/app/10500/Total_War_EMPIRE__Definitive_Edition/,""
+Total War: NAPOLEON,V!:A*:I*mk:L(8),g,https://store.steampowered.com/app/34030/Total_War_NAPOLEON__Definitive_Edition/,""
+Total War: ATTILA,V!:A*:I*mk:L(9),g,https://store.steampowered.com/app/325610/Total_War_ATTILA/,""
+Total War: WARHAMMER,V!*:A*:I*mk:L(13),g,https://store.steampowered.com/app/364360/Total_War_WARHAMMER/,""
+Total War: WARHAMMER II,V!*:A*:I*mk:L(13),g,https://store.steampowered.com/app/594570/Total_War_WARHAMMER_II/,""
+Total War: PHARAOH,V!*:A*:I*mk:L(12),g,https://store.steampowered.com/app/1937780/Total_War_PHARAOH/,""
+Company of Heroes,V!:A*:I!*mk:L(11),g,https://store.steampowered.com/app/228200/Company_of_Heroes/,""
+Company of Heroes 3,V!:A*:I*mk:L(15),g,https://store.steampowered.com/app/1677280/Company_of_Heroes_3/,""
+"Warhammer 40,000: Dawn of War II",V!:A*:I!*mk:L(8),g,https://store.steampowered.com/app/15620/Warhammer_40000_Dawn_of_War_II_Anniversary_Edition/,""
+"Warhammer 40,000: Space Marine",V!:A*:I!*mk/g:L(8),g,https://store.steampowered.com/app/55150/Warhammer_40000_Space_Marine__Anniversary_Edition/,""
+"Warhammer 40,000: Space Marine 2",V!*:A*:I!*mk/g:L(16),g,https://store.steampowered.com/app/2183900/Warhammer_40000_Space_Marine_2/,""
+Valkyria Chronicles,V:A*:I*mk/g:Len/ja,g,https://store.steampowered.com/app/294860/Valkyria_Chronicles/,Western PC release has English text with EN/JA audio; Japanese text is available in Japanese regional releases.
+Valkyria Chronicles 4,V:A*:I*mk/g:L(9),g,https://store.steampowered.com/app/790820/Valkyria_Chronicles_4_Complete_Edition/,""
+Phantasy Star Online 2 New Genesis,V!:A*:I!*mk/g:Len/ja,g,https://store.steampowered.com/app/1056640/Phantasy_Star_Online_2_New_Genesis/,""
+Puyo Puyo Tetris 2,V!*:A*:I!*k/g:L(9),g,https://store.steampowered.com/app/1259790/Puyo_Puyo_Tetris_2/,""
+Virtua Fighter 5 R.E.V.O.,V!:A*:I!*k/g:L(13),g,https://store.steampowered.com/app/3112260/Virtua_Fighter_5_REVO_World_Stage/,""
+Super Mario Bros. 2,V:A1:Ig:L-en/ja,g,https://en.wikipedia.org/wiki/Super_Mario_Bros._2,1988 NES release (Super Mario USA in Japan). Famicom Disk System original (The Lost Levels) is Japanese-only.
+Super Mario 64 DS,V:A1:Igt:L(8),g,https://en.wikipedia.org/wiki/Super_Mario_64_DS,"8 unique ISO 639-1 languages merged across regional DS/iQue releases: en, ja, fr, de, it, es, zh, ko."
+Super Mario Galaxy 2,V:A1:I*gn:L(8),g,https://en.wikipedia.org/wiki/Super_Mario_Galaxy_2,"2010 Wii release; 8 unique ISO 639-1 languages merged across regional releases: en, fr, de, it, es, ja, zh, ko. Includes Co-Star Mode assist."
+Super Mario 3D Land,V:A1:I*g:L-(11),g,https://en.wikipedia.org/wiki/Super_Mario_3D_Land,"11 unique ISO 639-1 languages merged across regional 3DS releases: en, fr, es, de, it, nl, pt, ru, ja, ko, zh."
+New Super Mario Bros.,V:A1:Igt:L-(8),g,https://en.wikipedia.org/wiki/New_Super_Mario_Bros.,"8 unique ISO 639-1 languages merged across regional DS/iQue releases: en, fr, de, es, it, ja, ko, zh."
+New Super Mario Bros. Wii,V:A1:I*gn:L-(8),g,https://en.wikipedia.org/wiki/New_Super_Mario_Bros._Wii,"8 unique ISO 639-1 languages merged across regional Wii releases: en, fr, de, es, it, ja, ko, zh. Includes Super Guide assist."
+New Super Mario Bros. U Deluxe,V:A1:I*g:L-(11),g,https://www.nintendo.com/us/store/products/new-super-mario-bros-u-deluxe-switch/,11 unique ISO 639-1 languages (Simplified & Traditional Chinese both map to zh). Includes Nabbit/Toadette easy characters and Super Guide.
+Super Mario Maker,V:A1:Igt:L(9),g,https://en.wikipedia.org/wiki/Super_Mario_Maker,"2015 Wii U release; 9 unique ISO 639-1 languages merged across regional releases: en, fr, de, it, es, nl, pt, ru, ja."
+Paper Mario,V:A1:Ig:L(6),g,https://en.wikipedia.org/wiki/Paper_Mario,"6 unique ISO 639-1 languages merged across N64/iQue releases: en, de, fr, es, ja, zh."
+Paper Mario: The Origami King,V:A1:I*g:L(9),g,https://www.nintendo.com/us/store/products/paper-mario-the-origami-king-switch/,9 unique ISO 639-1 languages (Simplified & Traditional Chinese both map to zh). Includes optional motion controls (toggleable off) and Battle Lab Puzzle Solver / Timer Extender.
+Mario & Luigi: Bowser's Inside Story,V:A1:Igtv:L(7),g,https://en.wikipedia.org/wiki/Mario_%26_Luigi:_Bowser%27s_Inside_Story,"2009 DS release; 7 unique ISO 639-1 languages merged across regional releases: en, fr, es, de, it, ja, ko. Requires DS touchscreen and microphone."
+Mario & Luigi: Brothership,V:A1:Ig:L(10),g,https://www.nintendo.com/us/store/products/mario-and-luigi-brothership-switch/,10 unique ISO 639-1 languages (Simplified & Traditional Chinese both map to zh).
+Mario Kart 64,V:A1:Ig:L-en/ja/zh,g,https://en.wikipedia.org/wiki/Mario_Kart_64,"3 unique ISO 639-1 languages merged across N64/iQue releases: en, ja, zh."
+Mario Kart: Double Dash!!,V:A1:Ig:L(6),g,https://en.wikipedia.org/wiki/Mario_Kart:_Double_Dash!!,"6 unique ISO 639-1 languages merged across regional releases: en, fr, de, it, es, ja."
+Mario Kart 7,V:A-:Ig/n:L(12),g,https://www.mariowiki.com/Mario_Kart_7,Nintendo 3DS release; languages merged across regional releases.
+Mario Kart World,V:A-:I*g/n/w:L(14),g,https://www.nintendo.com/us/store/products/mario-kart-world-switch-2/,Nintendo Switch 2 release.
+Mario Party,V:A-:I!g:L(4),g,https://www.mariowiki.com/Mario_Party,Nintendo 64 release; languages merged across regional cartridges.
+Mario Party 2,V:A-:I!g:L(6),g,https://www.mariowiki.com/Mario_Party_2,Nintendo 64 release; PAL cartridge includes 5 European languages.
+Super Mario Party Jamboree,V:A-:I!g/n:L(12),g,https://www.nintendo.com/us/store/products/super-mario-party-jamboree-switch/,Nintendo Switch release.
+Mario Tennis Aces,V:A-:I!g/n:L(11),g,https://www.nintendo.com/us/store/products/mario-tennis-aces-switch/,Nintendo Switch release.
+Mario Golf: Super Rush,V:A-:Ig/n:L(11),g,https://www.nintendo.com/us/store/products/mario-golf-super-rush-switch/,Nintendo Switch release.
+Mario Strikers: Battle League,V:A-:I!g:L(12),g,https://www.nintendo.com/us/store/products/mario-strikers-battle-league-switch/,Nintendo Switch release.
+Captain Toad: Treasure Tracker,V:A-:I*g/t/n:L(7),g,https://www.nintendo.com/us/store/products/captain-toad-treasure-tracker-switch/,Tagged for the Nintendo Switch version.
+Luigi's Mansion 2 HD,V:A-:Ig/n:L(12),g,https://www.nintendo.com/us/store/products/luigis-mansion-2-hd-switch/,Nintendo Switch HD remaster.
+Princess Peach: Showtime!,V:A-:I*g:L(12),g,https://www.nintendo.com/us/store/products/princess-peach-showtime-switch/,Nintendo Switch release.
+"WarioWare, Inc.: Mega Microgames!",V!:A-:I!g:L(6),g,"https://www.mariowiki.com/WarioWare,_Inc.:_Mega_Microgame$!",Game Boy Advance release; languages merged across regional cartridges.
+WarioWare: Get It Together!,V!:A-:I!g:L(11),g,https://www.nintendo.com/us/store/products/warioware-get-it-together-switch/,Nintendo Switch release.
+Wario Land 4,V:A-:I!g:L-en/ja,g,https://www.mariowiki.com/Wario_Land_4,Game Boy Advance release; languages merged across regional cartridges.
+Donkey Kong 64,V:A-:Ig:L(5),g,https://www.mariowiki.com/Donkey_Kong_64,Nintendo 64 release; languages merged across regional cartridges.
+Donkey Kong Country Returns HD,V:A1:I!*g:L-(10),g,https://www.nintendo.com/us/store/,Nintendo Switch HD remaster; v1.1.0 added Brazilian Portuguese.
+Diddy Kong Racing,V:A1*:I!g:L-(4),g,https://en.wikipedia.org/wiki/Diddy_Kong_Racing,"Original N64 release; languages merged across NTSC-U, PAL, and NTSC-J cartridges."
+Banjo-Kazooie,V:A-:Ig:L(4),g,https://en.wikipedia.org/wiki/Banjo-Kazooie,"Original N64 release; languages merged across NTSC-U, PAL, and NTSC-J cartridges."
+Banjo-Tooie,V:A-:Ig:L(5),g,https://en.wikipedia.org/wiki/Banjo-Tooie,"Original N64 release; languages merged across NTSC-U, PAL, and NTSC-J cartridges."
+Conker's Bad Fur Day,V:A:I!g:Len,g,https://en.wikipedia.org/wiki/Conker%27s_Bad_Fur_Day,Original N64 release.
+GoldenEye 007,V:A:I!*g:L(6),g,https://en.wikipedia.org/wiki/GoldenEye_007_(1997_video_game),"Original 1997 N64 release; languages merged across NTSC-U, PAL, and NTSC-J cartridges."
+Perfect Dark,V:A*:I!*g:L(6),g,https://en.wikipedia.org/wiki/Perfect_Dark_(2000_video_game),"Original 2000 N64 release; languages merged across NTSC-U, PAL, and NTSC-J cartridges."
+The Legend of Zelda,V:A1:Ig:L-en/ja,g,https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game),Original 1986 FDS / 1987 NES release.
+Zelda II: The Adventure of Link,V:A1:I!g:L-en/ja,g,https://en.wikipedia.org/wiki/Zelda_II:_The_Adventure_of_Link,Original 1987 FDS / 1988 NES release.
+The Legend of Zelda: Oracle of Seasons,V:A1:Ig:L(6),g,https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Oracle_of_Seasons_and_Oracle_of_Ages,"Original GBC release; languages merged across JP, NA/AUS, and PAL cartridges."
+The Legend of Zelda: Oracle of Ages,V:A1:Ig:L(6),g,https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Oracle_of_Seasons_and_Oracle_of_Ages,"Original GBC release; languages merged across JP, NA/AUS, and PAL cartridges."
+The Legend of Zelda: The Minish Cap,V:A1:Ig:L(6),g,https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_The_Minish_Cap,"Original GBA release; languages merged across JP, NA, and PAL cartridges."
+The Legend of Zelda: Phantom Hourglass,V:A1:Itv:L(7),g,https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Phantom_Hourglass,Original Nintendo DS release; stylus/touchscreen primary with required microphone puzzles.
+The Legend of Zelda: Spirit Tracks,V:A-:Itv:L(6),g,https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Spirit_Tracks,Original Nintendo DS release; stylus/touchscreen primary with required microphone mechanics.
+The Legend of Zelda: Skyward Sword HD,V:A1:I*g/gn:L(10),g,https://www.nintendo.com/us/store/products/the-legend-of-zelda-skyward-sword-hd-us/,Nintendo Switch HD remaster; button-only mode added for motion-free play.
+The Legend of Zelda: A Link Between Worlds,V:A1:Ig:L(7),g,https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_A_Link_Between_Worlds,"Original Nintendo 3DS release; languages merged across JP, NA/PAL, and KR cartridges."
+The Legend of Zelda: Echoes of Wisdom,V:A1:Ig:L(11),g,https://www.nintendo.com/us/store/products/the-legend-of-zelda-echoes-of-wisdom-switch/,Primary Nintendo Switch release; Simplified and Traditional Chinese share ISO 639-1 code zh.
+Hyrule Warriors: Age of Calamity,V:A*:I!*g:L(9),g,https://www.nintendo.com/us/store/products/hyrule-warriors-age-of-calamity-switch/,Japanese version is Japanese-only; global Nintendo-published version includes multi-language text and voice-over options.
+Metroid,V:A1:I!g:L-en/ja,g,https://en.wikipedia.org/wiki/Metroid_(video_game),Canonical 1986 Famicom Disk System / NES release; merges Japanese (FDS) and English (NES) text.
+Metroid II: Return of Samus,V:A1:Ig:L-en,g,https://en.wikipedia.org/wiki/Metroid_II:_Return_of_Samus,Canonical 1991 Game Boy release; Japanese cartridge also uses English for its sparse in-game text.
+Metroid Fusion,V:A1:I!g:L(7),g,https://en.wikipedia.org/wiki/Metroid_Fusion,Japanese version uniquely includes Easy/Normal/Hard difficulty modes and Child/Adult kanji toggle.
+Metroid Prime 2: Echoes,V*:A*:Ig:L(6),g,https://en.wikipedia.org/wiki/Metroid_Prime_2:_Echoes,Canonical 2004 GameCube release.
+Metroid Prime 3: Corruption,V*:A*:I*gn:L(6),g,https://en.wikipedia.org/wiki/Metroid_Prime_3:_Corruption,Canonical 2007 Wii release.
+Metroid Prime 4: Beyond,V:A*:I*g/gn/m:L(10),g,https://www.nintendo.com/us/store/products/metroid-prime-4-beyond-switch/,"Supports dual-stick, motion/pointer, and Switch 2 Joy-Con 2 mouse-style controls; Simplified and Traditional Chinese share ISO 639-1 code zh."
+Super Smash Bros.,V:A1:I!g:L(5),g,https://en.wikipedia.org/wiki/Super_Smash_Bros._(video_game),Canonical 1999 Nintendo 64 release.
+Super Smash Bros. Brawl,V:A1*:I!*g/gn:L(7),g,https://en.wikipedia.org/wiki/Super_Smash_Bros._Brawl,Canonical 2008 Wii release.
+Super Smash Bros. for Wii U,V:A1*:I!*g:L(9),g,https://en.wikipedia.org/wiki/Super_Smash_Bros._for_Nintendo_3DS_and_Wii_U,"Wii U version; touch/stylus is only used in Stage Builder/menus, not matches."
+Pokémon Red,V:A1:I-g:L*(6),g,https://www.pokemon.com/us/pokemon-video-games/pokemon-red-and-pokemon-blue,Canonical 1996/1998 Game Boy release.
+Pokémon Blue,V:A1:I-g:L*(6),g,https://www.pokemon.com/us/pokemon-video-games/pokemon-red-and-pokemon-blue,Canonical 1996/1998 Game Boy release.
+Pokémon Yellow,V:A1:I-g:L*(6),g,https://en.wikipedia.org/wiki/Pok%C3%A9mon_Yellow,Canonical 1998/1999 Game Boy release.
+Pokémon Gold,V:A1:I-g:L*(7),g,https://www.pokemon.com/us/pokemon-video-games/pokemon-gold-version-and-pokemon-silver-version,Canonical 1999/2000 Game Boy Color release.
+Pokémon Silver,V:A1:I-g:L*(7),g,https://www.pokemon.com/us/pokemon-video-games/pokemon-gold-version-and-pokemon-silver-version,Canonical 1999/2000 Game Boy Color release.
+Pokémon Crystal,V:A1:I-g:L*(6),g,https://www.pokemon.com/us/video-games/pokemon-crystal,Canonical Game Boy Color release (6 languages). The 2018 Nintendo 3DS Virtual Console re-release additionally supported Traditional and Simplified Chinese.
+Pokémon Ruby,V:A1:I-*g:L*(6),g,https://www.pokemon.com/us/video-games/pokemon-ruby,""
+Pokémon Sapphire,V:A1:I-*g:L*(6),g,https://www.pokemon.com/us/video-games/pokemon-sapphire,""
+Pokémon FireRed,V:A1:I-*g:L*(6),g,https://www.pokemon.com/us/video-games/pokemon-firered,""
+Pokémon LeafGreen,V:A1:I-*g:L*(6),g,https://www.pokemon.com/us/video-games/pokemon-leafgreen,""
+Pokémon Diamond,V:A1:I-*g/t:L*(7),g,https://www.pokemon.com/us/video-games/pokemon-diamond,""
+Pokémon Pearl,V:A1:I-*g/t:L*(7),g,https://www.pokemon.com/us/video-games/pokemon-pearl,""
+Pokémon Platinum,V:A1:I-*g/t:L*(7),g,https://www.pokemon.com/us/video-games/pokemon-platinum,""
+Pokémon HeartGold,V:A1:I-*g/t:L*(7),g,https://www.pokemon.com/us/video-games/pokemon-heartgold-and-soulsilver-versions,""
+Pokémon SoulSilver,V:A1:I-*g/t:L*(7),g,https://www.pokemon.com/us/video-games/pokemon-heartgold-and-soulsilver-versions,""
+Pokémon Black,V:A1:I-g/t:L*(7),g,https://www.pokemon.com/us/video-games/pokemon-black,""
+Pokémon White,V:A1:I-g/t:L*(7),g,https://www.pokemon.com/us/video-games/pokemon-white,""
+Pokémon Black 2,V:A1:I-g/t:L*(7),g,https://www.pokemon.com/us/video-games/pokemon-black-version-2-and-pokemon-white-version-2,""
+Pokémon White 2,V:A1:I-g/t:L*(7),g,https://www.pokemon.com/us/video-games/pokemon-black-version-2-and-pokemon-white-version-2,""
+Pokémon X,V:A1:I-*g/t:L*(7),g,https://www.pokemon.com/us/video-games/pokemon-x-and-pokemon-y,""
+Pokémon Y,V:A1:I-*g/t:L*(7),g,https://www.pokemon.com/us/video-games/pokemon-x-and-pokemon-y,""
+Pokémon Omega Ruby,V:A1:I-gt:L*(7),g,https://www.pokemon.com/us/pokemon-video-games/pokemon-omega-ruby-and-pokemon-alpha-sapphire/,""
+Pokémon Alpha Sapphire,V:A1:I-gt:L*(7),g,https://www.pokemon.com/us/pokemon-video-games/pokemon-omega-ruby-and-pokemon-alpha-sapphire/,""
+Pokémon Sun,V:A1:I-gt:L*(9),g,https://www.pokemon.com/us/pokemon-video-games/pokemon-sun-and-pokemon-moon/,""
+Pokémon Moon,V:A1:I-gt:L*(9),g,https://www.pokemon.com/us/pokemon-video-games/pokemon-sun-and-pokemon-moon/,""
+Pokémon Ultra Sun,V:A1:I-gt:L*(9),g,https://www.pokemon.com/us/pokemon-video-games/pokemon-ultra-sun-and-pokemon-ultra-moon/,""
+Pokémon Ultra Moon,V:A1:I-gt:L*(9),g,https://www.pokemon.com/us/pokemon-video-games/pokemon-ultra-sun-and-pokemon-ultra-moon/,""
+"Pokémon: Let's Go, Pikachu!",V:A1:I-*gn:L*(9),g,https://www.pokemon.com/us/pokemon-video-games/pokemon-lets-go-pikachu-and-pokemon-lets-go-eevee/,""
+Pokémon Sword,V:A1*:I-g:L*(9),g,https://www.pokemon.com/us/pokemon-video-games/pokemon-sword-and-pokemon-shield/,""
+Pokémon Shield,V:A1*:I-g:L*(9),g,https://www.pokemon.com/us/pokemon-video-games/pokemon-sword-and-pokemon-shield/,""
+Pokémon Brilliant Diamond,V:A1*:I-g:L*(9),g,https://www.pokemon.com/us/pokemon-video-games/pokemon-brilliant-diamond-and-pokemon-shining-pearl/,""
+Pokémon Shining Pearl,V:A1*:I-g:L*(9),g,https://www.pokemon.com/us/pokemon-video-games/pokemon-brilliant-diamond-and-pokemon-shining-pearl/,""
+Pokémon Violet,V:A1*:Ig:L*(9),g,https://www.pokemon.com/us/pokemon-video-games/pokemon-scarlet-and-pokemon-violet/,""
+Pokémon Legends: Z-A,V:A-*:I!g:L*(10),g,https://legends.pokemon.com,""
+Pokémon Unite,V!:A-*:I!*g/t:L(9),g,https://unite.pokemon.com,""
+Pokémon GO,V:A1:I-t:L(13),g,https://pokemongo.com,Spanish includes Spain and Latin American options; location-based gameplay also encourages physical walking.
+Pokémon TCG Pocket,V:A1:I-t:L(9),g,https://tcgpocket.pokemon.com,""
+Pokémon Mystery Dungeon: Explorers of Sky,V:A1:I-g/t:L(6),g,https://www.pokemon.com/us/pokemon-video-games/pokemon-mystery-dungeon-explorers-of-sky,""
+Pokémon Snap,V:A1:I*g:L(6),g,https://www.pokemon.com/us/pokemon-video-games/pokemon-snap,""
+New Pokémon Snap,V:A1*:I*g/gn:L(8),g,https://newpokemonsnap.pokemon.com/,Supports both Simplified and Traditional Chinese (counted once under ISO 639-1 code zh).
+Fire Emblem: The Blazing Blade,V:A1:I-g:L(6),g,https://fireemblemwiki.org/wiki/Fire_Emblem:_The_Blazing_Blade,Released internationally on GBA simply as Fire Emblem.
+Fire Emblem: The Sacred Stones,V:A1:I-*g:L(6),g,https://fireemblemwiki.org/wiki/Fire_Emblem:_The_Sacred_Stones,""
+Fire Emblem: Path of Radiance,V:A1:I-*g:L(6),g,https://fireemblemwiki.org/wiki/Fire_Emblem:_Path_of_Radiance,""
+Fire Emblem: Radiant Dawn,V:A1:I-*g:L(6),g,https://fireemblemwiki.org/wiki/Fire_Emblem:_Radiant_Dawn,""
+Fire Emblem Awakening,V:A1:I-*g/t:L(6),g,https://fireemblemwiki.org/wiki/Fire_Emblem_Awakening,""
+Fire Emblem Fates,V:A1:I-*g/t:L(7),g,https://www.nintendo.com/us/store/products/fire-emblem-fates-birthright-3ds/,""
+Fire Emblem Echoes: Shadows of Valentia,V:A1*:I*g/t:L*(9),g,https://fireemblemwiki.org/wiki/Fire_Emblem_Echoes:_Shadows_of_Valentia,Supports both Simplified and Traditional Chinese (counted once under ISO 639-1 code zh).
+Fire Emblem Engage,V:A1*:I-*g:L(8),g,https://www.nintendo.com/us/store/products/fire-emblem-engage-switch/,Supports both Simplified and Traditional Chinese (counted once under ISO 639-1 code zh).
+Fire Emblem Heroes,V:A1:I-*t:L(8),g,https://fire-emblem-heroes.com/,Regional variants of English and Spanish are counted once per ISO 639-1 code.
+Xenoblade Chronicles: Definitive Edition,V:A*:I*g:L(8),g,https://www.nintendo.com/us/store/products/xenoblade-chronicles-definitive-edition-switch/,Supports both Simplified and Traditional Chinese (counted once under ISO 639-1 code zh).
+Xenoblade Chronicles 2,V:A*:Ig:L(8),g,https://www.nintendo.com/us/store/products/xenoblade-chronicles-2-switch/,Supports both Simplified and Traditional Chinese (counted once under ISO 639-1 code zh).
+Xenoblade Chronicles X: Definitive Edition,V:A*:I*g:L(8),g,https://www.nintendo.com/us/store/products/xenoblade-chronicles-x-definitive-edition-switch/,Supports both Simplified and Traditional Chinese (counted once under ISO 639-1 code zh).
+Animal Crossing,V:A1:I-g:L(6),g,https://nookipedia.com/wiki/Animal_Crossing,""
+Animal Crossing: Wild World,V:A-:I-g/t:L(7),g,https://en.wikipedia.org/wiki/Animal_Crossing:_Wild_World,""
+Animal Crossing: City Folk,V:A-:I-gn:L(7),g,https://en.wikipedia.org/wiki/Animal_Crossing:_City_Folk,Optional USB keyboard and Wii Speak microphone supported for text/voice chat.
+Animal Crossing: Pocket Camp Complete,V:A-*:I-t:L(8),g,https://ac-pocketcamp.com/,""
+Splatoon,V*:A:I!*gn/g:L(8),g,https://en.wikipedia.org/wiki/Splatoon_(video_game),""
+Splatoon 2,V*:A:I!*gn/g:L(8),g,https://www.nintendo.com/us/store/products/splatoon-2-switch/,""
+Pikmin,V:A*:Ig:L(6),g,https://en.wikipedia.org/wiki/Pikmin_(video_game),""
+Pikmin 2,V:A*:Ig:L(6),g,https://en.wikipedia.org/wiki/Pikmin_2,""
+Star Fox,V:A1:I!g:L-en/ja,g,https://en.wikipedia.org/wiki/Star_Fox_(1993_video_game),""
+Star Fox Assault,V:A*:I!*g:L(5),g,https://en.wikipedia.org/wiki/Star_Fox:_Assault,""
+F-Zero,V:A1:I!g:L-en,g,https://en.wikipedia.org/wiki/F-Zero_(video_game),""
+F-Zero X,V:A1:I!g:L-en/ja/zh,g,https://en.wikipedia.org/wiki/F-Zero_X,""
+F-Zero 99,V!:A-:I!g:L-(9),g,https://www.nintendo.com/us/store/products/f-zero-99-switch/,""
+EarthBound Beginnings,V:A1:I-g:Len,g,https://en.wikipedia.org/wiki/Mother_(video_game),""
+Kid Icarus: Uprising,V!:A*:I!*gt:L(6),g,https://en.wikipedia.org/wiki/Kid_Icarus:_Uprising,""
+Wii Sports Resort,V:A-:Ign:L-(7),g,https://en.wikipedia.org/wiki/Wii_Sports_Resort,""
+Wii Fit,V:A-:Ignb:L(8),g,https://en.wikipedia.org/wiki/Wii_Fit,""
+Ring Fit Adventure,V:A-*:I*gnb:L(9),g,https://www.nintendo.com/us/store/products/ring-fit-adventure-switch/,Includes both Simplified and Traditional Chinese.
+Nintendo Switch Sports,V*:A-:I*gn/b:L(11),g,https://www.nintendo.com/us/store/products/nintendo-switch-sports-switch/,Includes both Simplified and Traditional Chinese.
+Clubhouse Games: 51 Worldwide Classics,V:A-:Ig/t/n:L(9),g,https://www.nintendo.com/us/store/products/clubhouse-games-51-worldwide-classics-switch/,Includes both Simplified and Traditional Chinese.
+Tomodachi Life,V:A-:I-g/tp:L(8),g,https://en.wikipedia.org/wiki/Tomodachi_Life,""
+Miitopia,V:A-:I-g:L(9),g,https://www.nintendo.com/us/store/products/miitopia-switch/,Nintendo Switch version; includes both Simplified and Traditional Chinese.
+Nintendogs,V:A-:Iptvg:L(8),g,https://en.wikipedia.org/wiki/Nintendogs,""
+Brain Age: Train Your Brain in Minutes a Day,V:A-:I*ptv:L(8),g,https://en.wikipedia.org/wiki/Brain_Age:_Train_Your_Brain_in_Minutes_a_Day!,Known as Dr. Kawashima's Brain Training: How Old Is Your Brain? in PAL regions.
+Professor Layton and the Diabolical Box,V:A-:I-pt:L(7),g,https://en.wikipedia.org/wiki/Professor_Layton_and_the_Diabolical_Box,Known as Professor Layton and the Pandora's Box in PAL regions.
+Professor Layton and the Unwound Future,V:A-:I-pt:L(7),g,https://en.wikipedia.org/wiki/Professor_Layton_and_the_Unwound_Future,Known as Professor Layton and the Lost Future in PAL regions.
+Rhythm Heaven,V:A!:I!*pt/g:L(7),g,https://en.wikipedia.org/wiki/Rhythm_Heaven,Known as Rhythm Paradise in Europe and Rhythm World in South Korea.
+Rhythm Heaven Megamix,V:A!:I!g/t:L(7),g,https://en.wikipedia.org/wiki/Rhythm_Heaven_Megamix,Known as Rhythm Paradise Megamix in PAL regions; includes toggleable English/Japanese vocal audio.
+Astral Chain,V!*:A*:I!*g:L(9),g,https://www.nintendo.com/us/store/products/astral-chain-switch/,Includes both Simplified and Traditional Chinese.
+Bayonetta Origins: Cereza and the Lost Demon,V*:A*:I*g:L(9),g,https://www.nintendo.com/us/store/products/bayonetta-origins-cereza-and-the-lost-demon-switch/,Includes both Simplified and Traditional Chinese.
+Advance Wars,V:A1:I-g:L(5),g,https://en.wikipedia.org/wiki/Advance_Wars,""
+Advance Wars 2: Black Hole Rising,V:A1:I-g:L(6),g,https://en.wikipedia.org/wiki/Advance_Wars_2:_Black_Hole_Rising,""
+Golden Sun,V:A1:I-g:L(6),g,https://www.nintendo.com/en-gb/Games/Game-Boy-Advance/Golden-Sun-266752.html,Original GBA release; Nintendo Switch Online GBA app adds platform-level suspend states and button remapping.
+Golden Sun: The Lost Age,V:A1:I-g:L(6),g,https://www.nintendo.com/en-gb/Games/Game-Boy-Advance/Golden-Sun-The-Lost-Age-266753.html,"Original GBA release; Nintendo Switch Online GBA app adds platform-level suspend states, rewind, and button remapping."
+The Last of Us,V*:A*:I!*mk/g:L(26),g,https://store.steampowered.com/app/1888930/The_Last_of_Us_Part_I/,Tagged canonical current release (The Last of Us Part I on PS5/PC); original 2013 PS3 and 2014 PS4 Remastered editions lacked this modern accessibility suite.
+The Last of Us Part II,V*:A*:I!*g:L(22),g,https://www.playstation.com/en-us/games/the-last-of-us-part-ii/,Tagged PS4/PS5 PlayStation release; The Last of Us Part II Remastered on Steam adds mouse+keyboard support and 25 Steam language entries.
+Uncharted 3: Drake's Deception,V:A*:I!g:L(13),g,https://www.playstation.com/en-us/games/uncharted-3-drakes-deception/,Original 2011 PS3 release.
+Uncharted 4: A Thief's End,V*:A*:I!*g:L(20),g,https://www.playstation.com/en-us/games/uncharted-4-a-thiefs-end/,Original PS4 release; later bundled in Uncharted: Legacy of Thieves Collection on PS5 and PC.
+God of War (2005),V:A*:I!g:L(7),g,https://en.wikipedia.org/wiki/God_of_War_(2005_video_game),Original 2005 PS2 release.
+God of War II,V:A*:I!g:L(8),g,https://en.wikipedia.org/wiki/God_of_War_II,Original 2007 PS2 release.
+Marvel's Spider-Man,V*:A*:I!*mk/g:L(23),g,https://store.steampowered.com/app/1817070/Marvels_SpiderMan_Remastered/,Tagged canonical Remastered PC/PS5 release.
+Marvel's Spider-Man 2,V*:A*:I!*mk/g:L(26),g,https://store.steampowered.com/app/2651280/Marvels_SpiderMan_2/,""
+Marvel's Wolverine,V*:A*:I!*g:L(17),g,https://www.playstation.com/en-us/games/marvels-wolverine/,"PS5 release (September 15, 2026)."
+Ghost of Tsushima,V*:A*:I!*mk/g:L(25),g,https://store.steampowered.com/app/2215430/Ghost_of_Tsushima_DIRECTORS_CUT/,Tagged canonical Director's Cut PC/PS5 release.
+Ghost of Yōtei,V*:A*:I!*g:L(26),g,https://www.playstation.com/en-us/games/ghost-of-yotei/,""
+Ratchet & Clank: Going Commando,V:A*:I!g:L(6),g,https://en.wikipedia.org/wiki/Ratchet_%26_Clank:_Going_Commando,""
+Ratchet & Clank: Up Your Arsenal,V:A*:I!g:L(6),g,https://en.wikipedia.org/wiki/Ratchet_%26_Clank:_Up_Your_Arsenal,""
+Ratchet & Clank: Rift Apart,V*:A*:I!*mk/g:L(26),g,https://store.steampowered.com/app/1895880/Ratchet__Clank_Rift_Apart/,PC (Steam) release supports mk/g; originally released on PS5 (g).
+Jak and Daxter: The Precursor Legacy,V:A:I!g:L(6),g,https://en.wikipedia.org/wiki/Jak_and_Daxter:_The_Precursor_Legacy,""
+Jak II,V:A*:I!g:L(7),g,https://en.wikipedia.org/wiki/Jak_II,""
+Jak 3,V:A*:I!g:L(5),g,https://en.wikipedia.org/wiki/Jak_3,""
+Sly Cooper and the Thievius Raccoonus,V:A:I!g:L(6),g,https://en.wikipedia.org/wiki/Sly_Cooper_and_the_Thievius_Raccoonus,""
+Sly 2: Band of Thieves,V:A:I!g:L(12),g,https://en.wikipedia.org/wiki/Sly_2:_Band_of_Thieves,""
+Infamous,V:A*:I!*g:L(10),g,https://en.wikipedia.org/wiki/Infamous_(video_game),""
+Infamous 2,V:A*:I!*g:L(11),g,https://en.wikipedia.org/wiki/Infamous_2,""
+Infamous Second Son,V:A*:I!g/n:L(14),g,https://www.playstation.com/en-us/games/infamous-second-son/,""
+LittleBigPlanet,V:A:Ig:L(16),g,https://en.wikipedia.org/wiki/LittleBigPlanet_(2008_video_game),""
+Tearaway Unfolded,V:A*:Ig/n:L(16),g,https://www.playstation.com/en-us/games/tearaway-unfolded/,""
+Sackboy: A Big Adventure,V*:A*:I*mk/g:L*(22),g,https://store.steampowered.com/app/1599660/Sackboy_A_Big_Adventure/,Tagged at Steam PC release; also available on PS4/PS5.
+Astro's Playroom,V*:A*:Ign:L-(25),g,https://www.playstation.com/en-us/games/astros-playroom/,PS5 pre-installed DualSense showcase; motion controls are mandatory in several sections.
+Gran Turismo,V:A:I!g/w:L(6),g,https://www.gran-turismo.com/us/products/gt1/,"Original 1997 PS1 release; languages merged across NTSC-J, NTSC-U, and PAL."
+Gran Turismo 2,V:A:I!g/w:L(6),g,https://www.gran-turismo.com/us/products/gt2/,"Original 1999 PS1 release; languages merged across NTSC-J, NTSC-U, and PAL."
+Gran Turismo 3: A-Spec,V:A:I!g/w:L(6),g,https://www.gran-turismo.com/us/products/gt3/,"2001 PS2 release; languages merged across NTSC-J, NTSC-U, and PAL."
+Shadow of the Colossus,V:A*:I*g:L(18),g,https://www.playstation.com/en-us/games/shadow-of-the-colossus/,Tagged at the 2018 PS4 remake; originally released on PS2 in 2005.
+ICO,V:A*:Ig:L-(6),g,https://en.wikipedia.org/wiki/Ico_(video_game),"2001 PS2 release; languages merged across NTSC-J, NTSC-U, and PAL."
+The Last Guardian,V:A*:Ig:L(18),g,https://www.playstation.com/en-us/games/the-last-guardian/,2016 PS4 release; subtitle language follows PS4 system language.
+Days Gone,V*:A*:I!*mk/g:L(24),g,https://store.steampowered.com/app/1259420/Days_Gone/,Tagged at Steam PC release; also available on PS4/PS5.
+Detroit: Become Human,V:A*:I*mk/g:L(24),g,https://store.steampowered.com/app/1222140/Detroit_Become_Human/,Tagged at Steam PC release; also available on PS4.
+Heavy Rain,V:A*:Imk/g:L(27),g,https://store.steampowered.com/app/960910/Heavy_Rain/,Tagged at Steam PC release; originally released on PS3 in 2010.
+Beyond: Two Souls,V:A*:I*mk/g:L(24),g,https://store.steampowered.com/app/960990/Beyond_Two_Souls/,Tagged at Steam PC release; originally released on PS3 in 2013.
+Killzone 2,V:A*:I!g:L(16),g,https://en.wikipedia.org/wiki/Killzone_2,""
+Resistance: Fall of Man,V:A*:I!g:L(9),g,https://en.wikipedia.org/wiki/Resistance:_Fall_of_Man,""
+PaRappa the Rapper,V:A!:I!g:L(7),g,https://en.wikipedia.org/wiki/PaRappa_the_Rapper,Spoken rap audio is English-only in all regions; text/subtitles are localized across 7 languages.
+Ape Escape,V:A:I!g:L(6),g,https://en.wikipedia.org/wiki/Ape_Escape_(video_game),First PS1 title requiring a DualShock/Dual Analog controller.
+Patapon,V:A!:I!g:L(8),g,https://en.wikipedia.org/wiki/Patapon,""
+LocoRoco,V-:A-:I-g:L-(13),g,https://en.wikipedia.org/wiki/LocoRoco,""
+Stellar Blade,V*:A*:I!*g:L(19),g,https://www.playstation.com/en-us/games/stellar-blade/,""
+Rise of the Ronin,V*:A*:I!*g:L(18),g,https://www.playstation.com/en-us/games/rise-of-the-ronin/,""
+Death Stranding 2: On the Beach,V:A*:I*g:L(15),g,https://direct.playstation.com/en-us/buy-games/death-stranding-2-on-the-beach-ps5,""
+Horizon Call of the Mountain,V*:A*:I*gn:L(17),g,https://www.playstation.com/en-us/games/horizon-call-of-the-mountain/,Also supports optional PS VR2 eye-tracking gaze-based aim assist.
+Twisted Metal: Black,V:A:I!g:L(5),g,https://en.wikipedia.org/wiki/Twisted_Metal:_Black,""
+MediEvil,V:A:Ig:L(6),g,https://en.wikipedia.org/wiki/MediEvil_(1998_video_game),""
+Crash Bandicoot,V:A:I!g:L-en/ja,g,https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game),""
+Crash Bandicoot 2: Cortex Strikes Back,V:A:I!g:L(6),g,https://en.wikipedia.org/wiki/Crash_Bandicoot_2:_Cortex_Strikes_Back,""
+Crash Bandicoot: Warped,V:A:I!g:L(6),g,https://www.crashbandicoot.com,Tagged for canonical 1998 PlayStation 1 release.
+Crash Team Racing Nitro-Fueled,V:A*:I!*g:L(8),g,https://www.crashbandicoot.com,""
+Crash Bandicoot 4: It's About Time,V*:A*:I!*mk/g:L(11),g,https://store.steampowered.com/app/1378990/Crash_Bandicoot_4_Its_About_Time/,""
+Spyro the Dragon,V:A:Ig:L(6),g,https://en.wikipedia.org/wiki/Spyro_the_Dragon,Tagged for canonical 1998 PlayStation 1 release.
+Spyro 2: Ripto's Rage!,V:A:Ig:L(6),g,https://en.wikipedia.org/wiki/Spyro_2:_Ripto%27s_Rage!,Tagged for canonical 1999 PlayStation 1 release.
+Spyro: Year of the Dragon,V:A:Ig:L(5),g,https://en.wikipedia.org/wiki/Spyro:_Year_of_the_Dragon,Tagged for canonical 2000 PlayStation 1 release.
+Hogwarts Legacy,V*:A*:I*mk/g:L(13),g,https://store.steampowered.com/app/990080/Hogwarts_Legacy/,""
+Star Wars Jedi: Fallen Order,V*:A*:I!*mk/g:L(13),g,https://store.steampowered.com/app/1172380/STAR_WARS_Jedi_Fallen_Order/,""
+Star Wars Jedi: Survivor,V*:A*:I!*mk/g:L(13),g,https://store.steampowered.com/app/1774580/STAR_WARS_Jedi_Survivor/,""
+Star Wars Outlaws,V*:A*:I*mk/g:L(12),g,https://store.steampowered.com/app/2842040/Star_Wars_Outlaws/,""
+Star Wars: Squadrons,V*:A*:I!*mk/g/o:L(13),g,https://store.steampowered.com/app/1222730/STAR_WARS_Squadrons/,""
+Star Wars: Battlefront II (2005),V:A:I!*mk/g:L(5),g,https://store.steampowered.com/app/6060/STAR_WARS_Battlefront_II_Classic_2005/,Regional RU/PL builds exist outside the standard Steam store language matrix.
+Dead Space,V:A*:I*mk/g:L(5),g,https://store.steampowered.com/app/17470/Dead_Space_2008/,Tagged for canonical 2008 release.
+Dead Space 2,V:A*:I*mk/g:L(7),g,https://store.steampowered.com/app/47780/Dead_Space_2/,""
+Dead Space 3,V:A*:I!*mk/g:L(6),g,https://store.steampowered.com/app/1238060/Dead_Space_3/,Spanish appears twice on SteamDB (Spain and Latin America).
+Burnout Revenge,V!:A-:I!g/w:L-(9),g,https://en.wikipedia.org/wiki/Burnout_Revenge,"Legacy console release (PS2, Xbox, Xbox 360)."
+Need for Speed: Underground,V:A-:I!*mk/g/w:L(7),g,https://en.wikipedia.org/wiki/Need_for_Speed:_Underground,Legacy 2003 release; regional versions carry different language packs.
+Need for Speed: Underground 2,V:A-:I!*mk/g/w:L(10),g,https://en.wikipedia.org/wiki/Need_for_Speed:_Underground_2,""
+Need for Speed: Carbon,V:A-:I!*mk/g/w:L(8),g,https://en.wikipedia.org/wiki/Need_for_Speed:_Carbon,""
+Need for Speed: Hot Pursuit Remastered,V:A-:I!*mk/g:L(10),g,https://www.ea.com/games/need-for-speed/need-for-speed-hot-pursuit-remastered,Officially lacks native steering wheel support on PC/consoles.
+SSX 3,V:A-:I!g:L-(6),g,https://en.wikipedia.org/wiki/SSX_3,"Console-only release (PS2, Xbox, GameCube; backward compatible on Xbox)."
+Skate 3,V:A-:I!*g:L(6),g,https://www.ea.com/games/skate/skate-3,""
+Split Fiction,V*:A*:I!*mk/g:L(10),g,https://store.steampowered.com/app/2001120/Split_Fiction/,Chinese includes both Simplified and Traditional variants.
+A Way Out,V:A*:Imk/g:L(8),g,https://store.steampowered.com/app/1222700/A_Way_Out/,Strictly 2-player co-op (local or online via Friend's Pass).
+Unravel,V:A1*:Imk/g:L-(6),g,https://store.steampowered.com/app/1225560/Unravel/,""
+Unravel Two,V:A1*:Imk/g:L-(6),g,https://store.steampowered.com/app/1225570/Unravel_Two/,""
+Battlefield: Bad Company 2,V:A*:I!*mk:L(7),g,https://store.steampowered.com/app/24960/Battlefield_Bad_Company_2/,Delisted from Steam store.
+Battlefield 3,V*:A*:I!*mk/g:L(12),g,https://store.steampowered.com/app/1238820/Battlefield_3/,""
+Battlefield 4,V*:A*:I!*mk/g:L(13),g,https://store.steampowered.com/app/1238860/Battlefield_4/,""
+Battlefield 6,V!*:A!*:I!*mk/g:L(13),g,https://store.steampowered.com/app/2807960/Battlefield_6/,""
+Call of Duty 2,V!:A!*:I!*mk:L(5),g,https://store.steampowered.com/app/2630/Call_of_Duty_2/,""
+Call of Duty 4: Modern Warfare,V!:A!*:I!*mk:L(5),g,https://store.steampowered.com/app/7940/,""
+Call of Duty: Modern Warfare 2 (2009),V!:A!*:I!*mk/g:L(5),g,https://store.steampowered.com/app/10180/Call_of_Duty_Modern_Warfare_2_2009/,""
+Call of Duty: Modern Warfare 3 (2011),V!:A!*:I!*mk/g:L(8),g,https://store.steampowered.com/app/42680/,""
+Call of Duty: Black Ops,V!:A!*:I!*mk/g:L(8),g,https://store.steampowered.com/app/42700/,""
+Call of Duty: Black Ops II,V!:A!*:I!*mk/g:L(8),g,https://store.steampowered.com/app/202970/,""
+Call of Duty: Modern Warfare (2019),V!*:A!*:I!*mk/g:L(13),g,https://store.steampowered.com/app/2000950/,""
+Call of Duty: Modern Warfare III (2023),V!*:A!*:I!*mk/g:L(14),g,https://store.steampowered.com/app/2519060/,""
+Call of Duty: World at War,V!:A!*:I!*mk:L(5),g,https://store.steampowered.com/app/10090/Call_of_Duty_World_at_War/,""
+Call of Duty: Mobile,V!*:A!*:I!*t/g:L(10),g,https://www.callofduty.com/mobile,Controllers work in matches only; menus/lobbies require touch input.
+Clash of Clans,V:A1:It:L(21),g,https://supercell.com/en/games/clashofclans/,""
+Clash Royale,V:A1:I!t:L(21),g,https://supercell.com/en/games/clashroyale/,""
+Subway Surfers,V:A1:I!t:L-(14),g,https://subwaysurfers.com/,Regional store versions also support Simplified and Traditional Chinese.
+Temple Run,V:A1:I!tn:L-(13),g,https://imangistudios.com/,Apple Arcade release (Temple Run+) adds physical controller support.
+Angry Birds,V:A1:I-t:L-(14),g,https://www.rovio.com/,Tagged based on canonical mobile/classic release (Red's First Flight / Rovio Classics: Angry Birds).
+Plants vs. Zombies,V:A1:Im:Len,g,https://store.steampowered.com/app/3590/Plants_vs_Zombies_GOTY_Edition/,Tagged for the canonical PC Steam GOTY Edition.
+Plants vs. Zombies: Garden Warfare 2,V:A:I!*mk/g:L(8),g,https://store.steampowered.com/app/1922560/Plants_vs_Zombies_Garden_Warfare_2_Deluxe_Edition/,""
+Peggle Deluxe,V!:A1:I-m/k:L-en,g,https://store.steampowered.com/app/3480/Peggle_Deluxe/,""
+Bejeweled 3,V:A1:Im:L-(5),g,https://store.steampowered.com/app/78000/Bejeweled_3/,""
+Zuma Deluxe,V!:A1:I!m:L-(5),g,https://store.steampowered.com/app/3330/Zuma_Deluxe/,""
+World of Tanks,V*:A*:I*mk:L(20),g,https://worldoftanks.com/,""
+World of Warships,V*:A*:I*mk:L(18),g,https://store.steampowered.com/app/552990/World_of_Warships/,""
+War Thunder,V!:A*:I!*mk/g/o:L(18),g,https://warthunder.com/,""
+EVE Online,V!*:A*:I*mk:L!(8),g,https://www.eveonline.com/,""
+Albion Online,V*:A*:I*mk/g:L(14),g,https://albiononline.com/,"Steam lists 17 entries including regional variants for Spanish (Spain/LatAm), Portuguese (Brazil/Portugal), and Chinese (Simplified/Traditional). Cross-platform mobile versions also support touch (t)."
+Guild Wars,V*:A*:I*mk/g:L(10),g,https://www.guildwars.com/,Text and audio languages can be mixed independently.
+The Lord of the Rings Online,V*:A*:I*mk/g:Len/de/fr,g,https://www.lotro.com/,""
+Star Trek Online,V*:A*:I*mk/g:Len/de,g,https://www.playstartrekonline.com/,""
+DC Universe Online,V:A*:I*mk/g:Len,g,https://www.dcuniverseonline.com/,""
+Neverwinter,V:A*:I*mk:L(5),g,https://www.playneverwinter.com/,Console versions (PlayStation/Xbox) include native controller support (g); PC version requires Steam Input or third-party mappers for controllers.
+Tibia,V:A1:I*mk:Len,g,https://www.tibia.com/,""
+Ragnarok Online,V:A1:Imk:Len,g,https://renewal.playragnarok.com/,"Separate regional publishers operate localized servers in Korean, Japanese, Chinese, Portuguese, etc."
+Habbo,V:A1:I-mk:L(9),g,https://www.habbo.com/,Mobile apps also support touch (t).
+Wizard101,V:A*:I-mk/g:L(4),g,https://www.wizard101.com/,"EU servers previously also supported Polish, Italian, and Greek, though new content localization for those three was discontinued around the Lemuria update."
+Mabinogi,V:A*:I*mk/g:Len,g,https://mabinogi.nexon.net/,"Separate regional versions exist in Korean, Japanese, and Traditional Chinese."
+Dungeon Fighter Online,V!:A*:I!*mk/g:Len,g,https://www.dfoneople.com/,"Separate regional publishers operate Korean, Simplified Chinese, and Japanese versions."
+Throne and Liberty,V*:A*:I*mk/g:L(8),g,https://www.playthroneandliberty.com/,"Steam lists Spanish (Spain) and Spanish (LatAm) separately (9 store entries, 8 unique languages)."
+New World: Aeternum,V*:A*:I*mk/g:L(7),g,https://www.newworld.com/,"Steam lists Spanish (Spain) and Spanish (LatAm) separately (8 store entries, 7 unique languages)."
+Path of Exile 2,V!:A*:I!*mk/g:L(10),g,https://pathofexile2.com/,""
+The Sims,V:A1*:I-mk:L(19),g,https://www.ea.com/games/the-sims,In-game character speech is Simlish across all regions; text/UI is localized.
+Counter-Strike: Global Offensive,V*:A!*:I!*mk/g:L(29),g,https://store.steampowered.com/app/730/,CS:GO (App ID 730) was succeeded by Counter-Strike 2 on Steam.
+Halo 5: Guardians,V:A*:I!*g:L(19),g,https://www.xbox.com/games/store/halo-5-guardians/br0d4cc8kd89,Xbox One console release (Halo 5: Forge is a separate Windows PC map-editor/custom-games companion).
+Halo Wars 2,V:A*:I*mk/g:L(14),g,https://www.xbox.com/games/store/halo-wars-2/BVQW3TBXWZWT,Xbox Play Anywhere title (Xbox One and Windows PC).
+Gears of War,V:A:I!g:L(10),g,https://www.xbox.com/games/store/gears-of-war/brxx77hpv53h,Original 2006 Xbox 360 release (backward compatible on Xbox One/Series). A separate 2007 PC port (mk/g) and 2015 Ultimate Edition also exist.
+Gears of War 2,V*:A:I!*g:L(11),g,https://www.xbox.com/games/store/gears-of-war-2/bwd2t51kvwqp,Portuguese and additional regional locale packs may exist depending on region.
+Gears of War 3,V*:A:I!*g:L(14),g,https://www.xbox.com/games/store/gears-of-war-3/bv5qzqv3kdzf,"Xbox.com indicates up to 14 regional languages, but only de, en, es, fr were directly visible in search snippets."
+Forza Horizon,V:A:I!*g/w:L(10),g,https://forza.net/games/forza-horizon,2012 Xbox 360 release; language defaults to console system settings.
+Forza Horizon 2,V:A:I!*g/w:L(10),g,https://forza.net/games/forza-horizon-2,2014 Xbox One/360 release; language follows console system settings.
+Fable II,V:A*:Ig:L(13),g,https://www.xbox.com/en-US/games/store/fable-ii/C2WKJJ9F0K20,Regional Xbox 360 physical/digital releases were often single-language locked.
+Command & Conquer: Red Alert,V:A:I!mk:L(4),g,https://en.wikipedia.org/wiki/Command_%26_Conquer:_Red_Alert,Original 1996 DOS/Windows release (distinct from the 2020 Remastered Collection).
+Warcraft II: Tides of Darkness,V:A:I!mk:L(7),g,https://en.wikipedia.org/wiki/Warcraft_II:_Tides_of_Darkness,""
+SimCity 2000,V:A-:I-mk:L(6),g,https://www.gog.com/en/game/simcity_2000_special_edition,Lowest verified estimate of 4 languages across GOG/original retail releases.
+SimCity 3000,V:A-:I-mk:L(6),g,https://www.gog.com/en/game/simcity_3000,Lowest verified estimate of 7 languages from GOG SimCity 3000 Unlimited.
+Black & White,V:A*:Imk:L(9),g,https://en.wikipedia.org/wiki/Black_%26_White_(video_game),Out-of-print 2001 PC release; no official Steam or GOG storefront.
+Black & White 2,V:A*:Imk:L(14),g,https://en.wikipedia.org/wiki/Black_%26_White_2,Out-of-print 2005 PC release; no official Steam or GOG storefront.
+Final Fantasy Tactics: The War of the Lions,V:A1*:I-g/t:L!en/ja,g,https://en.wikipedia.org/wiki/Final_Fantasy_Tactics:_The_War_of_the_Lions,""
+Yakuza 3 Remastered,V:A*:I!mk/g:L(4),g,https://store.steampowered.com/app/1088710/Yakuza_3_Remastered/,""
+Yakuza 4 Remastered,V:A*:I!mk/g:L(4),g,https://store.steampowered.com/app/1105500/Yakuza_4_Remastered/,""
+Super Mario RPG,V:A*:I*g:L(9),g,https://www.nintendo.com/us/store/products/super-mario-rpg-switch/,2023 Switch remake adds Breezy difficulty mode and 9 languages.
+Punch-Out!! (Wii),V:A-:I!*g/gn/gnb:L-(6),g,https://en.wikipedia.org/wiki/Punch-Out!!_(2009_video_game),"Supports sideways Wii Remote (button-only), Wii Remote + Nunchuk motion controls, and optional Wii Balance Board for dodging."
+Uncharted: Drake's Fortune,V:A*:I!g:L(14),g,https://www.playstation.com/en-us/games/uncharted-drakes-fortune/,Original 2007 PS3 release; PS4 The Nathan Drake Collection later added Polish and other localizations.
+Uncharted 2: Among Thieves,V:A*:I!g:L(14),g,https://www.playstation.com/en-us/games/uncharted-2-among-thieves/,Original 2009 PS3 release.
+Uncharted: The Lost Legacy,V*:A*:I!*g:L(9),g,https://www.playstation.com/en-us/games/uncharted-the-lost-legacy/,Standalone PS4 release; later bundled in Uncharted: Legacy of Thieves Collection on PS5 and PC.
+God of War III Remastered,V:A*:I!g:L(9),g,https://www.playstation.com/en-us/games/god-of-war-iii-remastered/,PS4 remaster of 2010 PS3 release; Japanese/Asian PS4 SKU languages not separately verified.
+Sly 3: Honor Among Thieves,V:A:I!g:L(12),g,https://en.wikipedia.org/wiki/Sly_3:_Honor_Among_Thieves,""
+LittleBigPlanet 2,V:A:Ig:L(12),g,https://en.wikipedia.org/wiki/LittleBigPlanet_2,""
+Dreams,V*:A*:I*g/gn:L(9),g,https://www.playstation.com/en-us/games/dreams/,PS4 title with optional PS VR support and user-generated content.
+Gran Turismo Sport,V:A:I!*g/gn/w:L(15),g,https://www.gran-turismo.com/us/products/gtsport/,2017 PS4 release (online services shut down Jan 2024).
+Gravity Rush Remastered,V:A*:Ig/gn:L(10),g,https://www.playstation.com/en-us/games/gravity-rush-remastered/,2015 PS4 remaster of the PS Vita title.
+Gravity Rush 2,V:A*:I*g/gn:L(9),g,https://www.playstation.com/en-us/games/gravity-rush-2/,2017 PS4 release.
+Wipeout Omega Collection,V!:A:I!*g:L(14),g,https://www.playstation.com/en-us/games/wipeout-omega-collection/,""
+Titanfall,V:A*:I!*mk/g:L(10),g,https://www.ea.com/games/titanfall,Original 2014 PC release.
+Call of Duty,V!:A!:I!*mk:L(6),g,https://store.steampowered.com/app/2620/Call_of_Duty/,Original 2003 PC release; regional retail editions had separate locked language builds.
+Call of Duty: Black Ops 6,V!*:A!*:I!*mk/g:L(15),g,https://store.steampowered.com/app/4384550/Call_of_Duty_Black_Ops_6/,""
+Call of Duty: Modern Warfare II (2022),V!*:A!*:I!*mk/g:L(14),g,https://store.steampowered.com/app/1938090/,""
+Candy Crush Saga,V:A1:I-t/m:L-(21),g,https://www.king.com/game/candycrush,""
+Brawl Stars,V:A1:I!t:L(21),g,https://supercell.com/en/games/brawlstars/,""
+Last Epoch,V:A*:I!*mk/g:L(10),g,https://lastepoch.com/,""
+Grim Dawn,V*:A*:I!*mk/g:L(13),g,https://www.grimdawn.com/,Polish and Vietnamese are supported via Crate Entertainment's community localization system and listed on the Steam store page.
+Torchlight,V:A*:I!*mk:Len,g,https://store.steampowered.com/app/41500/Torchlight/,Runic Games' standalone website is defunct; Steam store page is the canonical reference.
+Torchlight II,V*:A*:I!*mk/g:L(7),g,https://store.steampowered.com/app/200710/Torchlight_II/,Runic Games' standalone website is defunct; Steam store page is the canonical reference.
+Titan Quest Anniversary Edition,V:A*:I!*mk/g:L(12),g,https://store.steampowered.com/app/475150/Titan_Quest_Anniversary_Edition/,""
+Minecraft Dungeons,V*:A*:I!*mk/g:L(15),g,https://www.minecraft.net/en-us/about-dungeons,""
+Minecraft Legends,V:A*:I!*mk/g:L(26),g,https://www.minecraft.net/en-us/about-legends,""
+Starbound,V:A-*:I*mk:Len,g,https://playstarbound.com/,""
+ARK: Survival Evolved,V:A*:I!*mk/g:L(21),g,https://playark.com/,""
+SCUM,V:A*:I!*mk:L(10),g,https://scumgame.com/,""
+Mount & Blade: Warband,V:A*:I!*mk:L(9),g,https://www.taleworlds.com/en/Games/Warband,Turkish is also available in the game launcher.
+Chivalry 2,V:A*:I!*mk/g:L(12),g,https://chivalry2.com/,""
+Mordhau,V:A*:I!*mk:L(10),g,https://mordhau.com/,""
+For Honor,V*:A*:I!*mk/g/c:L(15),g,https://www.ubisoft.com/en-us/game/for-honor,""
+Surviving Mars,V*:A-*:I-*mk/g:L(9),g,https://www.paradoxinteractive.com/games/surviving-mars,""
+Tropico 4,V:A-*:I-mk:L(6),g,https://store.steampowered.com/app/57690/Tropico_4/,Polish is also cited in some retail/publisher listings.
+Tropico 5,V:A-*:Imk/g:L(8),g,https://store.steampowered.com/app/245620/Tropico_5/,""
+Anno 1404,V:A-*:Imk:L(8),g,https://store.steampowered.com/app/1281630/Anno_1404__History_Edition/,"Tagged using Anno 1404: History Edition, which adds 4K/borderless support, camera comfort, and mono sound."
+Anno 2070,V:A-*:Imk:L(8),g,https://store.steampowered.com/app/48240/Anno_2070/,""
+Anno 2205,V:A-*:Imk:L(6),g,https://store.steampowered.com/app/375910/Anno_2205/,""
+Anno 117: Pax Romana,V*:A-*:I*mk/g:L(12),g,https://store.steampowered.com/app/3274580/Anno_117_Pax_Romana/,""
+Pharaoh: A New Era,V*:A-*:I*mk:L(5),g,https://store.steampowered.com/app/1351080/Pharaoh_A_New_Era/,"Modern remake of Pharaoh (1999) adding UI scaling, full subtitles, and auto-pause options."
+Stronghold Crusader HD,V:A-*:Imk:L(9),g,https://store.steampowered.com/app/40970/Stronghold_Crusader_HD/,""
+The Settlers II,V:A-:Imk:L(4),g,https://www.gog.com/game/the_settlers_2_gold_edition,Ubisoft's History Edition also adds modern display/camera comfort and basic input remapping.
+The Settlers III,V:A-:Imk:L(7),g,https://www.gog.com/game/settlers_3_ultimate_collection,Ubisoft's History Edition also adds camera comfort and mono sound options.
+Jurassic World Evolution,V*:A-*:Imk/g:L(12),g,https://store.steampowered.com/app/648350/Jurassic_World_Evolution/,""
+Jurassic World Evolution 2,V*:A-*:I*mk/g:L(13),g,https://store.steampowered.com/app/1244460/Jurassic_World_Evolution_2/,""
+Two Point Museum,V*:A-*:Imk/g:L(16),g,https://store.steampowered.com/app/2185060/Two_Point_Museum/,""
+Evil Genius,V:A*:Imk:L(4),g,https://store.steampowered.com/app/3720/,""
+Evil Genius 2: World Domination,V:A*:I*mk/g:L(9),g,https://store.steampowered.com/app/700600/,""
+Little Nightmares III,V*:A*:I*mk/g:L*(16),g,https://store.steampowered.com/app/1392860/,""
+Reanimal,V:A*:I*mk/g:L(14),g,https://store.steampowered.com/app/2129530/,""
+"Braid, Anniversary Edition",V:A*:Imk/g:L(29),g,https://store.steampowered.com/app/499180/,Includes 15+ hours of developer commentary and toggle between original 2009 pixel art and repainted HD visuals.
+Myst,V:A*:I*mk/g:L(11),g,https://store.steampowered.com/app/1255560/,"Tagged using the 2021 remake, which added accessibility support including subtitles/captions, camera comfort options, and an in-game photo album."
+Riven,V:A*:Imk/g:L(11),g,https://store.steampowered.com/app/1712350/,"Tagged using the 2024 remake, which added accessibility support including dialogue subtitles/closed captions and VR comfort options."
+Obduction,V*:A*:I*mk/g:L(10),g,https://store.steampowered.com/app/306760/,""
+The Room,V:A-:I-m:L(6),g,https://store.steampowered.com/app/288160/,""
+The Room Two,V:A-:I-m:L(6),g,https://store.steampowered.com/app/425580/,""
+The Room Three,V:A-:I-m:L(8),g,https://store.steampowered.com/app/456750/,""
+The Room 4: Old Sins,V:A-:I-m:L(8),g,https://store.steampowered.com/app/1361320/,""
+Monument Valley,V:A1*:I-mk/g:L(30),g,https://store.steampowered.com/app/1927720/,Tagged using Monument Valley: Panoramic Edition on Steam.
+Monument Valley 2,V:A1:I-mk/g:L(14),g,https://store.steampowered.com/app/1927740/,Tagged using Monument Valley 2: Panoramic Edition on Steam.
+Monument Valley 3,V*:A1:I-*mk/g:L(21),g,https://store.steampowered.com/app/3132930/,""
+Gorogoa,V:A1:I-m:L0,g,https://store.steampowered.com/app/557600/,""
+Florence,V:A1:I-m/g:L-(22),g,https://store.steampowered.com/app/1102130/Florence/,Also available on mobile with touch controls; Steam release tagged.
+Sayonara Wild Hearts,V!:A!*:I!*k/g:L-(17),g,https://store.steampowered.com/app/1122720/Sayonara_Wild_Hearts/,""
+Neva,V*:A-*:I*mk/g:L-(14),g,https://store.steampowered.com/app/2420660/Neva/,""
+The Pathless,V:A:I!mk/g:L(14),g,https://store.steampowered.com/app/1492680/The_Pathless/,""
+Sky: Children of the Light,V:A-:I-mk/g:L-(16),g,https://store.steampowered.com/app/2325290/Sky_Children_of_the_Light/,Also available on mobile with touch controls; Steam release tagged.
+Hollow Knight: Silksong,V!:A:I!k/g:L(11),g,https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/,""
+Crow Country,V*:A*:I*mk/g:L(10),g,https://store.steampowered.com/app/1996010/Crow_Country/,""
+Outlast 2,V!:A!*:I!mk/g:L(10),g,https://store.steampowered.com/app/414700/Outlast_2/,""
+The Outlast Trials,V!:A!*:I!mk/g:L(14),g,https://store.steampowered.com/app/1304930/The_Outlast_Trials/,""
+R.E.P.O.,V*:A!:I!*mk/g:L(21),g,https://store.steampowered.com/app/3241660/REPO/,""
+Buckshot Roulette,V*:A-*:I-*mk/g:L-(18),g,https://store.steampowered.com/app/2835570/Buckshot_Roulette/,""
+Mouthwashing,V!:A*:Imk:L(17),g,https://store.steampowered.com/app/2475490/Mouthwashing/,""
+MiSide,V:A*:Imk:L(31),g,https://store.steampowered.com/app/2527500/MiSide/,""
+Doki Doki Literature Club Plus!,V:A1*:I-mk/g:L!*(12),g,https://store.steampowered.com/app/1388880/Doki_Doki_Literature_Club_Plus/,""
+Slay the Princess,V1*:A*:I-*mk/g:L!*(13),g,https://store.steampowered.com/app/1989270/Slay_the_Princess/,""
+Class of '09,V:A1:I-mk:Len,g,https://store.steampowered.com/app/1443200/Class_of_09/,""
+Coffee Talk Episode 2: Hibiscus & Butterfly,V:A1:I-mk/g:L(12),g,https://store.steampowered.com/app/1663220/Coffee_Talk_Episode_2__Hibiscus__Butterfly/,Steam Deck Verified with touch support on handheld.
+Citizen Sleeper 2: Starward Vector,V:A1*:I-mk/g:L(4),g,https://store.steampowered.com/app/2442460/Citizen_Sleeper_2_Starward_Vector/,""
+Suzerain,V:A1:I-mk/g:L!en,g,https://store.steampowered.com/app/1207650/Suzerain/,Community screen-reader mod (Suzerain Access) exists separately on PC.
+Norco,V*:A1:I-mk/g:L*(7),g,https://store.steampowered.com/app/1221250/NORCO/,""
+Pillars of Eternity II: Deadfire,V*:A*:I*mk/g:L(9),g,https://store.steampowered.com/app/560130/Pillars_of_Eternity_II_Deadfire/,""
+Tyranny,V*:A*:I*mk:L(6),g,https://store.steampowered.com/app/362960/Tyranny/,""
+"Warhammer 40,000: Rogue Trader",V*:A*:I*mk/g:L(8),g,https://store.steampowered.com/app/2186680/Warhammer_40000_Rogue_Trader/,""
+Solasta: Crown of the Magister,V:A*:I*mk/g:L(6),g,https://store.steampowered.com/app/1096530/Solasta_Crown_of_the_Magister/,""
+Shadowrun Returns,V:A1:Imk:L(6),g,https://store.steampowered.com/app/234650/Shadowrun_Returns/,""
+Shadowrun: Dragonfall - Director's Cut,V:A1:Imk:Len,g,https://store.steampowered.com/app/300550/Shadowrun_Dragonfall__Directors_Cut/,""
+Shadowrun: Hong Kong - Extended Edition,V:A1:I*mk:Len,g,https://store.steampowered.com/app/346940/Shadowrun_Hong_Kong__Extended_Edition/,Community VaultVox TTS mod exists separately on PC.
+Wasteland 2: Director's Cut,V:A*:Imk/g:L(9),g,https://store.steampowered.com/app/240760/Wasteland_2_Directors_Cut/,""
+UnderRail,V:A1:Imk:Len,g,https://store.steampowered.com/app/250520/UnderRail/,Community VaultVox TTS mod exists separately on PC.
+ATOM RPG,V*:A*:I*mk/g:L(13),g,https://store.steampowered.com/app/552620/ATOM_RPG_Postapocalyptic_indie_game/,""
+Expeditions: Rome,V:A*:I*mk/g:L(8),g,https://store.steampowered.com/app/987840/Expeditions_Rome/,""
+Battle Brothers,V:A-:I*mk:Len,g,https://store.steampowered.com/app/365360/Battle_Brothers/,Tagged for primary PC/Steam release; console ports (Switch/PS4/Xbox) add controller support.
+Wartales,V:A-*:I*mk/g:L(9),g,https://store.steampowered.com/app/1527950/Wartales/,""
+Jagged Alliance 3,V:A*:I*mk/g:L(8),g,https://store.steampowered.com/app/1084160/Jagged_Alliance_3/,""
+Phoenix Point,V:A*:I*mk/g:L(8),g,https://store.steampowered.com/app/839770/Phoenix_Point/,""
+Xenonauts,V:A-:I*mk:Len,g,https://store.steampowered.com/app/223830/Xenonauts/,""
+Xenonauts 2,V:A-:I*mk:L(11),g,https://store.steampowered.com/app/538030/Xenonauts_2/,""
+Mario + Rabbids Kingdom Battle,V:A-*:I*g/t:L(11),g,https://www.ubisoft.com/en-us/game/mario-rabbids/kingdom-battle,""
+Mario + Rabbids Sparks of Hope,V:A*:I*g:L(12),g,https://www.ubisoft.com/en-us/game/mario-rabbids/sparks-of-hope,""
+Marvel's Midnight Suns,V:A*:I*mk/g:L(12),g,https://store.steampowered.com/app/368260/Marvels_Midnight_Suns/,""
+Monster Train 2,V*:A1*:I-*mk/g:L(10),g,https://store.steampowered.com/app/2742830/Monster_Train_2/,Also supports mouse-only and keyboard-only play.
+Across the Obelisk,V:A1*:I-mk/g:L(8),g,https://store.steampowered.com/app/1385380/Across_the_Obelisk/,""
+Library Of Ruina,V:A*:Imk/g:L(5),g,https://store.steampowered.com/app/1256670/Library_Of_Ruina/,""
+Limbus Company,V:A*:Imk/t:Len/ko/ja,g,https://limbuscompany.global/,""
+Lobotomy Corporation,V:A-:I!mk:L(4),g,https://store.steampowered.com/app/568220/Lobotomy_Corporation__Monster_Management_Simulation/,"Community mods exist for optimization and UI tweaks, but native accessibility options are absent."
+Reverse: 1999,V:A*:I-mk/t:L(5),g,https://re1999.bluepoch.com/,"Available on iOS, Android, HarmonyOS, standalone PC client, and Steam."
+Honkai Impact 3rd,V:A*:I!*mk/g/t:L(10),g,https://honkaiimpact3.hoyoverse.com/,Steam version has a narrower language subset than the official HoYoverse PC/mobile clients; merged across official releases.
+Wuthering Waves,V:A*:I!*mk/g/t:L(10),g,https://wutheringwaves.kurogames.com/,Official site/launcher also notes Indonesian text support.
+Arknights,V:A-*:Im/t:L(5),g,https://www.arknights.global/,Auto-Deploy reduces repetitive input for farming stages.
+Azur Lane,V:A-*:I*t:L(5),g,https://azurlane.yo-star.com/,Auto-Battle option eases repetitive or fast-paced manual input.
+Blue Archive,V:A-*:I*mk/t:L(6),g,https://bluearchive.nexon.com/,Global PC client available via Steam; Japanese version has a standalone PC client.
+Fate/Grand Order,V:A-*:I-t:L(5),g,https://fate-go.us/,Mobile-only official release (iOS and Android).
+Goddess of Victory: Nikke,V:A*:I*mk/t:L(7),g,https://nikke-en.com/,"Cross-progression between iOS, Android, and official Windows PC launcher."
+Granblue Fantasy,V:A-*:I-mk/t:Len/ja,g,https://game.granbluefantasy.jp/,HTML5 browser game accessible globally in English and Japanese.
+Granblue Fantasy: Relink,V:A*:I!*mk/g:L(10),g,https://store.steampowered.com/app/881020/Granblue_Fantasy_Relink/,Full Assist Mode significantly lowers physical execution barriers.
+Granblue Fantasy Versus: Rising,V:A*:I!*mk/g:L(8),g,https://store.steampowered.com/app/2157560/Granblue_Fantasy_Versus_Rising/,One-button special inputs reduce motion-input barriers.
+Dragon Ball Z: Kakarot,V:A*:I!*mk/g:L(15),g,https://store.steampowered.com/app/851850/DRAGON_BALL_Z_KAKAROT/,"Community mod KakarotAccess adds screen-reader support, but not built-in."
+Dragon Ball: Sparking! ZERO,V:A*:I!*mk/g:L(16),g,https://store.steampowered.com/app/1790600/DRAGON_BALL_Sparking_ZERO/,"Community mod SparkingZeroAccess adds screen-reader support, but not built-in."
+Dragon Ball Xenoverse 2,V:A*:I!*mk/g:L(13),g,https://store.steampowered.com/app/454650/DRAGON_BALL_XENOVERSE_2/,""
+Naruto Shippuden: Ultimate Ninja Storm 4,V:A*:I!*mk/g:L(13),g,https://store.steampowered.com/app/349040/NARUTO_SHIPPUDEN_Ultimate_Ninja_STORM_4/,""
+One Piece: Pirate Warriors 4,V:A*:I!mk/g:L(11),g,https://store.steampowered.com/app/1089090/,""
+JoJo's Bizarre Adventure: All-Star Battle R,V:A*:I!*k/g:L(9),g,https://store.steampowered.com/app/1372110/,""
+Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles,V:A*:I!*mk/g:L(9),g,https://store.steampowered.com/app/1490890/Demon_Slayer_Kimetsu_no_Yaiba_The_Hinokami_Chronicles/,""
+Yu-Gi-Oh! Master Duel,V:A1*:I-mk/g/t:L!(10),g,https://www.konami.com/yugioh/masterduel/,""
+Yu-Gi-Oh! Duel Links,V:A1*:I-m/t:L!(10),g,https://store.steampowered.com/app/601510/,""
+Shadowverse,V:A1*:I-m/t:L!(9),g,https://store.steampowered.com/app/453480/,"Original Shadowverse CCG (2016, Steam App ID 453480); retired from Steam ahead of successor Shadowverse: Worlds Beyond (which supports 5 languages)."
+Legends of Runeterra,V*:A1*:I-m/t:L!(8),g,https://playruneterra.com/,""
+Gwent: The Witcher Card Game,V:A1*:I-m/g/t:L!(11),g,https://store.steampowered.com/app/1284410/GWENT_The_Witcher_Card_Game/,""
+Pokémon Trading Card Game Live,V:A1:I-m/t:L!(6),g,https://tcg.pokemon.com/en-us/live/,""
+Magic: The Gathering Online,V:A1:I-mk:L!en,g,https://www.mtgo.com/,""
+Tabletop Simulator,V*:A1*:I*mk/g:L(29),g,https://www.tabletopsimulator.com/,Mod accessibility and mod text localization vary per Steam Workshop mod.
+Catan Universe,V:A1*:I-m/t:L(5),g,https://catanuniverse.com/,""
+Ticket to Ride,V*:A1*:I-m/t:L(6),g,https://store.steampowered.com/app/2477010/,Tagged for the current Marmalade Game Studio digital edition on Steam (App ID 2477010).
+Carcassonne,V:A1*:I-m/t:L(5),g,https://store.steampowered.com/app/598810/Carcassonne__Tiles__Tactics/,Tagged for the digital edition Carcassonne - Tiles & Tactics on Steam.
+Root,V:A1*:I-m/g/t:L!(10),g,https://store.steampowered.com/app/965580/Root/,Tagged for the digital edition by Dire Wolf Digital on Steam.
+Gloomhaven,V:A1*:I*mk/g:L(5),g,https://store.steampowered.com/app/780290/Gloomhaven/,Official digital adaptation on Steam.
+Spirit Island,V:A1:Imk/t:Len,g,https://store.steampowered.com/app/1236720/Spirit_Island/,Official digital adaptation by Handelabra Games on Steam.
+Terraforming Mars,V:A1:Imk/t:L(6),g,https://store.steampowered.com/app/800270/Terraforming_Mars/,Official digital adaptation by Artefacts Studio / Twin Sails Interactive on Steam.
+Wingspan,V:A1*:I-*m/mk/g:L(13),g,https://store.steampowered.com/app/1054490/Wingspan/,Official digital adaptation by Monster Couch on Steam; 13 Steam language entries (12 unique ISO 639-1 codes).
+Dune: Imperium,V:A1:Imk/t:L(27),g,https://store.steampowered.com/app/1689500/Dune_Imperium/,Official digital adaptation by Dire Wolf Digital on Steam; 27 Steam language entries (25 unique ISO 639-1 codes).
+Ark Nova,V:A1:Imk/g:L(10),g,https://store.steampowered.com/app/2438990/Ark_Nova/,Official digital adaptation by Dire Wolf Digital on Steam; 10 Steam language entries (8 unique ISO 639-1 codes).
+Splendor,V:A1:I-mk/t:Len/fr/de,g,https://store.steampowered.com/app/376680/Splendor/,Official digital adaptation by Days of Wonder on Steam.
+7 Wonders,V:A1:I-t:L(7),g,https://www.rprod.com,No standalone Steam PC release; official standalone digital app is on iOS/Android by Repos Production (also officially available on Board Game Arena).
+Dominion,V:A1:I-mk/t:L(4),g,https://store.steampowered.com/app/1131620/Dominion/,Official digital adaptation by Temple Gates Games on Steam.
+5D Chess With Multiverse Time Travel,V!:A1:I-m/mk:L-en,g,https://store.steampowered.com/app/1349230/5D_Chess_With_Multiverse_Time_Travel/,Official Steam release.
+Windows 7,V*:A1*:I*mk/t/p/v/s:L(35),s,https://www.microsoft.com/en-us/windows/,End-of-Life operating system (January 2020); 35 full MUI parent languages.
+Debian,V*:A1*:I*k/mk/t/p/g/s:L(78),s,https://www.debian.org/,78 languages verified via official Debian Installer documentation.
+Hyprland,V:A0:I*mk:Len,s,https://hypr.land/,""
+Opera,V*:A0:I*mk:L(42),s,https://www.opera.com/,""
+Opera GX,V*:A0:I*mk:L(42),s,https://www.opera.com/gx,""
+Arc,V*:A0:I*mk:Len,s,https://arc.net/,Arc reached maintenance/end-of-life status as The Browser Company shifted focus.
+Floorp,V1*:A1:I*mk:L(23),s,https://floorp.app/,""
+Skype,V1*:A*:I*mk/t:L(108),s,https://www.skype.com/,Discontinued by Microsoft in May 2025; tagged based on canonical release.
+Element,V1*:A1:I*mk/t:L(25),s,https://element.io/,Main client supports 25 languages; Element Android tracks 83 languages on Weblate.
+Apple Mail,V1*:A1*:I*mk/t:L(47),s,https://support.apple.com/mail,""
+Spark Mail,V1*:A1:Imk/t:L(10),s,https://sparkmailapp.com/,Also includes optional AI email translation.
+eM Client,V1*:A1:I*mk/t:L(25),s,https://www.emclient.com/,26 localized builds including both Portuguese and Brazilian Portuguese.
+Mimestream,V1*:A1:I*mk:L(10),s,https://mimestream.com/,""
+Superhuman,V:A1:Imk/t:Len,s,https://superhuman.com/,UI is English only; autocorrect supports 11 locales and AI translation supports 20+ languages.
+Beeper,V1*:A1*:I*mk/t:L(6),s,https://www.beeper.com/,""
+Viber,V1*:A:I*mk/t:L(44),s,https://www.viber.com/,""
+LINE,V*:A-:I-t/mk:L(17),v,https://line.me/,""
+WeChat,V*:A-:I-t/mk:L(17),v,https://www.wechat.com/,""
+KakaoTalk,V*:A-:I-t/mk:L(18),v,https://www.kakaocorp.com/page/service/service/KakaoTalk,"Wikipedia's 18-language count includes regional variants for English, Spanish, Portuguese, and Chinese (14 unique base languages)."
+Snapchat,V*:A*:I-tc:L(37),v,https://www.snapchat.com/,""
+Facebook Messenger,V*:A-*:I-t/mk:L(111),v,https://www.messenger.com/,""
+Bear,V1*:A0:I-mk/t:L(11),s,https://bear.app/,""
+Craft,V*:A0:I-mk/t:L(9),s,https://www.craft.do/,Official docs list 10 regional options including Simplified and Traditional Chinese (9 unique ISO 639-1 languages).
+Ulysses,V1*:A0:I-mk/t:L(12),s,https://ulysses.app/,""
+Scrivener,V:A0:I-mk/t:L(10),s,https://www.literatureandlatte.com/scrivener/overview,""
+Capacities,V*:A0:I-*mk/t:L(4),s,https://capacities.io/,"4 main supported UI languages (en, de, fr, es) plus 4 experimental community translations (nl, pt, hu, it)."
+Roam Research,V*:A0:I-mk/t:Len,s,https://roamresearch.com/,Networked thought outliner; UI is English-only while supporting multilingual user notes.
+Workflowy,V*:A0:I-mk/t:Len,s,https://workflowy.com/,"Minimalist outliner for web, desktop, and mobile; supports Unicode content."
+Dynalist,V*:A0:I-*mk/t:Len,s,https://dynalist.io/,"Outliner with built-in RTL script support for Arabic, Hebrew, Persian, Urdu, and Sindhi content."
+Tana,V:A0:I-*mk/t:Len,s,https://tana.inc/,Core UI is English; AI transcription supports 60+ languages (91 for mobile voice memos).
+Apple Notes,V1*:A0:I-*mk/t/p:L(43),s,https://www.apple.com/ios/app-store/,"Built-in Apple app for iOS, iPadOS, and macOS; no standalone marketing page, linked to Apple ecosystem/accessibility docs."
+Apple Reminders,V1*:A0:I-*mk/t:L(43),s,https://www.apple.com/accessibility/,"Built-in Apple app for iOS, iPadOS, macOS, and watchOS."
+Things 3,V1*:A0:I-*mk/t:L(8),s,https://culturedcode.com/things/,"Native Apple app for Mac, iPhone, iPad, Apple Watch, and Apple Vision Pro; 9 localizations including Traditional and Simplified Chinese."
+OmniFocus,V1*:A0:I-*mk/t:L(13),s,https://www.omnigroup.com/omnifocus/,"Native Apple task manager for macOS, iOS, iPadOS, and Apple Vision Pro."
+Microsoft To Do,V1*:A0:I-mk/t:L(82),s,https://to-do.office.com/,"82 languages per Microsoft Support includes regional variants (e.g., en-US/en-GB, fr/fr-CA, pt-BR/pt-PT, zh-CN/zh-TW)."
+Google Keep,V1*:A0:I-mk/t/v:L(74),s,https://keep.google.com/,""
+Basecamp,V1*:A0:I-mk/t:Len,s,https://basecamp.com/,""
+Smartsheet,V*:A0:Imk/t:L(8),s,https://www.smartsheet.com/,""
+Wrike,V:A0:Imk/t:L(11),s,https://www.wrike.com/,11 official languages includes both Simplified and Traditional Chinese.
+Fantastical,V1*:A0:I-mk/t:L(7),s,https://flexibits.com/fantastical,""
+Morgen,V:A0:I-mk/t:L(6),s,https://www.morgen.so/,""
+Amie,V:A0:I-mk/t:Len,s,https://www.amie.so/,Core UI is English; AI meeting transcription supports 17+ languages with speaker labeling and 25+ with auto-detection.
+Toggl Track,V:A0:I-mk/t:L(4),s,https://toggl.com/track/,"Web app is English-only; mobile apps support en, ja, pt-BR, and fr."
+Clockify,V:A0:I-mk/t:L(5),s,https://clockify.me/,""
+RescueTime,V:A0:I-mk/t:L(9),s,https://www.rescuetime.com/,""
+Alfred,V1*:A0:I-*mk:Len,s,https://www.alfredapp.com/,""
+Ulauncher,V:A0:I*k/mk:Len,s,https://ulauncher.io/,Linux application launcher.
+espanso,V1:A0:I*k:Len,s,https://espanso.org/,Cross-platform open-source text expander.
+TextExpander,V:A0:I*mk:L(8),s,https://textexpander.com/,""
+Keyboard Maestro,V:A0:I*mk:Len,s,https://www.keyboardmaestro.com/,macOS automation software.
+AltTab,V*:A0:I*k/mk:L(21),s,https://alt-tab-macos.netlify.app/,Open-source macOS window switcher.
+Hazel,V:A0:Imk:Len,s,https://www.noodlesoft.com/,macOS automated file organizer.
+CleanMyMac,V*:A0:Imk:L(12),s,https://macpaw.com/cleanmymac,""
+AppCleaner,V:A0:Imk:L(11),s,https://freemacsoft.net/appcleaner/,macOS app uninstaller by FreeMacSoft.
+Keka,V*:A0:Imk:L(29),s,https://www.keka.io/,macOS file archiver.
+Cursor,V*:A0:I*mk:Len,s,https://cursor.com/,"VS Code fork; core editor supports screen readers, but custom AI panels (Composer/Agent) have reported VoiceOver/NVDA limitations."
+Windsurf,V*:A0:I*mk:Len,s,https://codeium.com/windsurf,""
+Zed,V:A0:I*mk:Len,s,https://zed.dev/,Screen-reader support via AccessKit is an ongoing development effort in GPUI.
+Helix,V:A0:I*k/mk:Len,s,https://helix-editor.com/,""
+Kakoune,V:A0:I*k/mk:Len,s,https://kakoune.org/,""
+Lapce,V:A0:I*mk:Len,s,https://lap.dev/,""
+Nova,V:A0:I*mk:Len,s,https://nova.app/,""
+BBEdit,V*:A0:I*mk:Len,s,https://www.barebones.com/products/bbedit/,""
+TextMate,V1*:A0:I*mk:Len,s,https://macromates.com/,""
+CotEditor,V1*:A0:I-*mk:L(17),s,https://coteditor.com/,""
+Qt Creator,V*:A0:I*mk:L(13),s,https://www.qt.io/product/development-tools,""
+GNU Octave,V*:A0:I*mk:L(20),s,https://www.octave.org/,""
+Wolfram Mathematica,V*:A0:I*mk:Len/zh/ja,s,https://www.wolfram.com/mathematica/,Wolfram ACR notes Wolfram Cloud browser interface offers better third-party screen reader support than desktop notebooks.
+iTerm2,V*:A0:I*mk:Len,s,https://iterm2.com/,""
+Hyper,V:A0:I*mk:Len,s,https://hyper.is/,""
+Tabby,V:A0:I*mk:Len,s,https://tabby.sh/,""
+Cmder,V:A0:I*mk:Len,s,https://github.com/cmderdev/cmder,""
+ConEmu,V:A0:I*mk:L(6),s,https://conemu.github.io/,""
+Termius,V:A0:I*mk/t:Len,s,https://termius.com/,""
+Cyberduck,V*:A0:Imk:L(32),s,https://cyberduck.io/,""
+Transmit,V*:A0:Imk:L(5),s,https://panic.com/transmit/,""
+ForkLift,V*:A0:I*mk:L(11),s,https://binarynights.com/forklift/,""
+Double Commander,V*:A0:I*mk:L(18),s,https://doublecmd.sourceforge.io/,""
+Midnight Commander,V1:A0:Imk:L(51),s,https://midnight-commander.org/,""
+Yazi,V:A0:I*mk:Len,s,https://github.com/sxyazi/yazi,""
+GitHub Desktop,V1*:A0:Imk:Len,s,https://desktop.github.com/,""
+Tower,V:A0:Imk:Len,s,https://www.git-tower.com/,""
+SmartGit,V*:A0:I*mk:Len,s,https://www.smartgit.dev/,Community-driven Simplified Chinese translation exists outside the default English UI.
+Lazygit,V:A0:I*mk:L(6),s,https://github.com/jesseduffield/lazygit,""
+TortoiseGit,V:A0:Imk:L(16),s,https://tortoisegit.org/,""
+OrbStack,V1:A0:Imk:Len,s,https://orbstack.dev/,""
+Rancher Desktop,V1:A0:Imk:L(10),s,https://rancherdesktop.io/,GUI is Electron-based with some reported focus/ARIA issues; rdctl CLI is fully screen-reader accessible.
+Colima,V1:A0:Ik:Len,s,https://colima.run/,""
+VMware Fusion,V*:A0:I*mk:L(4),s,https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion,""
+QEMU,V1:A0:Imk:L(9),s,https://www.qemu.org/,""
+UTM,V:A0:Imk:L(10),s,https://getutm.app/,""
+Vagrant,V1:A0:Ik:Len,s,https://developer.hashicorp.com/vagrant,""
+HTTPie,V:A0:Ik/mk:Len,s,https://httpie.io/,Includes both HTTPie CLI (terminal/screen-reader usable) and HTTPie for Desktop/Web GUI.
+Yaak,V*:A0:I*mk:Len,s,https://yaak.app/,""
+SoapUI,V:A0:Imk:Len,s,https://www.soapui.org/,""
+Fiddler,V*:A0:Imk:Len,s,https://www.telerik.com/fiddler,""
+mitmproxy,V1:A0:Ik/mk:Len,s,https://mitmproxy.org/,Core mitmproxy TUI and mitmdump CLI are text-based; mitmweb adds a visual browser UI.
+Nmap,V1:A0:Ik/mk:Len,s,https://nmap.org/,Tagged for core nmap CLI; optional Zenmap GUI is translated into multiple languages.
+Burp Suite,V:A0:Imk:Len,s,https://portswigger.net/burp,""
+OWASP ZAP,V*:A0:Imk:L(25),s,https://www.zaproxy.org/,""
+pgAdmin,V*:A0:Imk:L(13),s,https://www.pgadmin.org/,""
+MySQL Workbench,V*:A0:Imk:Len,s,https://www.mysql.com/products/workbench/,""
+MongoDB Compass,V:A0:Imk:Len,s,https://www.mongodb.com/products/tools/compass,""
+RedisInsight,V:A0:Imk:Len,s,https://redis.io/insight/,""
+Beekeeper Studio,V:A0:Imk:Len,s,https://www.beekeeperstudio.io/,""
+Navicat Premium,V:A0:Imk:L(13),s,https://www.navicat.com/en/products/navicat-premium,Supports both Simplified and Traditional Chinese (counted once as zh under ISO 639-1).
+Lens,V*:A0:Imk:Len,s,https://k8slens.dev/,Mirantis provides an official Lens Accessibility Conformance Report (VPAT 2.4).
+k9s,V*:A0:I*k:Len,s,https://k9scli.io/,Includes --readonly mode as a safety guardrail against accidental modifications.
+Portainer,V:A0:Imk:Len,s,https://www.portainer.io/,""
+OpenVPN,V:A0:I-mk/t:Len,s,https://openvpn.net/,Tagged for the canonical OpenVPN Connect client; the legacy community OpenVPN GUI on Windows has partial translations.
+ZeroTier,V:A0:I-mk/t:Len,s,https://www.zerotier.com/,""
+Cloudflare WARP,V:A0:I-mk/t:Len,s,https://one.one.one.one/,""
+rclone,V1:A0:Ik:Len,s,https://rclone.org/,""
+BorgBackup,V1:A0:Ik:Len,s,https://www.borgbackup.org/,""
+Restic,V1:A0:Ik:Len,s,https://restic.net/,""
+Macrium Reflect,V:A0:Imk:L(14),s,https://www.macrium.com/,""
+Veeam Agent,V:A0:I-mk:Len,s,https://www.veeam.com/,Standalone Windows agent UI is English-only; centralized Veeam Backup & Replication management consoles support additional languages.
+CrystalDiskMark,V:A0:I-mk:L(44),s,https://crystalmark.info/,""
+Speccy,V:A0:I-mk:L(36),s,https://www.ccleaner.com/,""
+AIDA64,V:A0:I-mk:L(40),s,https://www.aida64.com/,Some specialized components such as CPUID panel and memory benchmark descriptions remain in English.
+FurMark,V:A0:I-mk:Len,s,https://www.geeks3d.com/,""
+3DMark,V:A1:I-mk:L(10),s,https://www.3dmark.com/,Tagged for primary desktop/PC version; mobile versions also exist for Android and iOS.
+Cinebench,V:A0:I-mk:Len,s,https://www.maxon.net/,""
+Geekbench,V:A0:I-mk:Len,s,https://www.geekbench.com/,Tagged for primary desktop GUI/CLI product; mobile apps also exist for Android and iOS.
+Streamlabs Desktop,V:A-:I-mk:L(9),s,https://streamlabs.com/,""
+vMix,V:A-:I-mk:L(9),s,https://www.vmix.com/,""
+NVIDIA Broadcast,V:A-:I-mk:Len,s,https://www.nvidia.com/,""
+Equalizer APO,V:A:Imk:Len/de,s,https://sourceforge.net/projects/equalizerapo/,"Companion third-party front-ends such as Peace GUI add community-translated language packs, not part of core Equalizer APO."
+Voicemeeter Banana,V:A*:Imk:Len,s,https://vb-audio.com/Voicemeeter/banana.htm,Includes companion Macro Buttons utility for custom hotkey/MIDI triggers.
+Audio Hijack,V1*:A*:I*mk:Len,s,https://rogueamoeba.com/audiohijack/,Fully usable by blind users via VoiceOver; Transcribe block supports 57 speech-to-text languages while app UI is English-only.
+Loopback,V1*:A*:I*mk:Len,s,https://rogueamoeba.com/loopback/,Fully usable by blind users via VoiceOver.
+Adobe Lightroom Classic,V*:A0:I*mk:L(16),s,https://www.adobe.com/products/photoshop-lightroom-classic.html,""
+Adobe XD,V*:A0:I*mk:L(9),s,https://www.adobe.com/products/xd.html,""
+Adobe Fresco,V*:A0:I*mk/t/p:L(19),s,https://www.adobe.com/products/fresco.html,""
+Adobe Character Animator,V*:A*:I*mk/c/v:L(10),s,https://www.adobe.com/products/character-animator.html,""
+Adobe Express,V:A0:Imk/t:L(28),w,https://www.adobe.com/express/,Primary web app at adobe.com/express with companion mobile/desktop apps.
+Affinity Designer,V:A0:I*mk/p/t:L(9),s,https://affinity.serif.com/designer/,Some regional updates also reference Turkish and Bahasa Indonesian; using verified core V2 UI language count (9).
+Affinity Photo,V:A0:I*mk/p/t:L(9),s,https://affinity.serif.com/photo/,""
+Affinity Publisher,V:A0:I*mk/p/t:L(9),s,https://affinity.serif.com/publisher/,""
+Pixelmator Pro,V*:A0:I*mk/p:L(11),s,https://www.pixelmator.com/pro/,""
+Photomator,V*:A0:I*mk/t/p:L(11),s,https://www.pixelmator.com/photomator/,""
+Procreate,V*:A0:I*t/p:L(18),s,https://procreate.com/,""
+Procreate Dreams,V*:A1:It/p:L(18),s,https://procreate.com/dreams,""
+ibis Paint X,V:A0:I*t/p/mk:L(19),s,https://ibispaint.com/,""
+MediBang Paint Pro,V:A0:Imk/p:L(10),s,https://medibangpaint.com/,""
+PaintTool SAI,V:A0:Imk/p:L(4),s,https://www.systemax.jp/en/sai/,""
+Rebelle 7,V*:A0:I*mk/p:L(16),s,https://www.escapemotions.com/products/rebelle/about,""
+Marmoset Toolbag,V:A0:I*mk/p:Len,s,https://marmoset.co/toolbag/,""
+Altium Designer,V:A0:Imk:L(6),s,https://www.altium.com/altium-designer,""
+Onshape,V:A0:Imk/t:L(9),s,https://www.onshape.com/,""
+Shapr3D,V:A0:I*mk/p/t/o:L(11),s,https://www.shapr3d.com/,""
+Google News,V1*:A0:Imk/t:L(38),w,https://news.google.com/,Google blog updates also cite 40-41 languages across 125-141 countries.
+Google Fonts,V*:A0:Imk/t:Len,w,https://fonts.google.com/,Website UI is English; hosted font catalog supports hundreds of scripts and languages.
+Google Colab,V1*:A0:I*mk:Len,w,https://colab.research.google.com/,""
+Google AI Studio,V1*:A0:Imk:Len,w,https://aistudio.google.com/,Developer UI is English-only; underlying Gemini models support 70+ languages in prompts.
+Google Gemini,V1*:A0:I-mk/t/v:L(71),v,https://gemini.google.com/,""
+Midjourney,V!:A0:Imk/t:Len,v,https://www.midjourney.com/,""
+Runway,V:A-:Imk:Len,v,https://runwayml.com,Platform UI is English-only; generative voice dubbing supports 29 languages.
+ElevenLabs,V:A:Imk:L(14),v,https://elevenlabs.io,Dashboard UI supports 14 languages; underlying voice AI models support 30-90+ languages.
+Suno,V:A:I-mk/t:Len,v,https://suno.com,UI is predominantly English; song and lyric generation supports 50+ languages.
+Udio,V:A:Imk:Len,v,https://www.udio.com,UI is English; music and lyric generation supports 30+ languages.
+Poe,V:A0:I-mk/t/v:L(10),v,https://poe.com,10 localized interface languages; bots can converse in any language.
+OpenRouter,V1:A0:Imk:L(8),v,https://openrouter.ai,8 UI languages available via account menu or localized subpaths (beta).
+Replicate,V:A0:Imk:Len,v,https://replicate.com,Website UI is English-only; hosted models support 90+ languages.
+Groq,V:A0:Imk:Len,v,https://groq.com,"Console UI is English; hosted models (e.g., Llama, Whisper) support 99+ languages."
+DeepSeek,V:A0:I-mk/t:Len/zh,v,https://chat.deepseek.com,UI supports English and Chinese; model chat supports dozens of languages.
+Facebook,V*:A*:I*mk/t:L(112),w,https://www.facebook.com,""
+Threads,V*:A-:I-mk/t:L(31),w,https://www.threads.net,Includes built-in post translation button and automatic translation.
+Bluesky,V*:A-:I-mk/t:L(41),w,https://bsky.app,""
+Mastodon,V*:A-:I-mk/t:L(93),w,https://joinmastodon.org,Open-source federated social networking software and web platform.
+Quora,V*:A0:Imk/t:L(24),w,https://www.quora.com/,""
+Startpage,V1*:A0:I-mk/t:L(10),w,https://www.startpage.com/,""
+Ecosia,V1*:A0:I-mk/t:L(47),w,https://www.ecosia.org/,""
+Baidu,V:A0:I-mk/t/v:Lzh,w,https://www.baidu.com/,""
+Naver,V:A0:I-mk/t:Lko,w,https://www.naver.com/,""
+Apple Maps,V*:A*:It/mk/v:L(33),s,https://www.apple.com/maps/,""
+Waze,V:A*:It/v:L(50),s,https://www.waze.com/,""
+Bing Maps,V*:A0:Imk/t:L(79),w,https://www.bing.com/maps,""
+HERE WeGo,V*:A*:It/mk:L(37),s,https://wego.here.com/,""
+Strava,V*:A0:Imk/t:L(21),v,https://www.strava.com/,Web accessibility lags behind mobile screen reader support.
+AllTrails,V*:A0:Imk/t:L(11),v,https://www.alltrails.com/,Includes physical trail accessibility filters (wheelchair-friendly).
+Komoot,V*:A1:Imk/t:L(10),v,https://www.komoot.com/,""
+MyFitnessPal,V*:A0:Imk/t:L(19),v,https://www.myfitnesspal.com/,"Web supports 14 unique languages; iOS/Android apps add Indonesian, Malaysian, Polish, Tagalog, and Turkish."
+Headspace,V*:A*:Imk/t:L(5),v,https://www.headspace.com/,Closed captions and haptic assistance currently work only when the app is set to English.
+Calm,V*:A*:Imk/t:L(10),v,https://www.calm.com/,""
+Quizlet,V*:A0:Imk/t:L(16),w,https://quizlet.com/,""
+Coursera,V*:A*:Imk/t:L(41),w,https://www.coursera.org/,Translation availability varies by individual course.
+Udemy,V*:A*:Imk/t:L(12),w,https://www.udemy.com/,""
+Skillshare,V:A*:Imk/t:L(5),w,https://www.skillshare.com/,""
+Brilliant,V:A1:I-mk/t:Len,w,https://brilliant.org/,""
+Codecademy,V1*:A1*:I-mk/t:Len,w,https://www.codecademy.com/,""
+LeetCode,V1*:A0:I*mk/t:Len,w,https://leetcode.com/,A separate localized Chinese platform operates at leetcode.cn.
+HackerRank,V1*:A0:Imk/t:Len,w,https://www.hackerrank.com/,""
+Codewars,V*:A0:I-mk/t:Len,w,https://www.codewars.com/,""
+Exercism,V*:A0:I-mk/t:L(16),w,https://exercism.org/,Additional community translations are in progress.
+Kaggle,V:A0:I-mk/t:Len,w,https://www.kaggle.com/,""
+W3Schools,V1*:A0:I-mk/t:Len,w,https://www.w3schools.com/,""
+GeeksforGeeks,V1*:A1:I-mk/t:Len,w,https://www.geeksforgeeks.org/,Some specialized video courses are available in Hindi.
+DevDocs,V1*:A0:I-mk/t:Len,w,https://devdocs.io/,""
+JSFiddle,V:A0:I-mk:Len,w,https://jsfiddle.net/,""
+StackBlitz,V*:A0:I-mk:Len,w,https://stackblitz.com/,""
+CodeSandbox,V*:A0:I-mk:Len,w,https://codesandbox.io/,""
+Replit,V*:A0:I-*mk:Len,w,https://replit.com/,""
+Vercel,V:A0:Imk/t:Len,v,https://vercel.com/,Cloud frontend hosting service with web dashboard and Vercel CLI.
+Netlify,V:A0:Imk/t:Len,v,https://www.netlify.com/,Cloud web hosting and serverless platform with web dashboard and Netlify CLI.
+Cloudflare,V1*:A0:I*mk/t:L(10),v,https://www.cloudflare.com/,WCAG 2.1 AA / Section 508 compliant dashboard (Project A11Y) plus wrangler CLI; analytics graphs are visual.
+Heroku,V1*:A0:I*mk/t:Len,v,https://www.heroku.com/,Salesforce-owned PaaS with WCAG AA-targeted dashboard and Heroku CLI.
+Render,V:A0:I*mk/t:Len,v,https://render.com/,Cloud application hosting platform with keyboard shortcuts in dashboard.
+Railway,V:A0:Imk/t:Len,v,https://railway.com/,Visual canvas-based cloud deployment platform (formerly railway.app) with CLI and iOS companion app.
+Fly.io,V1:A0:Imk/t:Len,v,https://fly.io/,CLI-first edge application hosting platform (flyctl) with web dashboard.
+Supabase,V*:A0:I*mk/t:Len,v,https://supabase.com/,Open-source Postgres BaaS with Studio web dashboard and Supabase CLI.
+Firebase,V1*:A0:I*mk/t:L(11),v,https://firebase.google.com/,Google BaaS platform with WCAG AA-evaluated console and Firebase CLI.
+Appwrite,V1*:A0:I*mk/t:Len,v,https://appwrite.io/,Open-source BaaS targeting WCAG AA compliance in its Console with Command Center keyboard shortcuts.
+PocketBase,V:A0:Imk/t:Len,s,https://pocketbase.io/,Downloadable open-source single-file Go backend software with embedded SQLite and Admin UI.
+PlanetScale,V:A0:Imk/t:Len,v,https://planetscale.com/,Managed Vitess/MySQL and PostgreSQL database platform with web console and pscale CLI.
+Neon,V:A0:Imk/t:Len,v,https://neon.tech/,Serverless Postgres database platform with web console and neonctl CLI.
+Upstash,V:A0:Imk/t:Len,v,https://upstash.com/,"Serverless data platform (Redis, Vector, QStash) with web console and CLI."
+MongoDB Atlas,V*:A0:I-mk:Len,v,https://www.mongodb.com/atlas,""
+AWS Management Console,V1*:A0:I-mk:L(11),w,https://console.aws.amazon.com/,"AWS Management Console lists 13 locale options (including en-US/en-GB and zh-CN/zh-TW), corresponding to 11 unique languages."
+Microsoft Azure Portal,V1*:A0:I-mk:L(17),w,https://portal.azure.com/,"Azure Portal lists 19 locale options (including zh-Hans/zh-Hant and pt-BR/pt-PT), corresponding to 17 unique languages."
+DigitalOcean,V*:A0:I-mk:Len,v,https://www.digitalocean.com/,""
+Hetzner Cloud,V:A0:I-mk:L(4),v,https://console.hetzner.com/,""
+SourceForge,V1:A0:I-mk:Len,w,https://sourceforge.net/,""
+Codeberg,V1*:A0:I-mk:L(28),w,https://codeberg.org/,"Codeberg runs Forgejo, which includes 31 locale variants (28 unique languages) in i18n.LANGS."
+Docker Hub,V:A0:I-mk:Len,w,https://hub.docker.com/,""
+Crates.io,V1*:A0:I-mk:Len,w,https://crates.io/,""
+RubyGems,V1:A0:I-mk:Len,w,https://rubygems.org/,RubyGems.org temporarily disabled multi-language locale support to mitigate bot scraping.
+NuGet,V1*:A0:I-mk:Len,w,https://www.nuget.org/,""
+Maven Central,V1:A0:I-m/k:Len,w,https://central.sonatype.com/,""
+Homebrew,V1:A0:Ik:Len,s,https://brew.sh/,Tagged for the Homebrew CLI software; brew.sh website supports additional localizations.
+Chocolatey,V1:A0:Ik:Len,s,https://chocolatey.org/,Tagged for the core choco CLI; companion ChocolateyGUI has noted WCAG accessibility limitations.
+Scoop,V1:A0:Ik:Len,s,https://scoop.sh/,""
+Epic Games Store,V:A0:I-m/k:L(16),w,https://store.epicgames.com/,Tagged for the Epic Games Store web storefront; 16 official language options map to 14 unique ISO 639-1 codes.
+GOG.com,V:A0:I-m/k:L(8),w,https://www.gog.com/,Also offers the optional GOG GALAXY desktop client.
+Humble Bundle,V:A0:I-m/k:L(7),w,https://www.humblebundle.com/,""
+Green Man Gaming,V:A0:I-m/k:L(10),w,https://www.greenmangaming.com/,""
+Fanatical,V:A0:I-m/k:L(16),w,https://www.fanatical.com/,16 official language options map to 15 unique ISO 639-1 codes.
+Nexus Mods,V:A0:I-m/k:Len,w,https://www.nexusmods.com/,Companion Vortex Mod Manager and Nexus Mods App support additional community localizations.
+CurseForge,V:A0:I-m/k:Len,w,https://www.curseforge.com/,""
+Thunderstore,V:A0:I-m/k:Len,w,https://thunderstore.io/,""
+SteamDB,V:A0:I-mk/t:Len,w,https://steamdb.info/,"Indexes Steam accessibility tags and game language support, though the SteamDB UI itself is English-only."
+IGDB,V:A1:I-mk/t:Len,w,https://www.igdb.com/,Crowdsourced game database and API owned by Twitch.
+Backloggd,V:A0:I-mk/t:Len,w,https://www.backloggd.com/,""
+RAWG,V:A1:I-mk/t:Len,w,https://rawg.io/,""
+OpenCritic,V:A0:I-mk/t:Len,w,https://opencritic.com/,""
+Speedrun.com,V:A1:I-mk/t:Len,w,https://www.speedrun.com/,""
+Liquipedia,V:A0:I-mk/t:Len,w,https://liquipedia.net/,Runs on MediaWiki; tournament brackets and custom templates can complicate screen-reader navigation.
+Fandom,V1*:A1:I-mk/t:L(38),w,https://www.fandom.com/,41 locale codes map to 38 unique ISO 639-1 languages.
+wikiHow,V1:A1:I-mk/t:L(19),w,https://www.wikihow.com/,""
+Encyclopædia Britannica,V1*:A1:I-*mk/t:Len,w,https://www.britannica.com/,""
+Merriam-Webster,V1*:A1:I-mk/t:Len/es,w,https://www.merriam-webster.com/,""
+Wiktionary,V1*:A1:I-*mk/t:L(173),w,https://www.wiktionary.org/,173 active language editions; individual entries also document definitions across thousands of languages.
+Zeus + Poseidon,V:A-:Imk:Len,g,https://store.steampowered.com/app/566050/Zeus__Poseidon/,""
+Caesar III,V:A-:Imk:Len,g,https://store.steampowered.com/app/517790/Caesar_3/,""
+Railroad Tycoon II,V:A-:Imk:Len,g,https://store.steampowered.com/app/7620/Railroad_Tycoon_II_Platinum/,""
+Zoo Tycoon 2,V:A-:Imk:L(7),g,https://en.wikipedia.org/wiki/Zoo_Tycoon_2,No digital storefront release (Steam/GOG); language count merged from verified regional retail PC releases.
+Amnesia: Rebirth,V*:A!*:Imk/g:L(12),g,https://store.steampowered.com/app/999220/Amnesia_Rebirth/,""
+Slay the Spire 2,V:A1*:I-*mk/g:L(29),g,https://store.steampowered.com/app/2868840/Slay_the_Spire_2/,Also supports mouse-only play.
+Pathfinder: Kingmaker,V:A*:I*mk/g:L(5),g,https://store.steampowered.com/app/640820/Pathfinder_Kingmaker__Enhanced_Plus_Edition/,Japanese is listed on Steam with interface-only (no subtitles) and was distributed separately via DMM Games.
+Jagged Alliance 2,V:A:I*mk:L(6),g,https://store.steampowered.com/app/1620/Jagged_Alliance_2_Gold/,Regional retail localizations merged across official releases.
+Board Game Arena,V:A1:I-m/t:L(40),w,https://boardgamearena.com/,Lowest verified estimate (40) used for crowdsourced language count.
+Windows 10,V*:A1*:I*mk/t/p/g/v/c/s:L(38),s,https://www.microsoft.com/en-us/windows/windows-10-specifications,Uses lowest verified count of 38 full Language Packs; Microsoft also provides 72+ Local Experience Packs (LXPs).
+Linux Mint,V*:A1*:I*mk/t/p/g/s:L(59),s,https://www.linuxmint.com/,Uses lowest verified estimate of 100 languages from official Linux Mint Translation Guide; Launchpad crowdsourced translations vary in completion.
+Scythe: Digital Edition,V:A1:Imk/t:L(12),g,https://store.steampowered.com/app/718560/Scythe_Digital_Edition/,"Official digital adaptation by The Knights of Unity / Asmodee Digital on Steam; 12 Steam language entries (11 unique ISO 639-1 codes)."
+Pop!_OS,V*:A1*:I*mk/t/p/g/s:L(34),s,https://pop.system76.com/,Uses lowest verified Weblate estimate of 76 languages.
+Manjaro,V*:A0:I*mk:L(60),s,https://manjaro.org/,"Standard official ISOs include DE visual aids (zoom, high contrast, font scaling) but do not pre-configure Orca out of the box."
+openSUSE,V*:A0:I*mk:L(21),s,https://www.opensuse.org/,""
+NixOS,V1*:A0:Imk:L(6),s,https://nixos.org/,""
+Kali Linux,V*:A0:I*mk:L(10),s,https://www.kali.org/,Includes speech synthesis directly in the live/install boot menus for blind users.
+EndeavourOS,V*:A0:I*mk:L(32),s,https://endeavouros.com/,""
+Zorin OS,V*:A0*:I*mk:L(46),s,https://zorin.com/os/,Official Zorin Group materials cite 100+ languages for components via Weblate.
+elementary OS,V*:A0:I*mk:L(18),s,https://elementary.io/,""
+FreeBSD,V1*:A0:Imk:Len,s,https://www.freebsd.org/,""
+GNOME,V*:A0*:I*mk/t:L(157),s,https://www.gnome.org/,""
+KDE Plasma,V*:A0:I*mk/t:L(85),s,https://kde.org/plasma-desktop/,""
+Safari,V*:A0*:I*mk/t/s/v:L(33),s,https://www.apple.com/safari/,""
+Zen Browser,V*:A0:I*mk:L(13),s,https://zen-browser.app/,""
+Tor Browser,V1*:A1:I*mk/t:L(39),s,https://www.torproject.org/,Based on Firefox ESR; some third-party accessibility extensions are discouraged due to fingerprinting risks.
+LibreWolf,V1*:A1:I*mk:L(90),s,https://librewolf.net/,"Spoofs en-US to websites by default via Resist Fingerprinting, though UI supports Firefox's built-in languages."
+Waterfox,V1*:A1:I*mk/t:L(6),s,https://www.waterfox.com/,Includes built-in offline website translation packs.
+Mailspring,V1*:A1:I*mk:L(60),s,https://www.getmailspring.com/,Official site states 60+ languages; ~90 JSON locale files exist in GitHub repository.
+Ferdium,V:A1:Imk:L(15),s,https://ferdium.org/,""
+TeamSpeak,V:A:I-mk/t:L(8),s,https://www.teamspeak.com/,Microsoft Store lists 8 built-in languages; Wikipedia notes 23+ community translation packs via myTeamSpeak.
+Mumble,V:A:I-mk:L(18),s,https://www.mumble.info/,""
+Joplin,V1*:A0:I-*mk/t:L(48),s,https://joplinapp.org/,Joplin 3.3+ includes expanded screen reader regions and keyboard navigation.
+Standard Notes,V:A0:I-mk/t:L(8),s,https://standardnotes.com/,""
+Typora,V:A0:I-mk:L(38),s,https://typora.io/,""
+MarkText,V:A0:I-mk:L(14),s,https://github.com/marktext/marktext,""
+Zettlr,V*:A0:I-mk:L(33),s,https://www.zettlr.com/,"Open-source Markdown editor for Windows, macOS, and Linux."
+Trilium Notes,V*:A0:I-mk:L(12),s,https://github.com/TriliumNext/Trilium,Actively maintained under TriliumNext; supports RTL content and per-note content language.
+AppFlowy,V*:A0:I-*mk/t:L(33),s,https://appflowy.com/,"Open-source Flutter/Rust workspace for macOS, Windows, Linux, iOS, Android, and web."
+Anytype,V*:A0:I-mk/t:L(21),s,https://anytype.io/,"Local-first, P2P object-based note-taking app for desktop and mobile."
+RemNote,V*:A0:I-mk/t:L(13),s,https://www.remnote.com/,Supports RTL layout switching and separate AI generation language.
+TickTick,V*:A0:I-*mk/t:L(41),s,https://ticktick.com/,"Cross-platform to-do list and calendar app (iOS, Android, Windows, macOS, web, watch)."
+Habitica,V:A0:I-mk/t:L(13),s,https://habitica.com/,"Gamified habit-tracking software (web, iOS, Android). Translations are community-driven via Weblate."
+Plane,V:A0:Imk:L(21),s,https://plane.so/,Open-source project management tool.
+Flow Launcher,V:A0:I-mk:L(13),s,https://www.flowlauncher.com/,26 listed variants map to 22 unique ISO 639-1 codes.
+BetterTouchTool,V:A0:I*mk/t:Len/de,s,https://folivora.ai/,Japanese and Simplified Chinese have partial localization.
+Rectangle,V:A0:I*mk:L(10),s,https://rectangleapp.com/,Open-source macOS window manager.
+Magnet,V:A0:I*mk:Len,s,https://magnet.crowdcafe.com/,""
+Bartender,V:A0:I*mk:L(4),s,https://www.macbartender.com/,macOS menu bar manager.
+The Unarchiver,V:A0:Imk:L(18),s,https://theunarchiver.com/,macOS archive extraction utility.
+Bandizip,V:A0:Imk:L(18),s,https://www.bandisoft.com/bandizip/,""
+NanaZip,V*:A0:I-*mk:L(80),s,https://nanazip.org/,Exact count of UI localization languages in M2Team/NanaZip Strings directory could not be confirmed; used lowest verified 4+ estimate.
+Vim,V:A0:I*k/mk:L(44),s,https://www.vim.org/,Lowest verified estimate of 20 UI languages used from '20 to 30+' range.
+Geany,V:A0:I*mk:L(50),s,https://www.geany.org/,Lowest verified estimate of 40 UI languages used from 'over 40 languages'.
+OpenSCAD,V:A0:Imk:L(17),s,https://openscad.org/,Blind and low-vision users often use OpenSCAD CLI with external accessible editors.
+KiCad,V:A0:Imk:L(42),s,https://www.kicad.org/,""
+Flathub,V:A0:I-m/k:L(34),w,https://flathub.org/,Hosted Weblate lists 67 translation languages for Flathub; >75% completion count requires verification.
+FreeCAD,V:A0:Imk:L(27),s,https://www.freecad.org/,""
+GitLab,V1*:A0:I-*mk:L(21),w,https://gitlab.com/,""
+Gitea,V:A0:I-mk:L(16),s,https://about.gitea.com/,""
+Sequel Ace,V:A0:Imk:L(11),s,https://sequel-ace.com/,""
+Duplicati,V:A0:I-mk:L(13),s,https://www.duplicati.com/,""
+Nextcloud Desktop,V:A0:I-mk:L(25),s,https://nextcloud.com/install/#install-clients,"Tagged specifically for the Nextcloud Desktop sync client, not the Nextcloud web portal."
+ownCloud Desktop,V:A0:I-mk:L(32),s,https://owncloud.com/desktop-app/,"Tagged specifically for the ownCloud Desktop sync client, not the ownCloud web portal."
+edX,V*:A*:Imk/t:L(39),w,https://www.edx.org/,""
+GNU nano,V1:A0:I-*k/mk:L(36),s,https://www.nano-editor.org/,Lowest verified estimate of 4 languages used; exact count of >75% complete translations on Translation Project needs verification.
+Kate,V*:A0:I*mk:L(85),s,https://kate-editor.org/,Lowest verified estimate of 60 UI languages used from KDE core localization range.
+GeoGebra,V*:A0:I*mk/t:L(42),s,https://www.geogebra.org/,""
+Konsole,V*:A0:I*mk:L(85),s,https://apps.kde.org/konsole/,""
+GNOME Terminal,V1*:A0:I*mk:L(157),s,https://help.gnome.org/users/gnome-terminal/stable/,""
+Total Commander,V*:A0:I*mk:L(33),s,https://www.ghisler.com/,""
+Directory Opus,V*:A0:I*mk:Len/de/fr,s,https://www.gpsoft.com.au/,"Exact count of official Language DLLs unconfirmed; tagged lowest verified set (en, de, fr)."
+Parallels Desktop,V:A0:I*mk:L(12),s,https://www.parallels.com/products/desktop/,"Website footer lists 12 entries (11 unique ISO languages including nl, sv), while KB articles list 12 unique languages including cs, pl, ru; tagged lowest verified count of 12."
+Proxmox VE,V:A0:Imk:L(35),s,https://www.proxmox.com/en/proxmox-ve,Web GUI is primary interface; CLI/SSH is also available for administration.
+LocalSend,V:A0:I-mk/t:L(35),s,https://localsend.org/,""
+Syncthing,V:A0:I-mk:L(42),s,https://syncthing.net/,""
+Clonezilla,V1*:A0:I-k:L(30),s,https://clonezilla.org/,Speech synthesis support is available from the Clonezilla Live boot menu.
+Ventoy,V:A0:I-mk:L(53),s,https://www.ventoy.net/,""
+GParted,V:A0:I-mk:L(157),s,https://gparted.org/,""
+GPU-Z,V:A0:I-mk:L(17),s,https://www.techpowerup.com/,""
+XSplit Broadcaster,V:A-*:I-mk:L(10),s,https://www.xsplit.com/,""
+Voicemod,V:A*:I*mk:L(11),s,https://www.voicemod.net/,Counted Chinese (Simplified/Traditional) as 1 base ISO language (lowest verified count = 9); Epic Games Store also lists Russian.
+Adobe Dimension,V*:A0:I*mk:L(26),s,https://www.adobe.com/products/dimension.html,Using lowest verified official count (9) from Adobe system requirements.
+Plasticity,V:A0:I*mk/o:Len/ja,s,https://www.plasticity.xyz/,""
+Gmail,V1*:A0:I*mk/t:L(71),v,https://mail.google.com/,""
+Google Calendar,V1*:A1:Imk/t:L(153),v,https://calendar.google.com/,""
+Google Photos,V*:A1:Imk/t:L(153),w,https://photos.google.com/,""
+Google Contacts,V1*:A0:Imk/t:L(153),w,https://contacts.google.com/,""
+Google Forms,V1*:A0:Imk/t:L(153),w,https://docs.google.com/forms/,""
+Google Sites,V*:A0:Imk:L(153),w,https://sites.google.com/,""
+Google Earth,V*:A0:Imk/t:L(153),w,https://earth.google.com/web/,""
+Google Scholar,V1*:A0:Imk/t:L(153),w,https://scholar.google.com/,""
+Google Flights,V1*:A0:Imk/t:L(153),w,https://www.google.com/travel/flights,""
+Google Finance,V*:A0:Imk/t:L(153),w,https://www.google.com/finance/,""
+Google Trends,V*:A0:Imk/t:L(153),w,https://trends.google.com/,""
+Microsoft Copilot,V1*:A0:I-mk/t/v:L(40),v,https://copilot.microsoft.com/,""
+Character.ai,V:A0:I-mk/t/v:L(30),v,https://character.ai,Web UI defaults to English; mobile app has broader UI localization.
+NotebookLM,V1*:A1:I-mk:L(81),v,https://notebooklm.google.com,Audio/Video Overviews and text outputs support over 80 languages.
+WhatsApp Web,V*:A-:Imk:L(60),w,https://web.whatsapp.com/,""
+Telegram Web,V:A-:Imk:L(79),w,https://web.telegram.org/,""
+Yahoo,V*:A0:Imk/t:L(79),w,https://www.yahoo.com/,""
+Brave Search,V1*:A0:I-mk/t:L(50),w,https://search.brave.com/,""
+Kagi,V1*:A0:I-*mk/t:L(5),w,https://kagi.com/,""
+Yandex,V*:A0:I-mk/t/v:L(5),w,https://yandex.com/,""
+Mapbox,V*:A0:Imk/t:Len,v,https://www.mapbox.com/,""
+Garmin Connect,V*:A0:Imk/t:L(34),v,https://connect.garmin.com/,""
+Fitbit,V*:A0:Imk/t:L(16),v,https://www.fitbit.com/,""
+Cronometer,V*:A0:Imk/t/v:L(5),v,https://cronometer.com/,""
+AnkiWeb,V*:A0:Imk/t:Len,w,https://ankiweb.net/,""
+freeCodeCamp,V1*:A0:I-mk/t:L(12),w,https://www.freecodecamp.org/,Optional YouTube video courses include captions; Crowdin has 30+ additional languages in progress.
+Google Cloud Console,V1*:A0:I-*mk:L(12),w,https://console.cloud.google.com/,""
+Bitbucket,V1*:A0:I-*mk:L(33),w,https://bitbucket.org/,""
+Winget,V1:A0:Ik:L(12),s,https://learn.microsoft.com/en-us/windows/package-manager/winget/,""
+Modrinth,V:A0:I-m/k:L(17),w,https://modrinth.com/,Modrinth uses Crowdin for community localization; >75% completion count requires verification.
+GameBanana,V:A0:I-mk/t:Len,w,https://gamebanana.com/,Hosts user-submitted game mods including accessibility and translation mods; L(12) is the lowest verified estimate from listed UI translation scripts.
+Cambridge Dictionary,V1*:A1:I-*mk/t:L(18),w,https://dictionary.cambridge.org/,19 core translation dictionaries cover 18 unique ISO 639-1 languages (Simplified and Traditional Chinese share zh); additional partner indexes exist.
+Wikimedia Commons,V*:A1*:I-*mk/t:L(37),w,https://commons.wikimedia.org/,L(400) is the lowest verified estimate based on MediaWiki's 400+ interface languages.
+Mistral Vibe,V1*:A0:I-mk/t/v:Len/fr,v,https://chat.mistral.ai,"Formerly Le Chat; includes web, desktop, iOS/Android, VS Code extension, and terminal CLI (mistral-vibe)."
+Deno Deploy,V:A0:Imk/t:Len,v,https://deno.com/deploy,"Globally distributed serverless JS/TS/Wasm hosting platform with web console and deno deploy / deployctl CLI."

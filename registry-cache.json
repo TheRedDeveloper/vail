@@ -4296,8 +4296,8 @@
     "fetchedAt": "2026-12-17T17:32:04.770Z"
   },
   "https://game.capcom.com/manual/MH4U/": {
-    "image": "http://game.capcom.co.jp/manual/MH4U/common/img/icon_mh4G.jpg",
-    "fetchedAt": "2026-12-17T17:32:04.770Z"
+    "image": null,
+    "fetchedAt": "2026-12-22T15:44:39.576Z"
   },
   "https://store.steampowered.com/app/339340/Resident_Evil_0/": {
     "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/339340/capsule_616x353.jpg?t=1768953920",

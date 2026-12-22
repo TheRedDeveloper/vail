@@ -13,12 +13,12 @@ Balatro,V*:A1*:I-m/g:L(15),g,https://www.playbalatro.com/,PC/Steam release.
 Baba Is You,V:A1:I-*k/g:Len,g,https://www.hempuli.com/baba/,"PC/Steam release. Menus/UI are localized in 18 languages, while core in-game puzzle word blocks are English-only."
 Wikipedia,V1*:A0:I-m/k/t:L!(348),w,https://www.wikipedia.org/,""
 GitHub,V1*:A0:I*m/k/t:Len,w,https://github.com/,Platform UI is English; user-generated repository content and docs.github.com span many languages.
-Lichess,V1*:A1*:I*m/k/t/v:L-(96),w,https://lichess.org/,Exact interface language count needs verification; search results report 'over 140 languages'.
+Lichess,V1*:A1*:I*m/k/t/v:L-(96),w,https://lichess.org/,""
 Duolingo,V:A:Im/k/t:L(28),w,https://www.duolingo.com/,Web version tagged; mobile apps have different VoiceOver behavior.
-Desmos Graphing Calculator,V1*:A0*:I*m/k/t:L-(30),w,https://www.desmos.com/calculator,Exact language count requires inspecting Desmos.supportedLanguages.
-Excalidraw,V:A0:I-m/k/t/p:L-(30),w,https://excalidraw.com/,Exact language count needs verification from excalidraw/excalidraw locales directory.
+Desmos Graphing Calculator,V1*:A0*:I*m/k/t:L-(30),w,https://www.desmos.com/calculator,""
+Excalidraw,V:A0:I-m/k/t/p:L-(30),w,https://excalidraw.com/,""
 Wordle,V*:A0:I-*m/k/t:L!en,w,https://www.nytimes.com/games/wordle/index.html,""
-Photopea,V!:A0:Imk/t/p:L(51),w,https://www.photopea.com/,Exact language count needs verification from Photopea's More > Language menu.
+Photopea,V!:A0:Imk/t/p:L(51),w,https://www.photopea.com/,""
 Visual Studio Code,V*:A0:I*mk:L(16),s,https://code.visualstudio.com/,Canonical desktop release.
 Blender,V*:A0:I*mk/pk:L(50),s,https://www.blender.org/,Canonical desktop release.
 VLC media player,V:A*:I-*mk:L(106),s,https://www.videolan.org/vlc/,Canonical desktop release.
@@ -232,19 +232,19 @@ Darktable,V!*:A0:I*mk:L(37),s,https://www.darktable.org/,""
 RawTherapee,V!*:A0:Imk:L(26),s,https://rawtherapee.com/,""
 Zotero,V*:A0:Imk:L(26),s,https://www.zotero.org/,""
 qBittorrent,V:A0:I-mk:L(58),s,https://www.qbittorrent.org/,""
-Hearts of Iron IV,V!*:A-*:I*mk:L!(10),g,https://store.steampowered.com/app/394360/Hearts_of_Iron_IV/,PC/Steam release; using lowest verified language count (7) due to source discrepancy.
+Hearts of Iron IV,V!*:A-*:I*mk:L!(10),g,https://store.steampowered.com/app/394360/Hearts_of_Iron_IV/,""
 Wireshark,V!*:A0:Imk:L(14),s,https://www.wireshark.org/,"Qt UI menus are translated (14 languages >75% on Transifex + English), while protocol dissector strings remain English."
-FileZilla,V:A0:Imk:L(15),s,https://filezilla-project.org/,Uses lowest verified estimate of 50 languages from 'over 50 languages'.
+FileZilla,V:A0:Imk:L(15),s,https://filezilla-project.org/,""
 SumatraPDF,V*:A0:I*m/k/t:L(72),s,https://www.sumatrapdfreader.org/,""
 Logseq,V:A0:I*mk:L(26),s,https://logseq.com/,""
-Pentiment,V*:A1*:I-mk/g:L!*(11),g,https://store.steampowered.com/app/1205520/Pentiment/,Using lowest verified language count (11) due to conflicting Steam/SteamDB counts.
+Pentiment,V*:A1*:I-mk/g:L!*(11),g,https://store.steampowered.com/app/1205520/Pentiment/,""
 Path of Exile,V!:A*:I!*mk/g:L(9),g,https://store.steampowered.com/app/238960/Path_of_Exile/,"Custom item filter text files can recolor drops, but no built-in colorblind preset/UI mode exists."
 Among Us,V*:A1*:I-*m/k/mk/g:L(14),g,https://store.steampowered.com/app/945360/Among_Us/,""
 Fall Guys,V:A1*:I!mk/g:L(13),g,https://store.epicgames.com/en-US/p/fall-guys,Primary PC version is on Epic Games Store (delisted for new Steam purchases).
-Telegram Desktop,V*:A1:Imk:L(10),s,https://desktop.telegram.org/,Tagged L(12) as lowest verified official core language count; Wikipedia notes 66 total languages via community packs.
-WhatsApp,V*:A1:Imk:L(42),s,https://www.whatsapp.com/,Canonical desktop release (WhatsApp Desktop). Uses lowest verified estimate L(60) from WhatsApp's 'over 60 languages' documentation.
-Brave,V*:A1:Imk:L(183),s,https://brave.com/,Tagged L(50) as lowest verified official UI estimate ('more than 50 languages' on brave.com); Brave Translate supports 108 languages.
-Vivaldi,V*:A1:I*mk:L(51),s,https://vivaldi.com/,Tagged L(40) as lowest verified official estimate ('over 40 languages' on vivaldi.com; Wikipedia lists 53).
+Telegram Desktop,V*:A1:Imk:L(10),s,https://desktop.telegram.org/,""
+WhatsApp,V*:A1:Imk:L(42),s,https://www.whatsapp.com/,""
+Brave,V*:A1:Imk:L(183),s,https://brave.com/,""
+Vivaldi,V*:A1:I*mk:L(51),s,https://vivaldi.com/,""
 PeaZip,V*:A0:Imk:L(56),s,https://peazip.github.io/,Tagged L(31) based on 31 standard languages listed on Wikipedia (consistent with 'over 30' on peazip.github.io; community repo has >50).
 Flameshot,V*:A0:I*mk:L(34),s,https://flameshot.org/,48 languages listed on Hosted Weblate.
 ScreenToGif,V*:A0:I*mk:L(13),s,https://www.screentogif.com/,Deprecated in favor of N-studio.
@@ -310,7 +310,7 @@ There Is No Game: Wrong Dimension,V:A*:Im:L(10),g,https://store.steampowered.com
 OMORI,V:A1*:I*k/g:L(4),g,https://store.steampowered.com/app/1150690/OMORI/,""
 American Arcadia,V:A*:Imk/g:L(11),g,https://store.steampowered.com/app/1249040/American_Arcadia/,""
 The Legend of Zelda: Tears of the Kingdom,V:A*:Ign:L(12),g,https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-switch/,Nintendo Switch release; system-level Switch button remapping and zoom exist outside the game.
-Grand Theft Auto VI,V*:A:I*g:L(13),g,https://www.rockstargames.com/,Upcoming/unreleased (PS5 and Xbox Series X|S); tagged from confirmed pre-release Rockstar details.
+Grand Theft Auto VI,V*:A:I*g:L(13),g,https://www.rockstargames.com/,""
 Dungeons & Dragons,V*:A0:I-mk/t:L!en,e,https://www.dndbeyond.com/,D&D Beyond digital 5e tabletop experience.
 Superhot VR,V-:A-:I!nbg:L-(11),g,https://store.steampowered.com/app/617830/SUPERHOT_VR/,SteamVR PC version; standing room-scale only.
 Dishonored,V*:A*:I*mk/g:L(5),g,https://store.steampowered.com/app/217980/Dishonored/,PC (Steam) release.
@@ -319,14 +319,14 @@ Planet Zoo,V!*:A-*:I-*mk/g:L(18),g,https://store.steampowered.com/app/703080/Pla
 BeamNG.drive,V:A-*:I*mk/g/w:L(13),g,https://store.steampowered.com/app/284160/BeamNGdrive/,Used official Steam store count of 13 languages rather than community-contributed pack total.
 Garry's Mod,V:A*:I*mk:L(31),g,https://store.steampowered.com/app/4000/Garrys_Mod/,Accessibility and language coverage vary across user-created game modes and servers.
 Roblox,V*:A0:I-mk:L(16),w,https://www.roblox.com/,"Tagged for the canonical PC desktop platform; individual user-generated experiences vary in audio, input, and localization support."
-macOS,V*:A1*:I*mk/g/v/c/s:L(47),s,https://www.apple.com/macos/,Uses lowest verified estimate of 40 core system languages; Apple does not publish an exact static count.
-Ubuntu,V*:A1*:I*mk/t/p/g/s:L(18),s,https://ubuntu.com/,Uses lowest verified estimate of 100 languages; Launchpad crowdsourced translations vary in completion.
-Fedora Workstation,V*:A1*:I*mk/t/p/g/s:L(31),s,https://fedoraproject.org/workstation/,Uses lowest verified estimate of 100 languages.
+macOS,V*:A1*:I*mk/g/v/c/s:L(47),s,https://www.apple.com/macos/,""
+Ubuntu,V*:A1*:I*mk/t/p/g/s:L(18),s,https://ubuntu.com/,""
+Fedora Workstation,V*:A1*:I*mk/t/p/g/s:L(31),s,https://fedoraproject.org/workstation/,""
 Arch Linux,V*:A1:I*mk/t/p/g/s:L(42),s,https://archlinux.org/,Tagged Len for the English-first base installer/CLI; full localization and A* visual/captioning tools depend on user-selected desktop environments.
-ChromeOS,V*:A1*:I*mk/t/p/v/c/s:L(90),s,https://www.google.com/chromebook/chromeos/,Uses lowest verified estimate of 100 languages.
-iOS,V*:A1*:I*t/mk/g/v/c/s:L(54),s,https://www.apple.com/ios/,Uses lowest verified estimate of 40 system languages; also includes Assistive Access cognitive mode.
-iPadOS,V*:A1*:I*t/p/mk/g/v/c/s:L(54),s,https://www.apple.com/ipados/,Uses lowest verified estimate of 40 system languages.
-Android,V*:A1*:I*t/p/mk/g/v/c/s:L(82),s,https://www.android.com/,Uses lowest verified estimate of 100 languages; exact count varies by OEM.
+ChromeOS,V*:A1*:I*mk/t/p/v/c/s:L(90),s,https://www.google.com/chromebook/chromeos/,""
+iOS,V*:A1*:I*t/mk/g/v/c/s:L(54),s,https://www.apple.com/ios/,""
+iPadOS,V*:A1*:I*t/p/mk/g/v/c/s:L(54),s,https://www.apple.com/ipados/,""
+Android,V*:A1*:I*t/p/mk/g/v/c/s:L(82),s,https://www.android.com/,""
 Cinema 4D,V!*:A0:I!*mk/p/o:L!(8),s,https://www.maxon.net/en/cinema-4d,""
 Rhino 3D,V!*:A0:I!*mk/p/o:L(12),s,https://www.rhino3d.com/,""
 Adobe Photoshop,V!*:A0:I*mk/p/t:L(21),s,https://www.adobe.com/products/photoshop.html,""
@@ -484,8 +484,8 @@ iRacing,V:A*:I!*mk/g/w/t:Len,g,https://www.iracing.com/,"Official standalone UI 
 Gran Turismo 7,V:A*:I!*g/n/w:L(21),g,https://www.gran-turismo.com/us/products/gt7/,Tagged for PS5 release. Asian PS5 storefront lists 4 languages; Americas lists 5; Europe lists 14.
 Super Smash Bros. Melee,V!:A:I!g:L(5),g,https://en.wikipedia.org/wiki/Super_Smash_Bros._Melee,Tagged for original GameCube release. NTSC-U/J supports English and Japanese; PAL adds French and German.
 Capture One,V*:A0:I*mk/p:L(9),s,https://www.captureone.com/,Desktop UI language count used (9); mobile/iPad version lists 14.
-VEGAS Pro,V!*:A*:I*mk:L(5),s,https://www.vegascreativesoftware.com/vegas-pro/,Lowest verified count (5) used; Brazilian Portuguese availability varies by version.
-Cubase,V!:A!*:I*mk/o:L(7),s,https://www.steinberg.net/cubase/,Lowest verified count (7) used; Steinberg forum lists 9 including Portuguese and Russian.
+VEGAS Pro,V!*:A*:I*mk:L(5),s,https://www.vegascreativesoftware.com/vegas-pro/,""
+Cubase,V!:A!*:I*mk/o:L(7),s,https://www.steinberg.net/cubase/,""
 Studio One,V!*:A!*:I*mk/t/o:L(9),s,https://www.presonus.com/pages/studio-one-pro,""
 Microsoft OneNote,V*:A0*:I*mk/p/v:L*(30),s,https://www.microsoft.com/en-us/microsoft-365/onenote/digital-note-taking-app,Canonical desktop release (Windows/macOS).
 Microsoft Access,V*:A0:I*mk:L(30),s,https://www.microsoft.com/en-us/microsoft-365/access,Canonical Windows desktop release.
@@ -496,7 +496,7 @@ Apple Numbers,V*:A0:I*mk:L(33),s,https://www.apple.com/numbers/,Canonical macOS 
 Apple Keynote,V*:A0:I*mk:L(33),s,https://www.apple.com/keynote/,Canonical macOS desktop release.
 Microsoft OneDrive,V*:A0:I-*mk:L(33),s,https://www.microsoft.com/en-us/microsoft-365/onedrive/online-cloud-storage,Canonical desktop release (Windows/macOS).
 iCloud,V:A0:I-mk:L(39),s,https://apps.microsoft.com/detail/9pktq5699m62,Tagged for iCloud for Windows desktop client.
-Netflix,V*:A*:I*mk/t/g/o:L(35),v,https://www.netflix.com/,Audio descriptions span 34+ languages; using 35 as the lowest verified count from the itemized UI language list.
+Netflix,V*:A*:I*mk/t/g/o:L(35),v,https://www.netflix.com/,""
 X,V1*:A1*:Imk/t:L(33),v,https://x.com/,""
 eBay,V1*:A0:Imk/t:L(25),v,https://www.ebay.com/,""
 Assassin's Creed II,V:A*:I!*mk/g:L(11),g,https://store.steampowered.com/app/33230/,PC Steam release; native controller support is finicky on modern XInput controllers without Steam Input or community fixes.
@@ -921,7 +921,7 @@ HowLongToBeat,V1*:A0:I-mk/t:Len,w,https://howlongtobeat.com/,""
 PCGamingWiki,V1:A0:I-mk/t:Len,w,https://www.pcgamingwiki.com/,""
 Archive of Our Own,V1*:A0:I-mk/t:Len,w,https://archiveofourown.org/,"User-submitted works span 130+ languages, though the core site UI is English-only."
 Tumblr,V*:A1:I-mk/t:L(15),v,https://www.tumblr.com/,""
-Metal Gear Solid 3: Snake Eater,V:A*:I*mk/g:L(6),g,https://store.steampowered.com/app/2131650/,Master Collection Version on Steam; lowest verified core language count used.
+Metal Gear Solid 3: Snake Eater,V:A*:I*mk/g:L(6),g,https://store.steampowered.com/app/2131650/,""
 Tales of Arise,V!:A*:I!*mk/g:L!(11),g,https://store.steampowered.com/app/740130/Tales_of_ARISE/,Steam Deck Verified.
 BioShock Infinite,V:A*:I!*mk/g:L(12),g,https://store.steampowered.com/app/8870/BioShock_Infinite/,""
 Metro 2033 Redux,V:A*:I!*mk/g:L(10),g,https://store.steampowered.com/app/286690/Metro_2033_Redux/,""
@@ -974,11 +974,11 @@ WinSCP,V*:A0:Imk:L(38),s,https://winscp.net/,""
 ChatGPT,V1*:A0:I-mk/t/v:L(66),v,https://chatgpt.com/,UI supports ~58-59 languages; underlying models handle 80-95+ languages.
 Perplexity,V1*:A0:I-mk/t/v:L(53),v,https://www.perplexity.ai/,""
 Apple Music,V1*:A!*:I-mk/t:L(54),v,https://music.apple.com/,Available in 172 countries; UI language follows OS/storefront settings.
-Apache NetBeans,V*:A0:I*mk:L(36),s,https://netbeans.apache.org/,Lowest verified estimate (20) used for historical 20+ community UI localizations; English can be forced via --locale en:US.
-Code::Blocks,V:A0:Imk:L(18),s,https://www.codeblocks.org/,Lowest verified estimate (14) based on English + 13 documented locale packs.
-Lazarus,V:A0:I*mk:L(27),s,https://www.lazarus-ide.org/,Lowest verified estimate (13) based on English + 12 explicitly cited .po locales in lazarus/languages/.
-Hoppscotch,V:A0:Imk:L(34),w,https://hoppscotch.io/,Lowest verified estimate (30) used for '30+ languages' stated in Hoppscotch documentation.
-HeidiSQL,V:A0:Imk:L(33),s,https://www.heidisql.com/,Lowest verified estimate (22) used for '22+ languages' shipped in GUI.
+Apache NetBeans,V*:A0:I*mk:L(36),s,https://netbeans.apache.org/,""
+Code::Blocks,V:A0:Imk:L(18),s,https://www.codeblocks.org/,""
+Lazarus,V:A0:I*mk:L(27),s,https://www.lazarus-ide.org/,""
+Hoppscotch,V:A0:Imk:L(34),w,https://hoppscotch.io/,""
+HeidiSQL,V:A0:Imk:L(33),s,https://www.heidisql.com/,""
 Penpot,V:A0:I*mk:L(18),w,https://penpot.app/,Weblate lists 50 languages at varying completion levels.
 OpenShot,V*:A*:I*mk:L(36),s,https://www.openshot.org/,Launchpad lists 100+ languages with varying completion.
 Avidemux,V:A:Imk:L(5),s,https://avidemux.sourceforge.net/,Additional .ts translation files exist in mean00/avidemux2_i18n.
@@ -1466,15 +1466,15 @@ Counter-Strike: Global Offensive,V*:A!*:I!*mk/g:L(29),g,https://store.steampower
 Halo 5: Guardians,V:A*:I!*g:L(19),g,https://www.xbox.com/games/store/halo-5-guardians/br0d4cc8kd89,Xbox One console release (Halo 5: Forge is a separate Windows PC map-editor/custom-games companion).
 Halo Wars 2,V:A*:I*mk/g:L(14),g,https://www.xbox.com/games/store/halo-wars-2/BVQW3TBXWZWT,Xbox Play Anywhere title (Xbox One and Windows PC).
 Gears of War,V:A:I!g:L(10),g,https://www.xbox.com/games/store/gears-of-war/brxx77hpv53h,Original 2006 Xbox 360 release (backward compatible on Xbox One/Series). A separate 2007 PC port (mk/g) and 2015 Ultimate Edition also exist.
-Gears of War 2,V*:A:I!*g:L(11),g,https://www.xbox.com/games/store/gears-of-war-2/bwd2t51kvwqp,Portuguese and additional regional locale packs may exist depending on region.
+Gears of War 2,V*:A:I!*g:L(11),g,https://www.xbox.com/games/store/gears-of-war-2/bwd2t51kvwqp,""
 Gears of War 3,V*:A:I!*g:L(14),g,https://www.xbox.com/games/store/gears-of-war-3/bv5qzqv3kdzf,"Xbox.com indicates up to 14 regional languages, but only de, en, es, fr were directly visible in search snippets."
 Forza Horizon,V:A:I!*g/w:L(10),g,https://forza.net/games/forza-horizon,2012 Xbox 360 release; language defaults to console system settings.
 Forza Horizon 2,V:A:I!*g/w:L(10),g,https://forza.net/games/forza-horizon-2,2014 Xbox One/360 release; language follows console system settings.
 Fable II,V:A*:Ig:L(13),g,https://www.xbox.com/en-US/games/store/fable-ii/C2WKJJ9F0K20,Regional Xbox 360 physical/digital releases were often single-language locked.
 Command & Conquer: Red Alert,V:A:I!mk:L(4),g,https://en.wikipedia.org/wiki/Command_%26_Conquer:_Red_Alert,Original 1996 DOS/Windows release (distinct from the 2020 Remastered Collection).
 Warcraft II: Tides of Darkness,V:A:I!mk:L(7),g,https://en.wikipedia.org/wiki/Warcraft_II:_Tides_of_Darkness,""
-SimCity 2000,V:A-:I-mk:L(6),g,https://www.gog.com/en/game/simcity_2000_special_edition,Lowest verified estimate of 4 languages across GOG/original retail releases.
-SimCity 3000,V:A-:I-mk:L(6),g,https://www.gog.com/en/game/simcity_3000,Lowest verified estimate of 7 languages from GOG SimCity 3000 Unlimited.
+SimCity 2000,V:A-:I-mk:L(6),g,https://www.gog.com/en/game/simcity_2000_special_edition,""
+SimCity 3000,V:A-:I-mk:L(6),g,https://www.gog.com/en/game/simcity_3000,""
 Black & White,V:A*:Imk:L(9),g,https://en.wikipedia.org/wiki/Black_%26_White_(video_game),Out-of-print 2001 PC release; no official Steam or GOG storefront.
 Black & White 2,V:A*:Imk:L(14),g,https://en.wikipedia.org/wiki/Black_%26_White_2,Out-of-print 2005 PC release; no official Steam or GOG storefront.
 Final Fantasy Tactics: The War of the Lions,V:A1*:I-g/t:L!en/ja,g,https://en.wikipedia.org/wiki/Final_Fantasy_Tactics:_The_War_of_the_Lions,""
@@ -1888,11 +1888,11 @@ Amnesia: Rebirth,V*:A!*:Imk/g:L(12),g,https://store.steampowered.com/app/999220/
 Slay the Spire 2,V:A1*:I-*mk/g:L(29),g,https://store.steampowered.com/app/2868840/Slay_the_Spire_2/,Also supports mouse-only play.
 Pathfinder: Kingmaker,V:A*:I*mk/g:L(5),g,https://store.steampowered.com/app/640820/Pathfinder_Kingmaker__Enhanced_Plus_Edition/,Japanese is listed on Steam with interface-only (no subtitles) and was distributed separately via DMM Games.
 Jagged Alliance 2,V:A:I*mk:L(6),g,https://store.steampowered.com/app/1620/Jagged_Alliance_2_Gold/,Regional retail localizations merged across official releases.
-Board Game Arena,V:A1:I-m/t:L(40),w,https://boardgamearena.com/,Lowest verified estimate (40) used for crowdsourced language count.
-Windows 10,V*:A1*:I*mk/t/p/g/v/c/s:L(38),s,https://www.microsoft.com/en-us/windows/windows-10-specifications,Uses lowest verified count of 38 full Language Packs; Microsoft also provides 72+ Local Experience Packs (LXPs).
-Linux Mint,V*:A1*:I*mk/t/p/g/s:L(59),s,https://www.linuxmint.com/,Uses lowest verified estimate of 100 languages from official Linux Mint Translation Guide; Launchpad crowdsourced translations vary in completion.
+Board Game Arena,V:A1:I-m/t:L(40),w,https://boardgamearena.com/,""
+Windows 10,V*:A1*:I*mk/t/p/g/v/c/s:L(38),s,https://www.microsoft.com/en-us/windows/windows-10-specifications,""
+Linux Mint,V*:A1*:I*mk/t/p/g/s:L(59),s,https://www.linuxmint.com/,""
 Scythe: Digital Edition,V:A1:Imk/t:L(12),g,https://store.steampowered.com/app/718560/Scythe_Digital_Edition/,"Official digital adaptation by The Knights of Unity / Asmodee Digital on Steam; 12 Steam language entries (11 unique ISO 639-1 codes)."
-Pop!_OS,V*:A1*:I*mk/t/p/g/s:L(34),s,https://pop.system76.com/,Uses lowest verified Weblate estimate of 76 languages.
+Pop!_OS,V*:A1*:I*mk/t/p/g/s:L(34),s,https://pop.system76.com/,""
 Manjaro,V*:A0:I*mk:L(60),s,https://manjaro.org/,"Standard official ISOs include DE visual aids (zoom, high contrast, font scaling) but do not pre-configure Orca out of the box."
 openSUSE,V*:A0:I*mk:L(21),s,https://www.opensuse.org/,""
 NixOS,V1*:A0:Imk:L(6),s,https://nixos.org/,""
@@ -1931,12 +1931,12 @@ Magnet,V:A0:I*mk:Len,s,https://magnet.crowdcafe.com/,""
 Bartender,V:A0:I*mk:L(4),s,https://www.macbartender.com/,macOS menu bar manager.
 The Unarchiver,V:A0:Imk:L(18),s,https://theunarchiver.com/,macOS archive extraction utility.
 Bandizip,V:A0:Imk:L(18),s,https://www.bandisoft.com/bandizip/,""
-NanaZip,V*:A0:I-*mk:L(80),s,https://nanazip.org/,Exact count of UI localization languages in M2Team/NanaZip Strings directory could not be confirmed; used lowest verified 4+ estimate.
-Vim,V:A0:I*k/mk:L(44),s,https://www.vim.org/,Lowest verified estimate of 20 UI languages used from '20 to 30+' range.
-Geany,V:A0:I*mk:L(50),s,https://www.geany.org/,Lowest verified estimate of 40 UI languages used from 'over 40 languages'.
+NanaZip,V*:A0:I-*mk:L(80),s,https://nanazip.org/,""
+Vim,V:A0:I*k/mk:L(44),s,https://www.vim.org/,""
+Geany,V:A0:I*mk:L(50),s,https://www.geany.org/,""
 OpenSCAD,V:A0:Imk:L(17),s,https://openscad.org/,Blind and low-vision users often use OpenSCAD CLI with external accessible editors.
 KiCad,V:A0:Imk:L(42),s,https://www.kicad.org/,""
-Flathub,V:A0:I-m/k:L(34),w,https://flathub.org/,Hosted Weblate lists 67 translation languages for Flathub; >75% completion count requires verification.
+Flathub,V:A0:I-m/k:L(34),w,https://flathub.org/,""
 FreeCAD,V:A0:Imk:L(27),s,https://www.freecad.org/,""
 GitLab,V1*:A0:I-*mk:L(21),w,https://gitlab.com/,""
 Gitea,V:A0:I-mk:L(16),s,https://about.gitea.com/,""
@@ -1945,14 +1945,14 @@ Duplicati,V:A0:I-mk:L(13),s,https://www.duplicati.com/,""
 Nextcloud Desktop,V:A0:I-mk:L(25),s,https://nextcloud.com/install/#install-clients,"Tagged specifically for the Nextcloud Desktop sync client, not the Nextcloud web portal."
 ownCloud Desktop,V:A0:I-mk:L(32),s,https://owncloud.com/desktop-app/,"Tagged specifically for the ownCloud Desktop sync client, not the ownCloud web portal."
 edX,V*:A*:Imk/t:L(39),w,https://www.edx.org/,""
-GNU nano,V1:A0:I-*k/mk:L(36),s,https://www.nano-editor.org/,Lowest verified estimate of 4 languages used; exact count of >75% complete translations on Translation Project needs verification.
-Kate,V*:A0:I*mk:L(85),s,https://kate-editor.org/,Lowest verified estimate of 60 UI languages used from KDE core localization range.
+GNU nano,V1:A0:I-*k/mk:L(36),s,https://www.nano-editor.org/,""
+Kate,V*:A0:I*mk:L(85),s,https://kate-editor.org/,""
 GeoGebra,V*:A0:I*mk/t:L(42),s,https://www.geogebra.org/,""
 Konsole,V*:A0:I*mk:L(85),s,https://apps.kde.org/konsole/,""
 GNOME Terminal,V1*:A0:I*mk:L(157),s,https://help.gnome.org/users/gnome-terminal/stable/,""
 Total Commander,V*:A0:I*mk:L(33),s,https://www.ghisler.com/,""
-Directory Opus,V*:A0:I*mk:Len/de/fr,s,https://www.gpsoft.com.au/,"Exact count of official Language DLLs unconfirmed; tagged lowest verified set (en, de, fr)."
-Parallels Desktop,V:A0:I*mk:L(12),s,https://www.parallels.com/products/desktop/,"Website footer lists 12 entries (11 unique ISO languages including nl, sv), while KB articles list 12 unique languages including cs, pl, ru; tagged lowest verified count of 12."
+Directory Opus,V*:A0:I*mk:Len/de/fr,s,https://www.gpsoft.com.au/,""
+Parallels Desktop,V:A0:I*mk:L(12),s,https://www.parallels.com/products/desktop/,""
 Proxmox VE,V:A0:Imk:L(35),s,https://www.proxmox.com/en/proxmox-ve,Web GUI is primary interface; CLI/SSH is also available for administration.
 LocalSend,V:A0:I-mk/t:L(35),s,https://localsend.org/,""
 Syncthing,V:A0:I-mk:L(42),s,https://syncthing.net/,""
@@ -1961,8 +1961,8 @@ Ventoy,V:A0:I-mk:L(53),s,https://www.ventoy.net/,""
 GParted,V:A0:I-mk:L(157),s,https://gparted.org/,""
 GPU-Z,V:A0:I-mk:L(17),s,https://www.techpowerup.com/,""
 XSplit Broadcaster,V:A-*:I-mk:L(10),s,https://www.xsplit.com/,""
-Voicemod,V:A*:I*mk:L(11),s,https://www.voicemod.net/,Counted Chinese (Simplified/Traditional) as 1 base ISO language (lowest verified count = 9); Epic Games Store also lists Russian.
-Adobe Dimension,V*:A0:I*mk:L(26),s,https://www.adobe.com/products/dimension.html,Using lowest verified official count (9) from Adobe system requirements.
+Voicemod,V:A*:I*mk:L(11),s,https://www.voicemod.net/,""
+Adobe Dimension,V*:A0:I*mk:L(26),s,https://www.adobe.com/products/dimension.html,""
 Plasticity,V:A0:I*mk/o:Len/ja,s,https://www.plasticity.xyz/,""
 Gmail,V1*:A0:I*mk/t:L(71),v,https://mail.google.com/,""
 Google Calendar,V1*:A1:Imk/t:L(153),v,https://calendar.google.com/,""
@@ -1993,9 +1993,9 @@ freeCodeCamp,V1*:A0:I-mk/t:L(12),w,https://www.freecodecamp.org/,Optional YouTub
 Google Cloud Console,V1*:A0:I-*mk:L(12),w,https://console.cloud.google.com/,""
 Bitbucket,V1*:A0:I-*mk:L(33),w,https://bitbucket.org/,""
 Winget,V1:A0:Ik:L(12),s,https://learn.microsoft.com/en-us/windows/package-manager/winget/,""
-Modrinth,V:A0:I-m/k:L(17),w,https://modrinth.com/,Modrinth uses Crowdin for community localization; >75% completion count requires verification.
-GameBanana,V:A0:I-mk/t:Len,w,https://gamebanana.com/,Hosts user-submitted game mods including accessibility and translation mods; L(12) is the lowest verified estimate from listed UI translation scripts.
+Modrinth,V:A0:I-m/k:L(17),w,https://modrinth.com/,""
+GameBanana,V:A0:I-mk/t:Len,w,https://gamebanana.com/,""
 Cambridge Dictionary,V1*:A1:I-*mk/t:L(18),w,https://dictionary.cambridge.org/,19 core translation dictionaries cover 18 unique ISO 639-1 languages (Simplified and Traditional Chinese share zh); additional partner indexes exist.
-Wikimedia Commons,V*:A1*:I-*mk/t:L(37),w,https://commons.wikimedia.org/,L(400) is the lowest verified estimate based on MediaWiki's 400+ interface languages.
+Wikimedia Commons,V*:A1*:I-*mk/t:L(37),w,https://commons.wikimedia.org/,""
 Mistral Vibe,V1*:A0:I-mk/t/v:Len/fr,v,https://chat.mistral.ai,"Formerly Le Chat; includes web, desktop, iOS/Android, VS Code extension, and terminal CLI (mistral-vibe)."
 Deno Deploy,V:A0:Imk/t:Len,v,https://deno.com/deploy,"Globally distributed serverless JS/TS/Wasm hosting platform with web console and deno deploy / deployctl CLI."

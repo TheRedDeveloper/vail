@@ -16,7 +16,8 @@ export default defineConfig({
         relative: true
       },
       prerender: {
-        handleMissingId: 'ignore'
+        handleMissingId: 'ignore',
+        handleUnseenRoutes: 'ignore'
       }
     })
   ]

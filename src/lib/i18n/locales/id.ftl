@@ -154,8 +154,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = Cari di Registri - VAIL
 search-empty-title = Tidak ada entri yang cocok
-search-empty-body = Tidak menemukan yang kamu cari? Kamu bisa menambahkan game, perangkat lunak, atau benda ke registry.csv di GitHub.
-search-empty-cta = Tambah di GitHub
+search-empty-body = Tidak menemukan yang kamu cari?
+search-empty-cta = Tambahkan sendiri
 search-inspect-tag = Periksa tag VAIL
 search-pagination = Penomoran halaman
 search-prev = Sebelumnya
@@ -234,3 +234,39 @@ quiz-back = Kembali
 quiz-start-over = Mulai Ulang
 quiz-continue = Lanjut
 quiz-finish = Selesai
+quiz-add-to-registry = Tambah ke registri
+
+# Registry item & trait pages
+item-meta-desc = { $title } ({ $category }) tag aksesibilitas VAIL: { $vail }.
+item-edit-entry = Edit di GitHub
+item-like-this-g = Game seperti ini
+item-like-this-s = Perangkat lunak seperti ini
+item-like-this-w = Situs web seperti ini
+item-like-this-v = Layanan seperti ini
+item-like-this-e = Pengalaman seperti ini
+item-like-this-t = Benda seperti ini
+
+trait-across-categories = Di semua kategori ({ $count })
+trait-no-vision = Tidak butuh penglihatan
+trait-optional-vision = Penglihatan opsional
+trait-low-vision = Butuh sedikit penglihatan
+trait-assisted-vision = Opsi penglihatan
+trait-heavy-vision = Butuh banyak penglihatan
+trait-no-audio = Tidak butuh suara
+trait-optional-audio = Pendengaran opsional
+trait-low-audio = Butuh sedikit suara
+trait-assisted-audio = Opsi suara
+trait-heavy-audio = Butuh banyak suara
+trait-low-input = Kontrol ringan
+trait-assisted-input = Opsi kontrol
+trait-heavy-input = Kontrol berat
+trait-no-language = Tanpa bahasa
+trait-optional-language = Bahasa opsional
+trait-low-language = Bahasa sederhana
+trait-assisted-language = Opsi bahasa
+trait-heavy-language = Bahasa berat
+
+# Submit page
+submit-title = Tambah ke Registri
+submit-lead = Tambahkan satu baris ke registry.csv di GitHub lalu buka pull request.
+submit-open-github = Edit registry.csv di GitHub

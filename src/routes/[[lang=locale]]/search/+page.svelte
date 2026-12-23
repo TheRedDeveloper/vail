@@ -1,11 +1,12 @@
 <script lang="ts">
   import { onMount, tick } from 'svelte';
   import { asset, resolve } from '$app/paths';
+  import { mdiPlus } from '@mdi/js';
   import VailTag from '#lib/components/VailTag.svelte';
   import { i18n } from '#lib/i18n/index.svelte';
   import { searchState } from '#lib/searchState.svelte';
+  import type { RegistryEntry } from '#lib/registry';
   import type { CategorySlug } from '#lib/vail';
-  import type { RegistryEntry } from './+page.server';
 
   interface Props {
     data: {
@@ -61,17 +62,38 @@
     }
   }
 
+  let urlSyncReady = false;
+
   onMount(() => {
+    const qParam = new URLSearchParams(window.location.search).get('q');
+    if (qParam !== null) {
+      searchState.query = qParam;
+    }
+    urlSyncReady = true;
     if (!fullLoaded) {
       ensureFullRegistry();
     }
   });
 
   $effect(() => {
+    const q = searchState.query;
     // Reset to page 1 and ensure full registry is loaded whenever query changes
-    if (searchState.query) {
+    if (q) {
       page = 1;
       ensureFullRegistry();
+    }
+    if (urlSyncReady && typeof window !== 'undefined') {
+      const url = new URL(window.location.href);
+      if (q.trim()) {
+        url.searchParams.set('q', q);
+      } else {
+        url.searchParams.delete('q');
+      }
+      const next = `${url.pathname}${url.search}${url.hash}`;
+      const current = `${window.location.pathname}${window.location.search}${window.location.hash}`;
+      if (next !== current) {
+        window.history.replaceState(window.history.state, '', next);
+      }
     }
   });
 
@@ -199,6 +221,10 @@
     return results;
   });
 
+  $effect(() => {
+    searchState.resultCount = fullLoaded || !searchState.query.trim() ? filtered.length : null;
+  });
+
   const totalPages = $derived(Math.max(1, Math.ceil(filtered.length / PAGE_SIZE)));
   const currentPage = $derived(Math.min(page, totalPages));
   const pagedItems = $derived(
@@ -259,16 +285,17 @@
   </p>
 
   {#if pagedItems.length === 0}
-    <div class="card empty-state">
+    <div class="empty-state">
       <h2>{i18n.t('search-empty-title')}</h2>
       <p class="muted">{i18n.t('search-empty-body')}</p>
       <a
         class="btn"
-        href="https://github.com/TheRedDeveloper/vail/edit/main/registry.csv"
-        target="_blank"
-        rel="noopener noreferrer"
+        href={resolve('/[[lang=locale]]/submit', { lang: i18n.locale })}
       >
-        {i18n.t('search-empty-cta')}<span class="sr-only"> {i18n.t('opens-new-tab')}</span>
+        <svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+          <path fill="currentColor" d={mdiPlus} />
+        </svg>
+        <span>{i18n.t('search-empty-cta')}</span>
       </a>
     </div>
   {:else}
@@ -280,10 +307,11 @@
         <article class="card entry-card">
           <a
             class="entry-link"
-            href={item.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label={`${item.title} ${i18n.t('opens-new-tab')}`}
+            href={resolve('/[category=category]/[slug]', {
+              category: categorySlug,
+              slug: item.slug
+            })}
+            aria-label={item.title}
           ></a>
           {#if hasImage}
             <div class="entry-media">
@@ -296,14 +324,9 @@
                 alt=""
                 onerror={() => handleImageError(item.url)}
               />
-              <a
-                class="entry-tag"
-                href={`${resolve(`/${categorySlug}`)}#${item.vail}`}
-                title={i18n.t('search-inspect-tag')}
-                aria-label={`${i18n.t('search-inspect-tag')}: ${item.vail}`}
-              >
+              <div class="entry-tag">
                 <VailTag tag={item.vail} size="md" highlightTokens={queryTokens} />
-              </a>
+              </div>
             </div>
             <div class="entry-body">
               <h2 class="entry-title">
@@ -319,14 +342,9 @@
                   {#if seg.hit}<mark class="title-mark">{seg.text}</mark>{:else}{seg.text}{/if}
                 {/each}
               </h2>
-              <a
-                class="entry-tag-inline"
-                href={`${resolve(`/${categorySlug}`)}#${item.vail}`}
-                title={i18n.t('search-inspect-tag')}
-                aria-label={`${i18n.t('search-inspect-tag')}: ${item.vail}`}
-              >
+              <div class="entry-tag-inline">
                 <VailTag tag={item.vail} size="md" highlightTokens={queryTokens} />
-              </a>
+              </div>
             </div>
           {/if}
         </article>

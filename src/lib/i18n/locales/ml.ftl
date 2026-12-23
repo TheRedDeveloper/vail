@@ -206,8 +206,8 @@ extra-lang-list = പിന്തുണയ്ക്കുന്ന { $count ->
 # Search page
 search-title = രജിസ്ട്രിയിൽ തിരയുക - VAIL
 search-empty-title = പൊരുത്തപ്പെടുന്ന എൻട്രികളൊന്നും കണ്ടെത്തിയില്ല
-search-empty-body = നിങ്ങൾക്ക് ആവശ്യമുള്ളത് കണ്ടെത്താനായില്ലേ? GitHub-ലെ registry.csv-ലേക്ക് നിങ്ങൾക്ക് ഒരു ഗെയിം, സോഫ്റ്റ്‌വെയർ അല്ലെങ്കിൽ വസ്തു ചേർക്കാം.
-search-empty-cta = GitHub-ൽ ചേർക്കുക
+search-empty-body = നിങ്ങൾക്ക് ആവശ്യമുള്ളത് കണ്ടെത്താനായില്ലേ?
+search-empty-cta = സ്വയം ചേർക്കുക
 search-inspect-tag = VAIL ടാഗ് പരിശോധിക്കുക
 search-pagination = പേജിനേഷൻ
 search-prev = മുമ്പത്തേത്
@@ -356,3 +356,39 @@ quiz-back = പിന്നിലേക്ക്
 quiz-start-over = വീണ്ടും തുടങ്ങുക
 quiz-continue = തുടരുക
 quiz-finish = പൂർത്തിയാക്കുക
+quiz-add-to-registry = രജിസ്ട്രിയിൽ ചേർക്കുക
+
+# Registry item & trait pages
+item-meta-desc = { $title } ({ $category }) VAIL പ്രവേശനക്ഷമത ടാഗ്: { $vail }.
+item-edit-entry = GitHub-ൽ എഡിറ്റ് ചെയ്യുക
+item-like-this-g = ഇതുപോലുള്ള ഗെയിമുകൾ
+item-like-this-s = ഇതുപോലുള്ള സോഫ്റ്റ്‌വെയർ
+item-like-this-w = ഇതുപോലുള്ള വെബ്‌സൈറ്റുകൾ
+item-like-this-v = ഇതുപോലുള്ള സേവനങ്ങൾ
+item-like-this-e = ഇതുപോലുള്ള അനുഭവങ്ങൾ
+item-like-this-t = ഇതുപോലുള്ള വസ്തുക്കൾ
+
+trait-across-categories = എല്ലാ വിഭാഗങ്ങളിലും ({ $count })
+trait-no-vision = കാഴ്ച ആവശ്യമില്ല
+trait-optional-vision = ഐച്ഛിക കാഴ്ച
+trait-low-vision = കുറഞ്ഞ കാഴ്ചാ ആവശ്യകത
+trait-assisted-vision = കാഴ്ചാ ഓപ്ഷനുകൾ
+trait-heavy-vision = ഉയർന്ന കാഴ്ചാ ആവശ്യകത
+trait-no-audio = കേൾവി ആവശ്യമില്ല
+trait-optional-audio = ഐച്ഛിക കേൾവി
+trait-low-audio = കുറഞ്ഞ കേൾവി ആവശ്യകത
+trait-assisted-audio = ശബ്ദ ഓപ്ഷനുകൾ
+trait-heavy-audio = ഉയർന്ന കേൾവി ആവശ്യകത
+trait-low-input = കുറഞ്ഞ ഇൻപുട്ട് ആവശ്യകത
+trait-assisted-input = ഇൻപുട്ട് ഓപ്ഷനുകൾ
+trait-heavy-input = ഉയർന്ന ഇൻപുട്ട് ആവശ്യകത
+trait-no-language = ഭാഷ ആവശ്യമില്ല
+trait-optional-language = ഐച്ഛിക ഭാഷ
+trait-low-language = അടിസ്ഥാന ഭാഷ
+trait-assisted-language = ഭാഷാ ഓപ്ഷനുകൾ
+trait-heavy-language = ഉയർന്ന ഭാഷാ ആവശ്യകത
+
+# Submit page
+submit-title = രജിസ്ട്രിയിൽ ചേർക്കുക
+submit-lead = GitHub-ലെ registry.csv-ലേക്ക് ഒരു വരി ചേർത്ത് ഒരു pull request തുറക്കുക.
+submit-open-github = GitHub-ൽ registry.csv എഡിറ്റ് ചെയ്യുക

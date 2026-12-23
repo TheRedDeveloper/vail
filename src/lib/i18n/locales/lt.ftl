@@ -216,8 +216,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = Ieškoti registre - VAIL
 search-empty-title = Atitinkančių įrašų nerasta
-search-empty-body = Nerandi to, ko ieškai? Gali pridėti žaidimą, programinę įrangą ar dalyką į registry.csv GitHub svetainėje.
-search-empty-cta = Pridėti GitHub
+search-empty-body = Nerandi to, ko ieškai?
+search-empty-cta = Pridėk pats
 search-inspect-tag = Apžiūrėti VAIL žymą
 search-pagination = Puslapiavimas
 search-prev = Ankstesnis
@@ -330,3 +330,39 @@ quiz-back = Atgal
 quiz-start-over = Pradėti iš naujo
 quiz-continue = Tęsti
 quiz-finish = Baigti
+quiz-add-to-registry = Pridėti į registrą
+
+# Registry item & trait pages
+item-meta-desc = { $title } ({ $category }) VAIL prieinamumo žyma: { $vail }.
+item-edit-entry = Redaguoti GitHub
+item-like-this-g = Panašūs žaidimai
+item-like-this-s = Panaši programinė įranga
+item-like-this-w = Panašios svetainės
+item-like-this-v = Panašios paslaugos
+item-like-this-e = Panašios patirtys
+item-like-this-t = Panašūs dalykai
+
+trait-across-categories = Visose kategorijose ({ $count })
+trait-no-vision = Rega nereikalinga
+trait-optional-vision = Pasirinktinė rega
+trait-low-vision = Maži regos reikalavimai
+trait-assisted-vision = Regos parinktys
+trait-heavy-vision = Dideli regos reikalavimai
+trait-no-audio = Klausa nereikalinga
+trait-optional-audio = Pasirinktinė klausa
+trait-low-audio = Maži klausos reikalavimai
+trait-assisted-audio = Garso parinktys
+trait-heavy-audio = Dideli klausos reikalavimai
+trait-low-input = Maži įvesties reikalavimai
+trait-assisted-input = Įvesties parinktys
+trait-heavy-input = Dideli įvesties reikalavimai
+trait-no-language = Be kalbos
+trait-optional-language = Pasirinktinė kalba
+trait-low-language = Pagrindinė kalba
+trait-assisted-language = Kalbos parinktys
+trait-heavy-language = Dideli kalbos reikalavimai
+
+# Submit page
+submit-title = Pridėti į registrą
+submit-lead = Pridėk eilutę į registry.csv GitHub svetainėje ir atidaryk pull request.
+submit-open-github = Redaguoti registry.csv GitHub

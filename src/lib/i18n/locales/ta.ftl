@@ -185,8 +185,8 @@ extra-lang-list = ஆதரிக்கப்படும் { $count ->
 # Search page
 search-title = பதிவகத்தில் தேடு - VAIL
 search-empty-title = பொருந்தும் பதிவுகள் எதுவும் கிடைக்கவில்லை
-search-empty-body = உங்களுக்குத் தேவையானது கிடைக்கவில்லையா? GitHub இல் உள்ள registry.csv கோப்பில் ஒரு விளையாட்டு, மென்பொருள் அல்லது பொருளைச் சேர்க்கலாம்.
-search-empty-cta = GitHub இல் சேர்
+search-empty-body = உங்களுக்குத் தேவையானது கிடைக்கவில்லையா?
+search-empty-cta = நீங்களே சேர்க்கவும்
 search-inspect-tag = VAIL குறிச்சொல்லை ஆராய்
 search-pagination = பக்கமாக்கல்
 search-prev = முந்தையது
@@ -307,3 +307,39 @@ quiz-back = பின்னால்
 quiz-start-over = மீண்டும் தொடங்கு
 quiz-continue = தொடர்
 quiz-finish = முடி
+quiz-add-to-registry = பதிவகத்தில் சேர்
+
+# Registry item & trait pages
+item-meta-desc = { $title } ({ $category }) VAIL அணுகல்தன்மை குறிச்சொல்: { $vail }.
+item-edit-entry = GitHub இல் திருத்து
+item-like-this-g = இதைப் போன்ற விளையாட்டுகள்
+item-like-this-s = இதைப் போன்ற மென்பொருள்
+item-like-this-w = இதைப் போன்ற இணையதளங்கள்
+item-like-this-v = இதைப் போன்ற சேவைகள்
+item-like-this-e = இதைப் போன்ற அனுபவங்கள்
+item-like-this-t = இதைப் போன்ற பொருட்கள்
+
+trait-across-categories = அனைத்து வகைகளிலும் ({ $count })
+trait-no-vision = பார்வை தேவையில்லை
+trait-optional-vision = விருப்பப் பார்வை
+trait-low-vision = குறைந்த பார்வை தேவை
+trait-assisted-vision = பார்வை விருப்பங்கள்
+trait-heavy-vision = அதிக பார்வை தேவை
+trait-no-audio = ஒலி தேவையில்லை
+trait-optional-audio = விருப்பக் கேட்பு
+trait-low-audio = குறைந்த கேட்பு தேவை
+trait-assisted-audio = ஒலி விருப்பங்கள்
+trait-heavy-audio = அதிக கேட்பு தேவை
+trait-low-input = குறைந்த உள்ளீட்டு தேவை
+trait-assisted-input = உள்ளீட்டு விருப்பங்கள்
+trait-heavy-input = அதிக உள்ளீட்டு தேவை
+trait-no-language = மொழி தேவையில்லை
+trait-optional-language = விருப்ப மொழி
+trait-low-language = எளிய மொழி
+trait-assisted-language = மொழி விருப்பங்கள்
+trait-heavy-language = அதிக மொழி தேவை
+
+# Submit page
+submit-title = பதிவகத்தில் சேர்
+submit-lead = GitHub இல் உள்ள registry.csv கோப்பில் ஒரு வரியைச் சேர்த்து pull request திறக்கவும்.
+submit-open-github = GitHub இல் registry.csv ஐத் திருத்து

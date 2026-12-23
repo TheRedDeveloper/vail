@@ -15,6 +15,7 @@
   import {
     i18n,
     isAiLocale,
+    isSupportedLocale,
     SUPPORTED_LOCALES,
     getNativeLanguageName,
     type Locale
@@ -34,8 +35,12 @@
 
   let { children }: Props = $props();
 
-  const isSearchPage = $derived(page.route.id === '/search');
-  const isQuizPage = $derived(page.route.id === '/quiz');
+  const isCoreRoute = $derived(Boolean(page.route.id?.startsWith('/[[lang=locale]]')));
+  const routeLocale = $derived(
+    page.params.lang && isSupportedLocale(page.params.lang) ? page.params.lang : undefined
+  );
+  const isSearchPage = $derived(page.route.id === '/[[lang=locale]]/search');
+  const isQuizPage = $derived(page.route.id === '/[[lang=locale]]/quiz');
   let searchInput = $state<HTMLInputElement | null>(null);
 
   let openMenu = $state<'a11y' | 'lang' | null>(null);
@@ -60,7 +65,7 @@
 
   onMount(() => {
     a11yPrefs.init();
-    i18n.init();
+    i18n.init({ routeLocale, isCoreRoute });
   });
 
   $effect(() => {
@@ -99,7 +104,17 @@
 
   async function selectLocale(code: Locale) {
     await i18n.setLocale(code);
+    if (isCoreRoute) {
+      i18n.syncCoreUrl(code);
+    }
     closeMenu(true);
+  }
+
+  function coreHref(subpath: '' | 'quiz' | 'search'): string {
+    const lang = routeLocale ?? i18n.locale;
+    if (subpath === 'quiz') return resolve('/[[lang=locale]]/quiz', { lang });
+    if (subpath === 'search') return resolve('/[[lang=locale]]/search', { lang });
+    return resolve('/[[lang=locale]]', { lang });
   }
 
   function handleWindowKeydown(e: KeyboardEvent) {
@@ -133,14 +148,32 @@
     { value: 'hyperlegible', labelKey: 'a11y-font-hyperlegible' }
   ];
   const SITE_URL = 'https://vail.cc.cd';
-  const basePrefix = resolve('/').replace(/\/$/, '');
+  const basePrefix = resolve('/[[lang=locale]]', {}).replace(/\/$/, '');
   const canonicalPath = $derived(
     basePrefix && page.url.pathname.startsWith(basePrefix)
       ? page.url.pathname.slice(basePrefix.length) || '/'
       : page.url.pathname
   );
-  const canonicalUrl = $derived(`${SITE_URL}${canonicalPath}`);
-  const ogImageUrl = `${SITE_URL}/og-image.png`;
+  const baseCorePath = $derived.by(() => {
+    if (!isCoreRoute) return canonicalPath;
+    if (routeLocale && canonicalPath.startsWith(`/${routeLocale}`)) {
+      const stripped = canonicalPath.slice(`/${routeLocale}`.length);
+      return stripped || '/';
+    }
+    return canonicalPath || '/';
+  });
+  const canonicalUrl = $derived(
+    isCoreRoute
+      ? `${SITE_URL}/${routeLocale ?? 'en'}${baseCorePath}`
+      : `${SITE_URL}${canonicalPath}`
+  );
+  const ogImageUrl = $derived(
+    (page.data as { ogImage?: string } | undefined)?.ogImage || `${SITE_URL}/og-image.png`
+  );
+  const ogImageAlt = $derived(
+    (page.data as { ogImageAlt?: string } | undefined)?.ogImageAlt ||
+      'VAIL - Vision · Audio · Input · Language'
+  );
 
   afterNavigate(({ from }) => {
     if (!from) return;
@@ -155,6 +188,12 @@
 <svelte:head>
   <title>VAIL - Vision · Audio · Input · Language</title>
   <link rel="canonical" href={canonicalUrl} />
+  {#if isCoreRoute}
+    <link rel="alternate" hreflang="x-default" href={`${SITE_URL}/en${baseCorePath}`} />
+    {#each SUPPORTED_LOCALES as loc (loc)}
+      <link rel="alternate" hreflang={loc} href={`${SITE_URL}/${loc}${baseCorePath}`} />
+    {/each}
+  {/if}
   <meta name="theme-color" content="#0d0f12" />
   <meta property="og:site_name" content="VAIL" />
   <meta property="og:type" content="website" />
@@ -162,7 +201,7 @@
   <meta property="og:image" content={ogImageUrl} />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="VAIL - Vision · Audio · Input · Language" />
+  <meta property="og:image:alt" content={ogImageAlt} />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content={ogImageUrl} />
 </svelte:head>
@@ -178,7 +217,7 @@
 
   <header class="site-header">
     <nav class="nav" aria-label={i18n.t('nav-primary')}>
-      <a class="brand" href={resolve('/')} aria-label="VAIL">
+      <a class="brand" href={coreHref('')} aria-label="VAIL">
         <VailLogo class="brand-logo" decorative={true} />
       </a>
       {#if isSearchPage}
@@ -191,6 +230,7 @@
             class="input nav-search-input"
             type="search"
             bind:value={searchState.query}
+            onblur={() => searchState.reportMissingIfEmpty()}
             placeholder={i18n.t('nav-search-placeholder')}
             aria-label={i18n.t('nav-search-aria')}
           />
@@ -347,7 +387,7 @@
           {#if !isQuizPage}
             <a
               class="nav-btn"
-              href={resolve('/quiz')}
+              href={coreHref('quiz')}
               aria-label={i18n.t('nav-create-aria')}
               title={i18n.t('nav-create-aria')}
             >
@@ -359,7 +399,7 @@
           {/if}
           <a
             class="nav-btn"
-            href={resolve('/search')}
+            href={coreHref('search')}
             aria-label={i18n.t('nav-search-aria')}
             title={i18n.t('nav-search-aria')}
           >
@@ -386,7 +426,7 @@
     <span>·</span>
     <a
       class="footer-tag-link"
-      href={`${resolve('/w')}#V1*:A0:I-m/k/t:L-*(64)`}
+      href={`${resolve('/[[lang=locale]]/[category=category]', { lang: routeLocale ?? i18n.locale, category: 'w' })}#V1*:A0:I-m/k/t:L-*(64)`}
       title={i18n.t('search-inspect-tag')}
       aria-label={`${i18n.t('search-inspect-tag')}: V1*:A0:I-m/k/t:L-*(64)`}
     >

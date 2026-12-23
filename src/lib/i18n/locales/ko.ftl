@@ -154,8 +154,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = 목록 검색 - VAIL
 search-empty-title = 일치하는 항목이 없습니다
-search-empty-body = 원하는 항목을 찾을 수 없나요? GitHub의 registry.csv에 게임, 소프트웨어 또는 사물을 추가할 수 있습니다.
-search-empty-cta = GitHub에서 추가하기
+search-empty-body = 원하는 항목을 찾을 수 없나요?
+search-empty-cta = 직접 추가하기
 search-inspect-tag = VAIL 태그 살펴보기
 search-pagination = 페이지 매김
 search-prev = 이전
@@ -234,3 +234,39 @@ quiz-back = 뒤로
 quiz-start-over = 처음부터
 quiz-continue = 계속
 quiz-finish = 완료
+quiz-add-to-registry = 목록에 추가
+
+# Registry item & trait pages
+item-meta-desc = { $title } ({ $category }) VAIL 접근성 태그: { $vail }.
+item-edit-entry = GitHub에서 수정하기
+item-like-this-g = 비슷한 게임
+item-like-this-s = 비슷한 소프트웨어
+item-like-this-w = 비슷한 웹사이트
+item-like-this-v = 비슷한 서비스
+item-like-this-e = 비슷한 경험
+item-like-this-t = 비슷한 사물
+
+trait-across-categories = 전체 분류 ({ $count })
+trait-no-vision = 시각 필요 없음
+trait-optional-vision = 선택적 시각
+trait-low-vision = 낮은 시각 부담
+trait-assisted-vision = 시각 옵션
+trait-heavy-vision = 높은 시각 부담
+trait-no-audio = 청각 필요 없음
+trait-optional-audio = 선택적 청각
+trait-low-audio = 낮은 청각 부담
+trait-assisted-audio = 소리 옵션
+trait-heavy-audio = 높은 청각 부담
+trait-low-input = 낮은 조작 부담
+trait-assisted-input = 입력 옵션
+trait-heavy-input = 높은 조작 부담
+trait-no-language = 언어 필요 없음
+trait-optional-language = 선택적 언어
+trait-low-language = 기본 언어
+trait-assisted-language = 언어 옵션
+trait-heavy-language = 높은 언어 부담
+
+# Submit page
+submit-title = 목록에 추가
+submit-lead = GitHub의 registry.csv에 한 줄을 추가하고 pull request를 여세요.
+submit-open-github = GitHub에서 registry.csv 수정하기

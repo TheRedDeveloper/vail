@@ -154,8 +154,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = レジストリを検索 - VAIL
 search-empty-title = 一致する項目が見つかりません
-search-empty-body = お探しのものが見つかりませんか？GitHubの registry.csv にゲームやソフトウェア、ものを追加できます。
-search-empty-cta = GitHubで追加
+search-empty-body = お探しのものが見つかりませんか？
+search-empty-cta = 自分で追加する
 search-inspect-tag = VAILタグを確認
 search-pagination = ページ送り
 search-prev = 前へ
@@ -234,3 +234,39 @@ quiz-back = 戻る
 quiz-start-over = 最初から
 quiz-continue = 次へ
 quiz-finish = 完了
+quiz-add-to-registry = レジストリに追加
+
+# Registry item & trait pages
+item-meta-desc = { $title }（{ $category }）のVAILアクセシビリティタグ: { $vail }。
+item-edit-entry = GitHubで編集
+item-like-this-g = これに似たゲーム
+item-like-this-s = これに似たソフトウェア
+item-like-this-w = これに似たWebサイト
+item-like-this-v = これに似たサービス
+item-like-this-e = これに似た体験
+item-like-this-t = これに似たもの
+
+trait-across-categories = すべてのカテゴリ（{ $count }）
+trait-no-vision = 視覚は不要
+trait-optional-vision = 視覚は任意
+trait-low-vision = 視覚の負荷は低い
+trait-assisted-vision = 視覚オプションあり
+trait-heavy-vision = 視覚の負荷が高い
+trait-no-audio = 音は不要
+trait-optional-audio = 聴覚は任意
+trait-low-audio = 音声の負荷は低い
+trait-assisted-audio = 音声オプションあり
+trait-heavy-audio = 聴覚の負荷が高い
+trait-low-input = 操作の負荷が低い
+trait-assisted-input = 操作オプションあり
+trait-heavy-input = 操作の負荷が高い
+trait-no-language = 言語不要
+trait-optional-language = 言語は任意
+trait-low-language = 簡単な言葉
+trait-assisted-language = 言語オプションあり
+trait-heavy-language = 言語の負荷が高い
+
+# Submit page
+submit-title = レジストリに追加
+submit-lead = GitHubで registry.csv に1行追加して、プルリクエストを開いてください。
+submit-open-github = GitHubで registry.csv を編集

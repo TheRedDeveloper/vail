@@ -154,8 +154,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = Kayıtta Ara - VAIL
 search-empty-title = Eşleşen kayıt bulunamadı
-search-empty-body = Aradığını bulamıyor musun? GitHub üzerindeki registry.csv dosyasına bir oyun, yazılım veya şey ekleyebilirsin.
-search-empty-cta = GitHub'da Ekle
+search-empty-body = Aradığını bulamıyor musun?
+search-empty-cta = Kendin ekle
 search-inspect-tag = VAIL etiketini incele
 search-pagination = Sayfalama
 search-prev = Önceki
@@ -234,3 +234,39 @@ quiz-back = Geri
 quiz-start-over = Baştan Başla
 quiz-continue = Devam Et
 quiz-finish = Bitir
+quiz-add-to-registry = Kayda ekle
+
+# Registry item & trait pages
+item-meta-desc = { $title } ({ $category }) VAIL erişilebilirlik etiketi: { $vail }.
+item-edit-entry = GitHub'da düzenle
+item-like-this-g = Bunun gibi oyunlar
+item-like-this-s = Bunun gibi yazılımlar
+item-like-this-w = Bunun gibi web siteleri
+item-like-this-v = Bunun gibi hizmetler
+item-like-this-e = Bunun gibi deneyimler
+item-like-this-t = Bunun gibi şeyler
+
+trait-across-categories = Tüm kategorilerde ({ $count })
+trait-no-vision = Görme gerekmez
+trait-optional-vision = İsteğe bağlı görme
+trait-low-vision = Düşük görme gereksinimi
+trait-assisted-vision = Görme seçenekleri
+trait-heavy-vision = Yüksek görme gereksinimi
+trait-no-audio = Ses gerekmez
+trait-optional-audio = İsteğe bağlı işitme
+trait-low-audio = Düşük işitme gereksinimi
+trait-assisted-audio = Ses seçenekleri
+trait-heavy-audio = Yüksek işitme gereksinimi
+trait-low-input = Düşük kontrol gereksinimi
+trait-assisted-input = Kontrol seçenekleri
+trait-heavy-input = Yüksek kontrol gereksinimi
+trait-no-language = Dil gerektirmez
+trait-optional-language = İsteğe bağlı dil
+trait-low-language = Temel dil
+trait-assisted-language = Dil seçenekleri
+trait-heavy-language = Yüksek dil gereksinimi
+
+# Submit page
+submit-title = Kayda Ekle
+submit-lead = GitHub'daki registry.csv dosyasına bir satır ekle ve bir pull request aç.
+submit-open-github = registry.csv dosyasını GitHub'da düzenle

@@ -154,8 +154,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = Tìm trong danh mục - VAIL
 search-empty-title = Không tìm thấy mục nào phù hợp
-search-empty-body = Không thấy thứ bạn cần? Bạn có thể thêm trò chơi, phần mềm hoặc thứ gì đó vào registry.csv trên GitHub.
-search-empty-cta = Thêm trên GitHub
+search-empty-body = Không thấy thứ bạn cần?
+search-empty-cta = Tự thêm
 search-inspect-tag = Xem thẻ VAIL
 search-pagination = Phân trang
 search-prev = Trước
@@ -234,3 +234,39 @@ quiz-back = Quay lại
 quiz-start-over = Làm lại từ đầu
 quiz-continue = Tiếp tục
 quiz-finish = Hoàn tất
+quiz-add-to-registry = Thêm vào danh mục
+
+# Registry item & trait pages
+item-meta-desc = Thẻ trợ năng VAIL của { $title } ({ $category }): { $vail }.
+item-edit-entry = Chỉnh sửa trên GitHub
+item-like-this-g = Trò chơi tương tự
+item-like-this-s = Phần mềm tương tự
+item-like-this-w = Trang web tương tự
+item-like-this-v = Dịch vụ tương tự
+item-like-this-e = Trải nghiệm tương tự
+item-like-this-t = Thứ tương tự
+
+trait-across-categories = Trên mọi danh mục ({ $count })
+trait-no-vision = Không cần thị giác
+trait-optional-vision = Thị giác tùy chọn
+trait-low-vision = Yêu cầu thị giác thấp
+trait-assisted-vision = Tùy chọn thị giác
+trait-heavy-vision = Yêu cầu thị giác cao
+trait-no-audio = Không cần âm thanh
+trait-optional-audio = Thính giác tùy chọn
+trait-low-audio = Yêu cầu thính giác thấp
+trait-assisted-audio = Tùy chọn âm thanh
+trait-heavy-audio = Yêu cầu thính giác cao
+trait-low-input = Yêu cầu thao tác thấp
+trait-assisted-input = Tùy chọn thao tác
+trait-heavy-input = Yêu cầu thao tác cao
+trait-no-language = Không dùng ngôn ngữ
+trait-optional-language = Ngôn ngữ tùy chọn
+trait-low-language = Ngôn ngữ cơ bản
+trait-assisted-language = Tùy chọn ngôn ngữ
+trait-heavy-language = Yêu cầu ngôn ngữ cao
+
+# Submit page
+submit-title = Thêm vào danh mục
+submit-lead = Thêm một dòng vào registry.csv trên GitHub và mở một pull request.
+submit-open-github = Chỉnh sửa registry.csv trên GitHub

@@ -205,7 +205,12 @@
     return `${v}:${a}:${i}:${l}`;
   });
 
-  const explainerPath = $derived(`${resolve(`/${categoryChoice ?? 't'}`)}#${generatedTag}`);
+  const explainerPath = $derived(
+    `${resolve('/[[lang=locale]]/[category=category]', { lang: i18n.locale, category: categoryChoice ?? 't' })}#${generatedTag}`
+  );
+  const submitPath = $derived(
+    `${resolve('/[[lang=locale]]/submit', { lang: i18n.locale })}#${categoryChoice ?? 't'}=${generatedTag}`
+  );
 
   const SNIPPET_PALETTES: Record<
     ThemePreference,
@@ -1033,6 +1038,8 @@
       >
         {isLastQuestion ? i18n.t('quiz-finish') : i18n.t('quiz-continue')}
       </button>
+    {:else}
+      <a class="btn" href={submitPath}>{i18n.t('quiz-add-to-registry')}</a>
     {/if}
   </div>
 </div>

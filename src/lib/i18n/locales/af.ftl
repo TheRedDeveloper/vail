@@ -157,8 +157,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = Soek in Register - VAIL
 search-empty-title = Geen passende inskrywings gevind nie
-search-empty-body = Kry jy nie wat jy soek nie? Jy kan 'n speletjie, sagteware of ding by registry.csv op GitHub voeg.
-search-empty-cta = Voeg by op GitHub
+search-empty-body = Kry jy nie wat jy soek nie?
+search-empty-cta = Voeg dit self by
 search-inspect-tag = Bekyk VAIL-etiket
 search-pagination = Bladsynavigasie
 search-prev = Vorige
@@ -237,3 +237,39 @@ quiz-back = Terug
 quiz-start-over = Begin oor
 quiz-continue = Gaan voort
 quiz-finish = Voltooi
+quiz-add-to-registry = Voeg by register
+
+# Registry item & trait pages
+item-meta-desc = { $title } ({ $category }) VAIL-toeganklikheidsetiket: { $vail }.
+item-edit-entry = Wysig op GitHub
+item-like-this-g = Soortgelyke speletjies
+item-like-this-s = Soortgelyke sagteware
+item-like-this-w = Soortgelyke webwerwe
+item-like-this-v = Soortgelyke dienste
+item-like-this-e = Soortgelyke ervarings
+item-like-this-t = Soortgelyke dinge
+
+trait-across-categories = Oor kategorieë heen ({ $count })
+trait-no-vision = Geen sig nodig nie
+trait-optional-vision = Opsionele sig
+trait-low-vision = Min sig nodig
+trait-assisted-vision = Sigopsies
+trait-heavy-vision = Hoë sigvereistes
+trait-no-audio = Geen gehoor nodig nie
+trait-optional-audio = Opsionele gehoor
+trait-low-audio = Min gehoor nodig
+trait-assisted-audio = Klankopsies
+trait-heavy-audio = Goeie gehoor nodig
+trait-low-input = Eenvoudige kontroles
+trait-assisted-input = Toevoeropsies
+trait-heavy-input = Veeleisende kontroles
+trait-no-language = Taalvry
+trait-optional-language = Opsionele taal
+trait-low-language = Eenvoudige taal
+trait-assisted-language = Taalopsies
+trait-heavy-language = Moeilike taal
+
+# Submit page
+submit-title = Voeg by Register
+submit-lead = Voeg 'n reël by registry.csv op GitHub en open 'n trekversoek.
+submit-open-github = Wysig registry.csv op GitHub

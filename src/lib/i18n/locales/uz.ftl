@@ -168,8 +168,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = Reyestrdan qidirish - VAIL
 search-empty-title = Mos keladigan yozuvlar topilmadi
-search-empty-body = Kerakli narsani topa olmayapsanmi? GitHub'dagi registry.csv fayliga o'yin, dastur yoki narsa qo'shishing mumkin.
-search-empty-cta = GitHub'da qo'shish
+search-empty-body = Kerakli narsani topa olmayapsanmi?
+search-empty-cta = O'zing qo'sh
 search-inspect-tag = VAIL tegini ko'rish
 search-pagination = Sahifalash
 search-prev = Oldingi
@@ -294,3 +294,39 @@ quiz-back = Orqaga
 quiz-start-over = Qaytadan boshlash
 quiz-continue = Davom etish
 quiz-finish = Tugatish
+quiz-add-to-registry = Reyestrga qo'shish
+
+# Registry item & trait pages
+item-meta-desc = { $title } ({ $category }) VAIL qulaylik tegi: { $vail }.
+item-edit-entry = GitHub'da tahrirlash
+item-like-this-g = Bunga o'xshash o'yinlar
+item-like-this-s = Bunga o'xshash dasturlar
+item-like-this-w = Bunga o'xshash veb-saytlar
+item-like-this-v = Bunga o'xshash xizmatlar
+item-like-this-e = Bunga o'xshash tajribalar
+item-like-this-t = Bunga o'xshash narsalar
+
+trait-across-categories = Barcha toifalarda ({ $count })
+trait-no-vision = Ko'rish kerak emas
+trait-optional-vision = Ixtiyoriy ko'rish
+trait-low-vision = Past ko'rish talabi
+trait-assisted-vision = Ko'rish parametrlari
+trait-heavy-vision = Yuqori ko'rish talabi
+trait-no-audio = Ovoz kerak emas
+trait-optional-audio = Ixtiyoriy eshitish
+trait-low-audio = Past eshitish talabi
+trait-assisted-audio = Ovoz parametrlari
+trait-heavy-audio = Yuqori eshitish talabi
+trait-low-input = Past kiritish talabi
+trait-assisted-input = Kiritish parametrlari
+trait-heavy-input = Yuqori kiritish talabi
+trait-no-language = Tilsiz
+trait-optional-language = Ixtiyoriy til
+trait-low-language = Oddiy til
+trait-assisted-language = Til parametrlari
+trait-heavy-language = Yuqori til talabi
+
+# Submit page
+submit-title = Reyestrga qo'shish
+submit-lead = GitHub'dagi registry.csv fayliga bitta qator qo'sh va pull request och.
+submit-open-github = GitHub'da registry.csv faylini tahrirlash

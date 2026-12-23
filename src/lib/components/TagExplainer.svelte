@@ -18,9 +18,10 @@
     categoryLabel: string;
     categorySlug: CategorySlug;
     ready?: boolean;
+    center?: boolean;
   }
 
-  let { tag, categoryLabel, categorySlug, ready = false }: Props = $props();
+  let { tag, categoryLabel, categorySlug, ready = false, center = false }: Props = $props();
 
   const parsed = $derived.by(() => {
     void i18n.locale;
@@ -35,13 +36,13 @@
   const exampleHref = $derived.by(() => {
     if (!exampleTag) return '#';
     const slug = CATEGORY_SLUGS.includes(categorySlug) ? categorySlug : 't';
-    return `${resolve(`/${slug}`)}#${exampleTag}`;
+    return `${resolve('/[[lang=locale]]/[category=category]', { lang: i18n.locale, category: slug })}#${exampleTag}`;
   });
 </script>
 
 {#if ready}
   <section class="explainer">
-    <div class="explainer-header">
+    <div class="explainer-header" class:centered={center}>
       {#if tag}
         <div class="tag-display">
           <VailTag {tag} size="lg" />
@@ -69,7 +70,7 @@
             <code>{i18n.t('explainer-expected-format')}</code>
           </p>
           <p>
-            <a href={resolve('/')}>{i18n.t('explainer-read-overview')}</a>
+            <a href={resolve('/[[lang=locale]]', { lang: i18n.locale })}>{i18n.t('explainer-read-overview')}</a>
           </p>
         </div>
       {:else}
@@ -112,6 +113,11 @@
     display: flex;
     flex-direction: column;
     gap: 0.75rem;
+  }
+
+  .explainer-header.centered {
+    align-items: center;
+    text-align: center;
   }
 
   .explainer-header h1,

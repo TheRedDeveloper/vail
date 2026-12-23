@@ -237,8 +237,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = Cuardaigh sa Chlárlann - VAIL
 search-empty-title = Níor aimsíodh aon iontráil chomhoiriúnach
-search-empty-body = Nach bhfaigheann tú an méid atá uait? Is féidir leat cluiche, bogearra nó rud a chur le registry.csv ar GitHub.
-search-empty-cta = Cuir ar GitHub
+search-empty-body = Nach bhfaigheann tú an méid atá uait?
+search-empty-cta = Cuir tú féin leis é
 search-inspect-tag = Scrúdaigh clib VAIL
 search-pagination = Leathanú
 search-prev = Roimhe seo
@@ -390,3 +390,39 @@ quiz-back = Ar ais
 quiz-start-over = Tosaigh as an nua
 quiz-continue = Lean ar aghaidh
 quiz-finish = Críochnaigh
+quiz-add-to-registry = Cuir leis an gclárlann
+
+# Registry item & trait pages
+item-meta-desc = { $title } ({ $category }) clib inrochtaineachta VAIL: { $vail }.
+item-edit-entry = Cuir in eagar ar GitHub
+item-like-this-g = Cluichí mar seo
+item-like-this-s = Bogearraí mar seo
+item-like-this-w = Suíomhanna gréasáin mar seo
+item-like-this-v = Seirbhísí mar seo
+item-like-this-e = Eispéiris mar seo
+item-like-this-t = Rudaí mar seo
+
+trait-across-categories = Thar na catagóirí ({ $count })
+trait-no-vision = Ní gá radharc
+trait-optional-vision = Radharc roghnach
+trait-low-vision = Bunradharc
+trait-assisted-vision = Roghanna radhairc
+trait-heavy-vision = Éileamh ard radhairc
+trait-no-audio = Ní gá fuaim
+trait-optional-audio = Éisteacht roghnach
+trait-low-audio = Éileamh íseal fuaime
+trait-assisted-audio = Roghanna fuaime
+trait-heavy-audio = Teastaíonn éisteacht mhaith
+trait-low-input = Éileamh íseal ar ionchur
+trait-assisted-input = Roghanna ionchuir
+trait-heavy-input = Éileamh ard ar ionchur
+trait-no-language = Gan teanga
+trait-optional-language = Teanga roghnach
+trait-low-language = Teanga shimplí
+trait-assisted-language = Roghanna teanga
+trait-heavy-language = Teanga dhúshlánach
+
+# Submit page
+submit-title = Cuir leis an gClárlann
+submit-lead = Cuir líne le registry.csv ar GitHub agus oscail iarratas tarraingthe.
+submit-open-github = Cuir registry.csv in eagar ar GitHub

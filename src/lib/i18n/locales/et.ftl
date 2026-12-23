@@ -157,8 +157,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = Otsi registrist - VAIL
 search-empty-title = Sobivaid kirjeid ei leitud
-search-empty-body = Ei leia otsitut? Saad lisada mängu, tarkvara või asja faili registry.csv GitHubis.
-search-empty-cta = Lisa GitHubis
+search-empty-body = Ei leia otsitut?
+search-empty-cta = Lisa see ise
 search-inspect-tag = Uuri VAIL-silti
 search-pagination = Leheküljed
 search-prev = Eelmine
@@ -265,3 +265,39 @@ quiz-back = Tagasi
 quiz-start-over = Alusta uuesti
 quiz-continue = Jätka
 quiz-finish = Lõpeta
+quiz-add-to-registry = Lisa registrisse
+
+# Registry item & trait pages
+item-meta-desc = { $title } ({ $category }) VAIL-i ligipääsetavuse silt: { $vail }.
+item-edit-entry = Muuda GitHubis
+item-like-this-g = Sarnased mängud
+item-like-this-s = Sarnane tarkvara
+item-like-this-w = Sarnased veebilehed
+item-like-this-v = Sarnased teenused
+item-like-this-e = Sarnased kogemused
+item-like-this-t = Sarnased asjad
+
+trait-across-categories = Kategooriate üleselt ({ $count })
+trait-no-vision = Nägemine pole vajalik
+trait-optional-vision = Nägemine on valikuline
+trait-low-vision = Madal nägemisnõue
+trait-assisted-vision = Nägemisvalikud
+trait-heavy-vision = Kõrge nägemisnõue
+trait-no-audio = Kuulmine pole vajalik
+trait-optional-audio = Kuulmine on valikuline
+trait-low-audio = Madal kuulmisnõue
+trait-assisted-audio = Helivalikud
+trait-heavy-audio = Kõrge kuulmisnõue
+trait-low-input = Lihtne juhtimine
+trait-assisted-input = Sisendvalikud
+trait-heavy-input = Pingeline juhtimine
+trait-no-language = Ilma keeleta
+trait-optional-language = Keel on valikuline
+trait-low-language = Lihtne keel
+trait-assisted-language = Keelevalikud
+trait-heavy-language = Nõudlik keel
+
+# Submit page
+submit-title = Lisa registrisse
+submit-lead = Lisa rida faili registry.csv GitHubis ja ava pull request.
+submit-open-github = Muuda faili registry.csv GitHubis

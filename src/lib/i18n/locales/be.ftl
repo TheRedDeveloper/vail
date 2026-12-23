@@ -176,8 +176,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = Пошук у рэестры - VAIL
 search-empty-title = Адпаведных запісаў не знойдзена
-search-empty-body = Не можаш знайсці тое, што шукаеш? Можаш дадаць гульню, праграму або рэч у registry.csv на GitHub.
-search-empty-cta = Дадаць на GitHub
+search-empty-body = Не можаш знайсці тое, што шукаеш?
+search-empty-cta = Дадаць самастойна
 search-inspect-tag = Праглядзець метку VAIL
 search-pagination = Старонкі
 search-prev = Папярэдняя
@@ -277,3 +277,39 @@ quiz-back = Назад
 quiz-start-over = Пачаць спачатку
 quiz-continue = Працягнуць
 quiz-finish = Завяршыць
+quiz-add-to-registry = Дадаць у рэестр
+
+# Registry item & trait pages
+item-meta-desc = Метка даступнасці VAIL для { $title } ({ $category }): { $vail }.
+item-edit-entry = Рэдагаваць на GitHub
+item-like-this-g = Падобныя гульні
+item-like-this-s = Падобныя праграмы
+item-like-this-w = Падобныя сайты
+item-like-this-v = Падобныя сэрвісы
+item-like-this-e = Падобны досвед
+item-like-this-t = Падобныя рэчы
+
+trait-across-categories = Па ўсіх катэгорыях ({ $count })
+trait-no-vision = Зрок не патрэбны
+trait-optional-vision = Зрок неабавязковы
+trait-low-vision = Нізкія патрабаванні да зроку
+trait-assisted-vision = Опцыі для зроку
+trait-heavy-vision = Высокія патрабаванні да зроку
+trait-no-audio = Слых не патрэбны
+trait-optional-audio = Слых неабавязковы
+trait-low-audio = Нізкія патрабаванні да слыху
+trait-assisted-audio = Опцыі для гуку
+trait-heavy-audio = Высокія патрабаванні да слыху
+trait-low-input = Простае кіраванне
+trait-assisted-input = Опцыі ўводу
+trait-heavy-input = Інтэнсіўнае кіраванне
+trait-no-language = Без мовы
+trait-optional-language = Мова неабавязковая
+trait-low-language = Простая мова
+trait-assisted-language = Моўныя опцыі
+trait-heavy-language = Складаная мова
+
+# Submit page
+submit-title = Дадаць у рэестр
+submit-lead = Дадай радок у registry.csv на GitHub і адкрый pull request.
+submit-open-github = Рэдагаваць registry.csv на GitHub

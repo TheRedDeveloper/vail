@@ -164,8 +164,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = Որոնել գրանցամատյանում - VAIL
 search-empty-title = Համապատասխան գրառումներ չեն գտնվել
-search-empty-body = Չե՞ս գտնում այն, ինչ փնտրում ես։ Կարող ես ավելացնել խաղ, ծրագիր կամ բան GitHub-ի registry.csv ֆայլում։
-search-empty-cta = Ավելացնել GitHub-ում
+search-empty-body = Չե՞ս գտնում այն, ինչ փնտրում ես։
+search-empty-cta = Ինքդ ավելացրու
 search-inspect-tag = Դիտել VAIL պիտակը
 search-pagination = Էջավորում
 search-prev = Նախորդ
@@ -258,3 +258,39 @@ quiz-back = Հետ
 quiz-start-over = Սկսել նորից
 quiz-continue = Շարունակել
 quiz-finish = Ավարտել
+quiz-add-to-registry = Ավելացնել գրանցամատյանում
+
+# Registry item & trait pages
+item-meta-desc = { $title } ({ $category }) VAIL հասանելիության պիտակ՝ { $vail }։
+item-edit-entry = Խմբագրել GitHub-ում
+item-like-this-g = Նման խաղեր
+item-like-this-s = Նման ծրագրեր
+item-like-this-w = Նման կայքեր
+item-like-this-v = Նման ծառայություններ
+item-like-this-e = Նման փորձառություններ
+item-like-this-t = Նման բաներ
+
+trait-across-categories = Բոլոր կատեգորիաներում ({ $count })
+trait-no-vision = Տեսողություն պետք չէ
+trait-optional-vision = Լրացուցիչ տեսողություն
+trait-low-vision = Տեսողության ցածր պահանջ
+trait-assisted-vision = Տեսողության ընտրանքներ
+trait-heavy-vision = Տեսողության բարձր պահանջ
+trait-no-audio = Ձայն պետք չէ
+trait-optional-audio = Լրացուցիչ լսողություն
+trait-low-audio = Ձայնի ցածր պահանջ
+trait-assisted-audio = Ձայնի ընտրանքներ
+trait-heavy-audio = Ձայնի բարձր պահանջ
+trait-low-input = Մուտքագրման ցածր պահանջ
+trait-assisted-input = Մուտքագրման ընտրանքներ
+trait-heavy-input = Մուտքագրման բարձր պահանջ
+trait-no-language = Առանց լեզվի
+trait-optional-language = Լրացուցիչ լեզու
+trait-low-language = Պարզ լեզու
+trait-assisted-language = Լեզվական ընտրանքներ
+trait-heavy-language = Բարդ լեզու
+
+# Submit page
+submit-title = Ավելացնել գրանցամատյանում
+submit-lead = Ավելացրու տող GitHub-ի registry.csv ֆայլում և բացիր pull request։
+submit-open-github = Խմբագրել registry.csv-ը GitHub-ում

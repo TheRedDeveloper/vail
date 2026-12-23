@@ -162,8 +162,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = Søg i registret - VAIL
 search-empty-title = Ingen matchende opslag fundet
-search-empty-body = Kan du ikke finde det, du leder efter? Du kan tilføje et spil, software eller en ting til registry.csv på GitHub.
-search-empty-cta = Tilføj på GitHub
+search-empty-body = Kan du ikke finde det, du leder efter?
+search-empty-cta = Tilføj det selv
 search-inspect-tag = Undersøg VAIL-tag
 search-pagination = Sideinddeling
 search-prev = Forrige
@@ -246,3 +246,39 @@ quiz-back = Tilbage
 quiz-start-over = Start forfra
 quiz-continue = Fortsæt
 quiz-finish = Afslut
+quiz-add-to-registry = Tilføj til registret
+
+# Registry item & trait pages
+item-meta-desc = VAIL-tilgængelighedstag for { $title } ({ $category }): { $vail }.
+item-edit-entry = Rediger på GitHub
+item-like-this-g = Lignende spil
+item-like-this-s = Lignende software
+item-like-this-w = Lignende websteder
+item-like-this-v = Lignende tjenester
+item-like-this-e = Lignende oplevelser
+item-like-this-t = Lignende ting
+
+trait-across-categories = På tværs af kategorier ({ $count })
+trait-no-vision = Intet syn påkrævet
+trait-optional-vision = Valgfrit syn
+trait-low-vision = Lave synskrav
+trait-assisted-vision = Synsindstillinger
+trait-heavy-vision = Høje synskrav
+trait-no-audio = Ingen hørelse påkrævet
+trait-optional-audio = Valgfri hørelse
+trait-low-audio = Lavt krav til hørelse
+trait-assisted-audio = Lydindstillinger
+trait-heavy-audio = Højt krav til hørelse
+trait-low-input = Enkel styring
+trait-assisted-input = Styringsindstillinger
+trait-heavy-input = Intensiv styring
+trait-no-language = Uden sprog
+trait-optional-language = Valgfrit sprog
+trait-low-language = Enkelt sprog
+trait-assisted-language = Sprogindstillinger
+trait-heavy-language = Tungt sprog
+
+# Submit page
+submit-title = Tilføj til registret
+submit-lead = Tilføj en linje til registry.csv på GitHub, og åbn en pull request.
+submit-open-github = Rediger registry.csv på GitHub

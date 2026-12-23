@@ -154,8 +154,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = Rechercher dans le répertoire - VAIL
 search-empty-title = Aucune entrée correspondante
-search-empty-body = Tu ne trouves pas ce qu'il te faut ? Tu peux ajouter un jeu, un logiciel ou une chose à registry.csv sur GitHub.
-search-empty-cta = Ajouter sur GitHub
+search-empty-body = Tu ne trouves pas ce qu'il te faut ?
+search-empty-cta = Ajoute-le toi-même
 search-inspect-tag = Inspecter le tag VAIL
 search-pagination = Pagination
 search-prev = Précédent
@@ -237,3 +237,39 @@ quiz-back = Retour
 quiz-start-over = Recommencer
 quiz-continue = Continuer
 quiz-finish = Terminer
+quiz-add-to-registry = Ajouter au répertoire
+
+# Registry item & trait pages
+item-meta-desc = { $title } ({ $category }) — tag d'accessibilité VAIL : { $vail }.
+item-edit-entry = Modifier sur GitHub
+item-like-this-g = Jeux similaires
+item-like-this-s = Logiciels similaires
+item-like-this-w = Sites web similaires
+item-like-this-v = Services similaires
+item-like-this-e = Expériences similaires
+item-like-this-t = Choses similaires
+
+trait-across-categories = Toutes catégories ({ $count })
+trait-no-vision = Pas besoin de la vue
+trait-optional-vision = Vue optionnelle
+trait-low-vision = Vue basique
+trait-assisted-vision = Options visuelles
+trait-heavy-vision = Demande beaucoup à la vue
+trait-no-audio = Pas besoin du son
+trait-optional-audio = Son optionnel
+trait-low-audio = Écoute basique
+trait-assisted-audio = Options sonores
+trait-heavy-audio = Demande une bonne audition
+trait-low-input = Contrôles simples
+trait-assisted-input = Options de contrôle
+trait-heavy-input = Contrôles exigeants
+trait-no-language = Sans langue
+trait-optional-language = Langue optionnelle
+trait-low-language = Langue simple
+trait-assisted-language = Options de langue
+trait-heavy-language = Langue exigeante
+
+# Submit page
+submit-title = Ajouter au répertoire
+submit-lead = Ajoute une ligne à registry.csv sur GitHub et ouvre une pull request.
+submit-open-github = Modifier registry.csv sur GitHub

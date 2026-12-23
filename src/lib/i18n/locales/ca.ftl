@@ -157,8 +157,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = Cerca al registre - VAIL
 search-empty-title = No s'han trobat entrades coincidents
-search-empty-body = No trobes el que busques? Pots afegir un joc, programari o cosa a registry.csv a GitHub.
-search-empty-cta = Afegeix a GitHub
+search-empty-body = No trobes el que busques?
+search-empty-cta = Afegeix-ho tu mateix
 search-inspect-tag = Inspecciona l'etiqueta VAIL
 search-pagination = Paginació
 search-prev = Anterior
@@ -247,3 +247,39 @@ quiz-back = Enrere
 quiz-start-over = Torna a començar
 quiz-continue = Continua
 quiz-finish = Finalitza
+quiz-add-to-registry = Afegeix al registre
+
+# Registry item & trait pages
+item-meta-desc = Etiqueta d'accessibilitat VAIL de { $title } ({ $category }): { $vail }.
+item-edit-entry = Edita a GitHub
+item-like-this-g = Jocs similars
+item-like-this-s = Programari similar
+item-like-this-w = Llocs web similars
+item-like-this-v = Serveis similars
+item-like-this-e = Experiències similars
+item-like-this-t = Coses similars
+
+trait-across-categories = En totes les categories ({ $count })
+trait-no-vision = No cal vista
+trait-optional-vision = Vista opcional
+trait-low-vision = Baixa exigència visual
+trait-assisted-vision = Opcions de visió
+trait-heavy-vision = Alta exigència visual
+trait-no-audio = No cal oïda
+trait-optional-audio = Oïda opcional
+trait-low-audio = Baixa exigència auditiva
+trait-assisted-audio = Opcions de so
+trait-heavy-audio = Alta exigència auditiva
+trait-low-input = Controls senzills
+trait-assisted-input = Opcions d'entrada
+trait-heavy-input = Controls intensos
+trait-no-language = Sense llenguatge
+trait-optional-language = Llenguatge opcional
+trait-low-language = Llenguatge bàsic
+trait-assisted-language = Opcions de llenguatge
+trait-heavy-language = Llenguatge exigent
+
+# Submit page
+submit-title = Afegeix al registre
+submit-lead = Afegeix una línia a registry.csv a GitHub i obre una pull request.
+submit-open-github = Edita registry.csv a GitHub

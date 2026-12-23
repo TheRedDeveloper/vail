@@ -151,8 +151,8 @@ extra-lang-list = toki: { $list }.
 # Search page
 search-title = lipu alasa - VAIL
 search-empty-title = mi ken ala lukin e ijo sina
-search-empty-body = sina ken ala lukin e ijo wile sina anu seme? sina ken pana e musi, e ilo, anu e ijo tawa registry.csv lon GitHub.
-search-empty-cta = o pana lon GitHub
+search-empty-body = sina ken ala lukin e ijo wile sina anu seme?
+search-empty-cta = o pana e ona
 search-inspect-tag = o lukin e sitelen VAIL
 search-pagination = kipisi lipu
 search-prev = pini
@@ -225,6 +225,42 @@ quiz-back = o monsi
 quiz-start-over = o sin
 quiz-continue = o tawa
 quiz-finish = o pini
+quiz-add-to-registry = o pana tawa lipu
+
+# Registry item & trait pages
+item-meta-desc = sitelen VAIL pi { $title } ({ $category }): { $vail }.
+item-edit-entry = o ante lon GitHub
+item-like-this-g = musi sama ni
+item-like-this-s = ilo sama ni
+item-like-this-w = lipu linluwi sama ni
+item-like-this-v = pali sama ni
+item-like-this-e = pilin ma sama ni
+item-like-this-t = ijo sama ni
+
+trait-across-categories = lon kulupu ale ({ $count })
+trait-no-vision = wile ala e lukin
+trait-optional-vision = lukin li ken taso
+trait-low-vision = wile lili e lukin
+trait-assisted-vision = nasin pi pona lukin
+trait-heavy-vision = wile suli e lukin
+trait-no-audio = wile ala e kute
+trait-optional-audio = kute li ken taso
+trait-low-audio = wile lili e kute
+trait-assisted-audio = nasin pi pona kute
+trait-heavy-audio = wile suli e kute
+trait-low-input = wile lili e luka
+trait-assisted-input = nasin pi pona luka
+trait-heavy-input = wile suli e luka
+trait-no-language = nimi ala
+trait-optional-language = toki li ken taso
+trait-low-language = toki lili
+trait-assisted-language = nasin pi pona toki
+trait-heavy-language = wile suli e toki
+
+# Submit page
+submit-title = o pana tawa lipu
+submit-lead = o pana e linja tawa registry.csv lon GitHub, o pali e lipu Pull Request.
+submit-open-github = o ante e registry.csv lon GitHub
 
 # Language name overrides (Toki Pona lacks browser CLDR data)
 lang-aa = toki Apale

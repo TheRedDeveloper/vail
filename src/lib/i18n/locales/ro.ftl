@@ -164,8 +164,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = Caută în registru - VAIL
 search-empty-title = Nu s-au găsit intrări potrivite
-search-empty-body = Nu găsești ce ai nevoie? Poți adăuga un joc, un software sau un lucru în registry.csv pe GitHub.
-search-empty-cta = Adaugă pe GitHub
+search-empty-body = Nu găsești ce ai nevoie?
+search-empty-cta = Adaugă chiar tu
 search-inspect-tag = Inspectează eticheta VAIL
 search-pagination = Paginare
 search-prev = Înapoi
@@ -248,3 +248,39 @@ quiz-back = Înapoi
 quiz-start-over = Începe din nou
 quiz-continue = Continuă
 quiz-finish = Finalizează
+quiz-add-to-registry = Adaugă în registru
+
+# Registry item & trait pages
+item-meta-desc = { $title } ({ $category }) – etichetă de accesibilitate VAIL: { $vail }.
+item-edit-entry = Editează pe GitHub
+item-like-this-g = Jocuri ca acesta
+item-like-this-s = Software ca acesta
+item-like-this-w = Site-uri web ca acesta
+item-like-this-v = Servicii ca acesta
+item-like-this-e = Experiențe ca aceasta
+item-like-this-t = Lucruri ca acesta
+
+trait-across-categories = În toate categoriile ({ $count })
+trait-no-vision = Fără nevoie de vedere
+trait-optional-vision = Vedere opțională
+trait-low-vision = Cerințe vizuale reduse
+trait-assisted-vision = Opțiuni de vedere
+trait-heavy-vision = Cerințe vizuale ridicate
+trait-no-audio = Fără nevoie de sunet
+trait-optional-audio = Auz opțional
+trait-low-audio = Cerințe reduse de auz
+trait-assisted-audio = Opțiuni de sunet
+trait-heavy-audio = Cerințe ridicate de auz
+trait-low-input = Cerințe reduse de control
+trait-assisted-input = Opțiuni de control
+trait-heavy-input = Cerințe ridicate de control
+trait-no-language = Fără limbă
+trait-optional-language = Limbă opțională
+trait-low-language = Limbă de bază
+trait-assisted-language = Opțiuni de limbă
+trait-heavy-language = Cerințe ridicate de limbă
+
+# Submit page
+submit-title = Adaugă în registru
+submit-lead = Adaugă un rând în registry.csv pe GitHub și deschide un pull request.
+submit-open-github = Editează registry.csv pe GitHub

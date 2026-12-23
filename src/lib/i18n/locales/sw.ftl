@@ -241,8 +241,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = Tafuta kwenye Rejista - VAIL
 search-empty-title = Hakuna maingizo yanayolingana yaliyopatikana
-search-empty-body = Hupati unachotafuta? Unaweza kuongeza mchezo, programu, au kitu kwenye registry.csv kwenye GitHub.
-search-empty-cta = Ongeza kwenye GitHub
+search-empty-body = Hupati unachotafuta?
+search-empty-cta = Kiongeze mwenyewe
 search-inspect-tag = Kagua lebo ya VAIL
 search-pagination = Mpangilio wa kurasa
 search-prev = Iliyotangulia
@@ -357,3 +357,39 @@ quiz-back = Rudi
 quiz-start-over = Anza upya
 quiz-continue = Endelea
 quiz-finish = Maliza
+quiz-add-to-registry = Ongeza kwenye rejista
+
+# Registry item & trait pages
+item-meta-desc = Lebo ya ufikivu ya VAIL ya { $title } ({ $category }): { $vail }.
+item-edit-entry = Hariri kwenye GitHub
+item-like-this-g = Michezo kama huu
+item-like-this-s = Programu kama hii
+item-like-this-w = Tovuti kama hii
+item-like-this-v = Huduma kama hii
+item-like-this-e = Hali za matumizi kama hii
+item-like-this-t = Vitu kama hiki
+
+trait-across-categories = Katika kategoria zote ({ $count })
+trait-no-vision = Haihitaji kuona
+trait-optional-vision = Kuona ni hiari
+trait-low-vision = Hitaji dogo la kuona
+trait-assisted-vision = Chaguo za kuona
+trait-heavy-vision = Hitaji kubwa la kuona
+trait-no-audio = Haihitaji sauti
+trait-optional-audio = Kusikia ni hiari
+trait-low-audio = Hitaji dogo la kusikia
+trait-assisted-audio = Chaguo za sauti
+trait-heavy-audio = Hitaji kubwa la kusikia
+trait-low-input = Hitaji dogo la uingizaji
+trait-assisted-input = Chaguo za uingizaji
+trait-heavy-input = Hitaji kubwa la uingizaji
+trait-no-language = Haina lugha
+trait-optional-language = Lugha ni hiari
+trait-low-language = Lugha rahisi
+trait-assisted-language = Chaguo za lugha
+trait-heavy-language = Hitaji kubwa la lugha
+
+# Submit page
+submit-title = Ongeza kwenye Rejista
+submit-lead = Ongeza mstari kwenye registry.csv kwenye GitHub na ufungue pull request.
+submit-open-github = Hariri registry.csv kwenye GitHub

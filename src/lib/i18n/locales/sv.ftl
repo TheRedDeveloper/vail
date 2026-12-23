@@ -166,8 +166,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = Sök i registret - VAIL
 search-empty-title = Inga matchande poster hittades
-search-empty-body = Hittar du inte det du behöver? Du kan lägga till ett spel, programvara eller en sak i registry.csv på GitHub.
-search-empty-cta = Lägg till på GitHub
+search-empty-body = Hittar du inte det du behöver?
+search-empty-cta = Lägg till det själv
 search-inspect-tag = Granska VAIL-tagg
 search-pagination = Sidnavigering
 search-prev = Föregående
@@ -249,3 +249,39 @@ quiz-back = Tillbaka
 quiz-start-over = Börja om
 quiz-continue = Fortsätt
 quiz-finish = Slutför
+quiz-add-to-registry = Lägg till i registret
+
+# Registry item & trait pages
+item-meta-desc = { $title } ({ $category }) VAIL-tillgänglighetstagg: { $vail }.
+item-edit-entry = Redigera på GitHub
+item-like-this-g = Spel som detta
+item-like-this-s = Programvara som denna
+item-like-this-w = Webbplatser som denna
+item-like-this-v = Tjänster som denna
+item-like-this-e = Upplevelser som denna
+item-like-this-t = Saker som denna
+
+trait-across-categories = Över alla kategorier ({ $count })
+trait-no-vision = Ingen syn behövs
+trait-optional-vision = Valfri syn
+trait-low-vision = Lågt synkrav
+trait-assisted-vision = Synalternativ
+trait-heavy-vision = Högt synkrav
+trait-no-audio = Inget ljud behövs
+trait-optional-audio = Valfri hörsel
+trait-low-audio = Lågt ljudkrav
+trait-assisted-audio = Ljudalternativ
+trait-heavy-audio = Högt ljudkrav
+trait-low-input = Lågt kontrollkrav
+trait-assisted-input = Kontrollalternativ
+trait-heavy-input = Högt kontrollkrav
+trait-no-language = Utan språk
+trait-optional-language = Valfritt språk
+trait-low-language = Enkelt språk
+trait-assisted-language = Språkalternativ
+trait-heavy-language = Högt språkkrav
+
+# Submit page
+submit-title = Lägg till i registret
+submit-lead = Lägg till en rad i registry.csv på GitHub och öppna en pull request.
+submit-open-github = Redigera registry.csv på GitHub

@@ -235,8 +235,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = Meklēt reģistrā - VAIL
 search-empty-title = Atbilstoši ieraksti nav atrasti
-search-empty-body = Nevari atrast meklēto? Vari pievienot spēli, programmatūru vai lietu failā registry.csv vietnē GitHub.
-search-empty-cta = Pievienot GitHub
+search-empty-body = Nevari atrast meklēto?
+search-empty-cta = Pievieno pats
 search-inspect-tag = Apskatīt VAIL birku
 search-pagination = Lapošana
 search-prev = Iepriekšējā
@@ -371,3 +371,39 @@ quiz-back = Atpakaļ
 quiz-start-over = Sākt no jauna
 quiz-continue = Turpināt
 quiz-finish = Pabeigt
+quiz-add-to-registry = Pievienot reģistram
+
+# Registry item & trait pages
+item-meta-desc = { $title } ({ $category }) VAIL piekļūstamības birka: { $vail }.
+item-edit-entry = Rediģēt GitHub
+item-like-this-g = Līdzīgas spēles
+item-like-this-s = Līdzīga programmatūra
+item-like-this-w = Līdzīgas vietnes
+item-like-this-v = Līdzīgi pakalpojumi
+item-like-this-e = Līdzīgas pieredzes
+item-like-this-t = Līdzīgas lietas
+
+trait-across-categories = Visās kategorijās ({ $count })
+trait-no-vision = Redze nav vajadzīga
+trait-optional-vision = Izvēles redze
+trait-low-vision = Zemas redzes prasības
+trait-assisted-vision = Redzes opcijas
+trait-heavy-vision = Augstas redzes prasības
+trait-no-audio = Dzirde nav vajadzīga
+trait-optional-audio = Izvēles dzirde
+trait-low-audio = Zemas dzirdes prasības
+trait-assisted-audio = Skaņas opcijas
+trait-heavy-audio = Augstas dzirdes prasības
+trait-low-input = Zemas ievades prasības
+trait-assisted-input = Ievades opcijas
+trait-heavy-input = Augstas ievades prasības
+trait-no-language = Bez valodas
+trait-optional-language = Izvēles valoda
+trait-low-language = Pamata valoda
+trait-assisted-language = Valodas opcijas
+trait-heavy-language = Augstas valodas prasības
+
+# Submit page
+submit-title = Pievienot reģistram
+submit-lead = Pievieno rindu failam registry.csv vietnē GitHub un atver pull request.
+submit-open-github = Rediģēt registry.csv GitHub

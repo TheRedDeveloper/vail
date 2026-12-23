@@ -154,8 +154,8 @@ extra-lang-list = Supported { $count ->
 # Search page
 search-title = Search Registry - VAIL
 search-empty-title = No matching entries found
-search-empty-body = Can't find what you need? You can add a game, software, or thing to registry.csv on GitHub.
-search-empty-cta = Add on GitHub
+search-empty-body = Can't find what you need?
+search-empty-cta = Add it yourself
 search-inspect-tag = Inspect VAIL tag
 search-pagination = Pagination
 search-prev = Previous
@@ -234,6 +234,42 @@ quiz-back = Back
 quiz-start-over = Start Over
 quiz-continue = Continue
 quiz-finish = Finish
+quiz-add-to-registry = Add to registry
+
+# Registry item & trait pages
+item-meta-desc = { $title } ({ $category }) VAIL accessibility tag: { $vail }.
+item-edit-entry = Edit on GitHub
+item-like-this-g = Games like this
+item-like-this-s = Software like this
+item-like-this-w = Websites like this
+item-like-this-v = Services like this
+item-like-this-e = Experiences like this
+item-like-this-t = Things like this
+
+trait-across-categories = Across categories ({ $count })
+trait-no-vision = No vision needed
+trait-optional-vision = Optional vision
+trait-low-vision = Low vision demand
+trait-assisted-vision = Assisted vision options
+trait-heavy-vision = Heavy vision demand
+trait-no-audio = No audio needed
+trait-optional-audio = Optional audio
+trait-low-audio = Low audio demand
+trait-assisted-audio = Assisted audio options
+trait-heavy-audio = Heavy audio demand
+trait-low-input = Low input demand
+trait-assisted-input = Assisted input options
+trait-heavy-input = Heavy input demand
+trait-no-language = Language-free
+trait-optional-language = Optional language
+trait-low-language = Basic language
+trait-assisted-language = Assisted language options
+trait-heavy-language = Heavy language demand
+
+# Submit page
+submit-title = Add to Registry
+submit-lead = Add a line to registry.csv on GitHub and open a pull request.
+submit-open-github = Edit registry.csv on GitHub
 
 # Toki Pona lacks CLDR data
 lang-tp = Toki Pona

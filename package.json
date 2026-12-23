@@ -5,16 +5,20 @@
   "type": "module",
   "imports": {
     "#lib/vail": "./src/lib/vail.ts",
+    "#lib/registry": "./src/lib/registry.ts",
     "#lib/languages": "./src/lib/languages.ts",
     "#lib/searchState.svelte": "./src/lib/searchState.svelte.ts",
     "#lib/preferences.svelte": "./src/lib/preferences.svelte.ts",
     "#lib/i18n/index.svelte": "./src/lib/i18n/index.svelte.ts",
+    "#lib/i18n/locales": "./src/lib/i18n/locales.ts",
+    "#lib/i18n/entries": "./src/lib/i18n/entries.ts",
     "#lib/*": "./src/lib/*"
   },
   "scripts": {
     "dev": "vite dev",
     "fetch-registry": "node scripts/fetch-registry.mjs",
-    "prebuild": "node scripts/fetch-registry.mjs",
+    "generate-sitemap": "node scripts/generate-sitemap.mjs",
+    "prebuild": "node scripts/fetch-registry.mjs && node scripts/generate-sitemap.mjs",
     "build": "vite build",
     "preview": "vite preview",
     "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json"

@@ -154,8 +154,8 @@ extra-lang-list = Unterstützte { $count ->
 # Search page
 search-title = Verzeichnis durchsuchen - VAIL
 search-empty-title = Keine passenden Einträge gefunden
-search-empty-body = Nicht gefunden, wonach du suchst? Du kannst ein Spiel, eine Software oder eine Sache auf GitHub zu registry.csv hinzufügen.
-search-empty-cta = Auf GitHub hinzufügen
+search-empty-body = Nicht gefunden, wonach du suchst?
+search-empty-cta = Selbst hinzufügen
 search-inspect-tag = VAIL-Tag ansehen
 search-pagination = Seitennavigation
 search-prev = Zurück
@@ -244,3 +244,39 @@ quiz-back = Zurück
 quiz-start-over = Neu starten
 quiz-continue = Weiter
 quiz-finish = Fertigstellen
+quiz-add-to-registry = Zum Verzeichnis hinzufügen
+
+# Registry item & trait pages
+item-meta-desc = VAIL-Tag für Barrierefreiheit von { $title } ({ $category }): { $vail }.
+item-edit-entry = Auf GitHub bearbeiten
+item-like-this-g = Ähnliche Spiele
+item-like-this-s = Ähnliche Software
+item-like-this-w = Ähnliche Websites
+item-like-this-v = Ähnliche Dienste
+item-like-this-e = Ähnliche Erlebnisse
+item-like-this-t = Ähnliche Dinge
+
+trait-across-categories = Über alle Kategorien ({ $count })
+trait-no-vision = Kein Sehen nötig
+trait-optional-vision = Sehen optional
+trait-low-vision = Wenig Sehen nötig
+trait-assisted-vision = Sehhilfen
+trait-heavy-vision = Viel Sehen nötig
+trait-no-audio = Kein Hören nötig
+trait-optional-audio = Hören optional
+trait-low-audio = Wenig Hören nötig
+trait-assisted-audio = Tonhilfen
+trait-heavy-audio = Viel Hören nötig
+trait-low-input = Einfache Steuerung
+trait-assisted-input = Steuerungshilfen
+trait-heavy-input = Anspruchsvolle Steuerung
+trait-no-language = Ohne Sprache
+trait-optional-language = Sprache optional
+trait-low-language = Einfache Sprache
+trait-assisted-language = Sprachhilfen
+trait-heavy-language = Komplexe Sprache
+
+# Submit page
+submit-title = Zum Verzeichnis hinzufügen
+submit-lead = Füge eine Zeile zu registry.csv auf GitHub hinzu und öffne einen Pull Request.
+submit-open-github = registry.csv auf GitHub bearbeiten

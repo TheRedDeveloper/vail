@@ -154,8 +154,8 @@ extra-lang-list = Támogatott { $count ->
 # Search page
 search-title = Keresés a jegyzékben - VAIL
 search-empty-title = Nincs találat
-search-empty-body = Nem találod, amit keresel? Hozzáadhatsz egy játékot, szoftvert vagy dolgot a registry.csv fájlhoz a GitHubon.
-search-empty-cta = Hozzáadás a GitHubon
+search-empty-body = Nem találod, amit keresel?
+search-empty-cta = Add hozzá magad
 search-inspect-tag = VAIL-címke megtekintése
 search-pagination = Lapozás
 search-prev = Előző
@@ -259,3 +259,39 @@ quiz-back = Vissza
 quiz-start-over = Újrakezdés
 quiz-continue = Tovább
 quiz-finish = Befejezés
+quiz-add-to-registry = Hozzáadás a jegyzékhez
+
+# Registry item & trait pages
+item-meta-desc = { $title } ({ $category }) VAIL akadálymentességi címke: { $vail }.
+item-edit-entry = Szerkesztés a GitHubon
+item-like-this-g = Hasonló játékok
+item-like-this-s = Hasonló szoftverek
+item-like-this-w = Hasonló webhelyek
+item-like-this-v = Hasonló szolgáltatások
+item-like-this-e = Hasonló élmények
+item-like-this-t = Hasonló dolgok
+
+trait-across-categories = Minden kategóriában ({ $count })
+trait-no-vision = Nem igényel látást
+trait-optional-vision = Opcionális látás
+trait-low-vision = Kevés látást igényel
+trait-assisted-vision = Látást segítő lehetőségek
+trait-heavy-vision = Sok látást igényel
+trait-no-audio = Nem igényel hangot
+trait-optional-audio = Opcionális hallás
+trait-low-audio = Alapvető hangérzékelés
+trait-assisted-audio = Hangot segítő lehetőségek
+trait-heavy-audio = Jó hallást igényel
+trait-low-input = Alacsony beviteli igény
+trait-assisted-input = Bevitelt segítő lehetőségek
+trait-heavy-input = Magas beviteli igény
+trait-no-language = Nyelvmentes
+trait-optional-language = Opcionális nyelv
+trait-low-language = Egyszerű nyelv
+trait-assisted-language = Nyelvi lehetőségek
+trait-heavy-language = Nehéz nyelvezet
+
+# Submit page
+submit-title = Hozzáadás a jegyzékhez
+submit-lead = Adj hozzá egy sort a registry.csv fájlhoz a GitHubon, és nyiss egy pull requestet.
+submit-open-github = A registry.csv szerkesztése a GitHubon

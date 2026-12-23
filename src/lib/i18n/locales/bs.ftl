@@ -166,8 +166,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = Pretraži registar - VAIL
 search-empty-title = Nema pronađenih unosa
-search-empty-body = Ne možeš pronaći što tražiš? Možeš dodati igru, softver ili stvar u registry.csv na GitHubu.
-search-empty-cta = Dodaj na GitHubu
+search-empty-body = Ne možeš pronaći što tražiš?
+search-empty-cta = Dodaj sam
 search-inspect-tag = Pregledaj VAIL oznaku
 search-pagination = Straničenje
 search-prev = Prethodna
@@ -265,3 +265,39 @@ quiz-back = Nazad
 quiz-start-over = Počni ispočetka
 quiz-continue = Nastavi
 quiz-finish = Završi
+quiz-add-to-registry = Dodaj u registar
+
+# Registry item & trait pages
+item-meta-desc = VAIL oznaka pristupačnosti za { $title } ({ $category }): { $vail }.
+item-edit-entry = Uredi na GitHubu
+item-like-this-g = Slične igre
+item-like-this-s = Sličan softver
+item-like-this-w = Slične web-stranice
+item-like-this-v = Slične usluge
+item-like-this-e = Slična iskustva
+item-like-this-t = Slične stvari
+
+trait-across-categories = Kroz kategorije ({ $count })
+trait-no-vision = Vid nije potreban
+trait-optional-vision = Vid je opcion
+trait-low-vision = Mali zahtjevi za vid
+trait-assisted-vision = Opcije za vid
+trait-heavy-vision = Visoki zahtjevi za vid
+trait-no-audio = Sluh nije potreban
+trait-optional-audio = Sluh je opcion
+trait-low-audio = Mali zahtjevi za sluh
+trait-assisted-audio = Opcije za zvuk
+trait-heavy-audio = Visoki zahtjevi za sluh
+trait-low-input = Jednostavne kontrole
+trait-assisted-input = Opcije unosa
+trait-heavy-input = Intenzivne kontrole
+trait-no-language = Bez jezika
+trait-optional-language = Jezik je opcion
+trait-low-language = Osnovni jezik
+trait-assisted-language = Jezičke opcije
+trait-heavy-language = Zahtjevan jezik
+
+# Submit page
+submit-title = Dodaj u registar
+submit-lead = Dodaj red u registry.csv na GitHubu i otvori pull request.
+submit-open-github = Uredi registry.csv na GitHubu

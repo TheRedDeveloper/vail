@@ -231,8 +231,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = რეესტრში ძებნა - VAIL
 search-empty-title = შესაბამისი ჩანაწერები ვერ მოიძებნა
-search-empty-body = ვერ პოულობ იმას, რასაც ეძებ? შეგიძლია დაამატო თამაში, პროგრამა ან ნივთი registry.csv ფაილში GitHub-ზე.
-search-empty-cta = დაამატე GitHub-ზე
+search-empty-body = ვერ პოულობ იმას, რასაც ეძებ?
+search-empty-cta = დაამატე შენ თვითონ
 search-inspect-tag = VAIL ტეგის ნახვა
 search-pagination = გვერდები
 search-prev = წინა
@@ -350,3 +350,39 @@ quiz-back = უკან
 quiz-start-over = თავიდან დაწყება
 quiz-continue = გაგრძელება
 quiz-finish = დასრულება
+quiz-add-to-registry = რეესტრში დამატება
+
+# Registry item & trait pages
+item-meta-desc = { $title } ({ $category }) VAIL ხელმისაწვდომობის ტეგი: { $vail }.
+item-edit-entry = რედაქტირება GitHub-ზე
+item-like-this-g = მსგავსი თამაშები
+item-like-this-s = მსგავსი პროგრამები
+item-like-this-w = მსგავსი ვებსაიტები
+item-like-this-v = მსგავსი სერვისები
+item-like-this-e = მსგავსი გამოცდილებები
+item-like-this-t = მსგავსი ნივთები
+
+trait-across-categories = ყველა კატეგორიაში ({ $count })
+trait-no-vision = მხედველობა არ არის საჭირო
+trait-optional-vision = არასავალდებულო მხედველობა
+trait-low-vision = მხედველობის დაბალი მოთხოვნა
+trait-assisted-vision = მხედველობის პარამეტრები
+trait-heavy-vision = მხედველობის მაღალი მოთხოვნა
+trait-no-audio = ხმა არ არის საჭირო
+trait-optional-audio = არასავალდებულო სმენა
+trait-low-audio = ხმის დაბალი მოთხოვნა
+trait-assisted-audio = ხმის პარამეტრები
+trait-heavy-audio = ხმის მაღალი მოთხოვნა
+trait-low-input = შეყვანის დაბალი მოთხოვნა
+trait-assisted-input = შეყვანის პარამეტრები
+trait-heavy-input = შეყვანის მაღალი მოთხოვნა
+trait-no-language = ენის გარეშე
+trait-optional-language = არასავალდებულო ენა
+trait-low-language = მარტივი ენა
+trait-assisted-language = ენის პარამეტრები
+trait-heavy-language = რთული ენა
+
+# Submit page
+submit-title = რეესტრში დამატება
+submit-lead = დაამატე ხაზი registry.csv ფაილში GitHub-ზე და გახსენი pull request.
+submit-open-github = registry.csv-ის რედაქტირება GitHub-ზე

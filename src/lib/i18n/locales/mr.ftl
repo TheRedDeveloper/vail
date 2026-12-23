@@ -294,8 +294,8 @@ extra-lang-list = सपोर्ट { $count ->
 # Search page
 search-title = नोंदणीत शोधा - VAIL
 search-empty-title = जुळणाऱ्या नोंदी सापडल्या नाहीत
-search-empty-body = तुम्हाला हवे ते सापडत नाही का? तुम्ही GitHub वर registry.csv मध्ये खेळ, सॉफ्टवेअर किंवा गोष्ट जोडू शकता.
-search-empty-cta = GitHub वर जोडा
+search-empty-body = तुम्हाला हवे ते सापडत नाही का?
+search-empty-cta = स्वतः जोडा
 search-inspect-tag = VAIL टॅग पहा
 search-pagination = पृष्ठ क्रमांकन
 search-prev = मागील
@@ -444,3 +444,39 @@ quiz-back = मागे
 quiz-start-over = पुन्हा सुरू करा
 quiz-continue = पुढे जा
 quiz-finish = पूर्ण करा
+quiz-add-to-registry = नोंदणीत जोडा
+
+# Registry item & trait pages
+item-meta-desc = { $title } ({ $category }) VAIL सुलभता टॅग: { $vail }.
+item-edit-entry = GitHub वर संपादित करा
+item-like-this-g = यासारखे खेळ
+item-like-this-s = यासारखे सॉफ्टवेअर
+item-like-this-w = यासारख्या वेबसाइट
+item-like-this-v = यासारख्या सेवा
+item-like-this-e = यासारखे अनुभव
+item-like-this-t = यासारख्या गोष्टी
+
+trait-across-categories = सर्व प्रकारांमध्ये ({ $count })
+trait-no-vision = दृष्टी आवश्यक नाही
+trait-optional-vision = ऐच्छिक दृष्टी
+trait-low-vision = कमी दृष्टीची गरज
+trait-assisted-vision = दृष्टी पर्याय
+trait-heavy-vision = जास्त दृष्टीची गरज
+trait-no-audio = ऐकणे आवश्यक नाही
+trait-optional-audio = ऐच्छिक ऐकणे
+trait-low-audio = कमी ऐकण्याची गरज
+trait-assisted-audio = ध्वनी पर्याय
+trait-heavy-audio = जास्त ऐकण्याची गरज
+trait-low-input = कमी इनपुटची गरज
+trait-assisted-input = इनपुट पर्याय
+trait-heavy-input = जास्त इनपुटची गरज
+trait-no-language = भाषा नाही
+trait-optional-language = ऐच्छिक भाषा
+trait-low-language = मूलभूत भाषा
+trait-assisted-language = भाषा पर्याय
+trait-heavy-language = जास्त भाषेची गरज
+
+# Submit page
+submit-title = नोंदणीत जोडा
+submit-lead = GitHub वर registry.csv मध्ये एक ओळ जोडा आणि pull request उघडा.
+submit-open-github = GitHub वर registry.csv संपादित करा

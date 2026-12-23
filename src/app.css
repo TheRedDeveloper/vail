@@ -233,7 +233,10 @@ code {
 }
 
 .btn {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
   background-color: var(--btn-bg);
   color: var(--text);
   border: 1px solid var(--btn-border);
@@ -242,6 +245,7 @@ code {
   font-size: 0.95rem;
   font-weight: 500;
   font-family: inherit;
+  line-height: 1.2;
   cursor: pointer;
   text-decoration: none;
 }

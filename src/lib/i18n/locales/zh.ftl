@@ -154,8 +154,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = 搜索目录 - VAIL
 search-empty-title = 未找到匹配条目
-search-empty-body = 找不到需要的内容？你可以在 GitHub 上将游戏、软件或事物添加到 registry.csv。
-search-empty-cta = 在 GitHub 上添加
+search-empty-body = 找不到需要的内容？
+search-empty-cta = 自己添加
 search-inspect-tag = 查看 VAIL 标签
 search-pagination = 分页
 search-prev = 上一页
@@ -234,3 +234,39 @@ quiz-back = 返回
 quiz-start-over = 重新开始
 quiz-continue = 继续
 quiz-finish = 完成
+quiz-add-to-registry = 添加到目录
+
+# Registry item & trait pages
+item-meta-desc = { $title }（{ $category }）的 VAIL 无障碍标签：{ $vail }。
+item-edit-entry = 在 GitHub 上编辑
+item-like-this-g = 类似游戏
+item-like-this-s = 类似软件
+item-like-this-w = 类似网站
+item-like-this-v = 类似服务
+item-like-this-e = 类似体验
+item-like-this-t = 类似事物
+
+trait-across-categories = 跨类别（{ $count }）
+trait-no-vision = 无需视觉
+trait-optional-vision = 可选视觉
+trait-low-vision = 低视觉需求
+trait-assisted-vision = 视觉选项
+trait-heavy-vision = 高视觉需求
+trait-no-audio = 无需声音
+trait-optional-audio = 可选听觉
+trait-low-audio = 低听觉需求
+trait-assisted-audio = 声音选项
+trait-heavy-audio = 高听觉需求
+trait-low-input = 低操作需求
+trait-assisted-input = 操作选项
+trait-heavy-input = 高操作需求
+trait-no-language = 无语言
+trait-optional-language = 可选语言
+trait-low-language = 基础语言
+trait-assisted-language = 语言选项
+trait-heavy-language = 高语言需求
+
+# Submit page
+submit-title = 添加到目录
+submit-lead = 在 GitHub 上向 registry.csv 添加一行并发起 pull request。
+submit-open-github = 在 GitHub 上编辑 registry.csv

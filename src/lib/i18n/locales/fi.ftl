@@ -154,8 +154,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = Hae rekisteristä - VAIL
 search-empty-title = Vastaavia kohteita ei löytynyt
-search-empty-body = Etkö löydä etsimääsi? Voit lisätä pelin, ohjelmiston tai asian registry.csv-tiedostoon GitHubissa.
-search-empty-cta = Lisää GitHubissa
+search-empty-body = Etkö löydä etsimääsi?
+search-empty-cta = Lisää se itse
 search-inspect-tag = Tutki VAIL-tunnistetta
 search-pagination = Sivutus
 search-prev = Edellinen
@@ -262,3 +262,39 @@ quiz-back = Takaisin
 quiz-start-over = Aloita alusta
 quiz-continue = Jatka
 quiz-finish = Valmis
+quiz-add-to-registry = Lisää rekisteriin
+
+# Registry item & trait pages
+item-meta-desc = { $title } ({ $category }) VAIL-saavutettavuustunniste: { $vail }.
+item-edit-entry = Muokkaa GitHubissa
+item-like-this-g = Samankaltaiset pelit
+item-like-this-s = Samankaltaiset ohjelmistot
+item-like-this-w = Samankaltaiset sivustot
+item-like-this-v = Samankaltaiset palvelut
+item-like-this-e = Samankaltaiset kokemukset
+item-like-this-t = Samankaltaiset asiat
+
+trait-across-categories = Kaikissa luokissa ({ $count })
+trait-no-vision = Näköä ei tarvita
+trait-optional-vision = Valinnainen näkö
+trait-low-vision = Perusnäkö riittää
+trait-assisted-vision = Näköasetukset
+trait-heavy-vision = Vaatii paljon näköltä
+trait-no-audio = Ääntä ei tarvita
+trait-optional-audio = Valinnainen kuulo
+trait-low-audio = Vähän äänivaatimuksia
+trait-assisted-audio = Ääniasetukset
+trait-heavy-audio = Vaatii hyvää kuuloa
+trait-low-input = Helppo ohjaus
+trait-assisted-input = Ohjausasetukset
+trait-heavy-input = Vaativa ohjaus
+trait-no-language = Ei kieltä
+trait-optional-language = Valinnainen kieli
+trait-low-language = Helppo kieli
+trait-assisted-language = Kieliasetukset
+trait-heavy-language = Vaativa kieli
+
+# Submit page
+submit-title = Lisää rekisteriin
+submit-lead = Lisää rivi tiedostoon registry.csv GitHubissa ja avaa pull request.
+submit-open-github = Muokkaa tiedostoa registry.csv GitHubissa

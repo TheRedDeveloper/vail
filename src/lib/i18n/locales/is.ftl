@@ -164,8 +164,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = Leita í skrá - VAIL
 search-empty-title = Engar samsvarandi færslur fundust
-search-empty-body = Finnurðu ekki það sem þig vantar? Þú getur bætt leik, hugbúnaði eða hlut við registry.csv á GitHub.
-search-empty-cta = Bæta við á GitHub
+search-empty-body = Finnurðu ekki það sem þig vantar?
+search-empty-cta = Bættu því við
 search-inspect-tag = Skoða VAIL-merki
 search-pagination = Síðuskipting
 search-prev = Fyrri
@@ -263,3 +263,39 @@ quiz-back = Til baka
 quiz-start-over = Byrja upp á nýtt
 quiz-continue = Halda áfram
 quiz-finish = Ljúka
+quiz-add-to-registry = Bæta í skrá
+
+# Registry item & trait pages
+item-meta-desc = { $title } ({ $category }) VAIL aðgengismerki: { $vail }.
+item-edit-entry = Breyta á GitHub
+item-like-this-g = Leikir eins og þessi
+item-like-this-s = Hugbúnaður eins og þessi
+item-like-this-w = Vefsíður eins og þessi
+item-like-this-v = Þjónusta eins og þessi
+item-like-this-e = Upplifun eins og þessi
+item-like-this-t = Hlutir eins og þessi
+
+trait-across-categories = Í öllum flokkum ({ $count })
+trait-no-vision = Engin sjón þörf
+trait-optional-vision = Valfrjáls sjón
+trait-low-vision = Grunnsjón
+trait-assisted-vision = Sjónvalkostir
+trait-heavy-vision = Miklar sjónkröfur
+trait-no-audio = Ekkert hljóð þörf
+trait-optional-audio = Valfrjáls heyrn
+trait-low-audio = Lítil heyrnarþörf
+trait-assisted-audio = Hljóðvalkostir
+trait-heavy-audio = Mikil heyrnarþörf
+trait-low-input = Lítil inntaksþörf
+trait-assisted-input = Inntaksvalkostir
+trait-heavy-input = Mikil inntaksþörf
+trait-no-language = Án tungumáls
+trait-optional-language = Valfrjálst tungumál
+trait-low-language = Einfalt tungumál
+trait-assisted-language = Tungumálavalkostir
+trait-heavy-language = Krefjandi tungumál
+
+# Submit page
+submit-title = Bæta í skrá
+submit-lead = Bættu við línu í registry.csv á GitHub og opnaðu pull request.
+submit-open-github = Breyta registry.csv á GitHub

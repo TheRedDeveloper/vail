@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { assignUniqueSlugs } from '../src/lib/registry-meta.ts';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -8,11 +9,13 @@ const CSV_PATH = path.join(ROOT, 'registry.csv');
 const STATIC_DIR = path.join(ROOT, 'static');
 const LOCAL_CACHE_PATH = path.join(ROOT, '.registry-cache.json');
 const STATIC_CACHE_PATH = path.join(STATIC_DIR, 'registry-cache.json');
+const BUILD_CACHE_PATH = path.join(ROOT, 'build', 'registry-cache.json');
 const OUTPUT_PATH = path.join(STATIC_DIR, 'registry.json');
 const REMOTE_CACHE_URL = 'https://vail.cc.cd/registry-cache.json';
 
 const THIRTY_DAYS_MS = 30 * 24 * 60 * 60 * 1000;
-const FETCH_TIMEOUT_MS = 8000;
+const FETCH_TIMEOUT_MS = 5000;
+const FETCH_CONCURRENCY = 16;
 
 /**
  * RFC 4180 CSV parser supporting quoted fields, escaped quotes, and CRLF/LF.
@@ -169,26 +172,32 @@ async function fetchOgImage(url) {
 }
 
 async function loadCache() {
-  try {
-    const cacheRaw = await fs.readFile(LOCAL_CACHE_PATH, 'utf8');
-    return JSON.parse(cacheRaw);
-  } catch {
-    // Fallback: seed cache from live gh-pages deployment if available
-    const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 5000);
+  for (const candidate of [LOCAL_CACHE_PATH, BUILD_CACHE_PATH, STATIC_CACHE_PATH]) {
     try {
-      const res = await fetch(REMOTE_CACHE_URL, { signal: controller.signal });
-      if (res.ok) {
-        const data = await res.json();
-        if (data && typeof data === 'object') return data;
+      const cacheRaw = await fs.readFile(candidate, 'utf8');
+      const data = JSON.parse(cacheRaw);
+      if (data && typeof data === 'object' && Object.keys(data).length > 0) {
+        return data;
       }
     } catch {
-      // ignore offline or first-deploy failure
-    } finally {
-      clearTimeout(timer);
+      // try next cache source
     }
-    return {};
   }
+  // Fallback: seed cache from live gh-pages deployment if available
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 5000);
+  try {
+    const res = await fetch(REMOTE_CACHE_URL, { signal: controller.signal });
+    if (res.ok) {
+      const data = await res.json();
+      if (data && typeof data === 'object') return data;
+    }
+  } catch {
+    // ignore offline or first-deploy failure
+  } finally {
+    clearTimeout(timer);
+  }
+  return {};
 }
 
 async function main() {
@@ -203,6 +212,7 @@ async function main() {
   const vailIdx = header.indexOf('vail');
   const categoryIdx = header.indexOf('category');
   const urlIdx = header.indexOf('url');
+  const noteIdx = header.indexOf('note');
 
   if (titleIdx === -1 || vailIdx === -1 || categoryIdx === -1 || urlIdx === -1) {
     throw new Error('registry.csv must have title,vail,category,url,note columns');
@@ -212,6 +222,7 @@ async function main() {
   const cache = await loadCache();
   const now = Date.now();
   const entries = [];
+  const staleEntries = [];
 
   for (const cols of rows.slice(1)) {
     const title = (cols[titleIdx] ?? '').trim();
@@ -228,30 +239,49 @@ async function main() {
       now - fetchedAtMs < THIRTY_DAYS_MS &&
       !cached?.image?.startsWith('http://');
 
-    let image = cached?.image ?? null;
+    const note = noteIdx !== -1 ? (cols[noteIdx] ?? '').trim() : '';
+    const entry = { title, vail, category, url, image: cached?.image ?? null };
+    if (note) {
+      entry.note = note;
+    }
+    entries.push(entry);
     if (!isFresh) {
-      image = await fetchOgImage(url);
-      cache[url] = {
+      staleEntries.push(entry);
+    }
+  }
+
+  let nextIdx = 0;
+  async function worker() {
+    while (nextIdx < staleEntries.length) {
+      const idx = nextIdx++;
+      const entry = staleEntries[idx];
+      const image = await fetchOgImage(entry.url);
+      entry.image = image;
+      cache[entry.url] = {
         image,
         fetchedAt: new Date(now).toISOString()
       };
-      console.log(`[registry] fetched og:image for ${title}: ${image ?? 'none'}`);
-    } else {
-      console.log(`[registry] cached og:image for ${title}`);
+      console.log(`[registry] fetched og:image for ${entry.title}: ${image ?? 'none'}`);
     }
+  }
 
-    // Intentionally omit `note` so it is never bundled or shown on the website.
-    entries.push({ title, vail, category, url, image });
+  if (staleEntries.length > 0) {
+    console.log(`[registry] refreshing ${staleEntries.length} stale entries (${entries.length - staleEntries.length} cached)`);
+    const workers = Array.from({ length: Math.min(FETCH_CONCURRENCY, staleEntries.length) }, () => worker());
+    await Promise.all(workers);
+  } else {
+    console.log(`[registry] all ${entries.length} entries served from cache`);
   }
 
   entries.sort((a, b) => a.title.localeCompare(b.title));
+  const finalEntries = assignUniqueSlugs(entries);
 
   const cacheJson = JSON.stringify(cache, null, 2) + '\n';
   await fs.mkdir(STATIC_DIR, { recursive: true });
   await fs.writeFile(LOCAL_CACHE_PATH, cacheJson, 'utf8');
   await fs.writeFile(STATIC_CACHE_PATH, cacheJson, 'utf8');
-  await fs.writeFile(OUTPUT_PATH, JSON.stringify(entries, null, 2) + '\n', 'utf8');
-  console.log(`[registry] wrote ${entries.length} entries to ${path.relative(ROOT, OUTPUT_PATH)}`);
+  await fs.writeFile(OUTPUT_PATH, JSON.stringify(finalEntries), 'utf8');
+  console.log(`[registry] wrote ${finalEntries.length} entries to ${path.relative(ROOT, OUTPUT_PATH)}`);
 }
 
 main().catch((err) => {

@@ -151,8 +151,8 @@ extra-lang-list = Bahasa yang disokong: { $list }.
 # Search page
 search-title = Cari dalam Daftar - VAIL
 search-empty-title = Tiada entri yang sepadan ditemui
-search-empty-body = Tidak jumpa apa yang kamu cari? Kamu boleh menambah permainan, perisian atau benda ke registry.csv di GitHub.
-search-empty-cta = Tambah di GitHub
+search-empty-body = Tidak jumpa apa yang kamu cari?
+search-empty-cta = Tambah sendiri
 search-inspect-tag = Periksa tag VAIL
 search-pagination = Penomboran halaman
 search-prev = Sebelumnya
@@ -228,3 +228,39 @@ quiz-back = Kembali
 quiz-start-over = Mula Semula
 quiz-continue = Teruskan
 quiz-finish = Tamat
+quiz-add-to-registry = Tambah ke daftar
+
+# Registry item & trait pages
+item-meta-desc = Tag kebolehcapaian VAIL untuk { $title } ({ $category }): { $vail }.
+item-edit-entry = Sunting di GitHub
+item-like-this-g = Permainan seperti ini
+item-like-this-s = Perisian seperti ini
+item-like-this-w = Laman web seperti ini
+item-like-this-v = Perkhidmatan seperti ini
+item-like-this-e = Pengalaman seperti ini
+item-like-this-t = Benda seperti ini
+
+trait-across-categories = Merentas kategori ({ $count })
+trait-no-vision = Penglihatan tidak diperlukan
+trait-optional-vision = Penglihatan pilihan
+trait-low-vision = Keperluan penglihatan rendah
+trait-assisted-vision = Pilihan penglihatan
+trait-heavy-vision = Keperluan penglihatan tinggi
+trait-no-audio = Pendengaran tidak diperlukan
+trait-optional-audio = Pendengaran pilihan
+trait-low-audio = Keperluan pendengaran rendah
+trait-assisted-audio = Pilihan bunyi
+trait-heavy-audio = Keperluan pendengaran tinggi
+trait-low-input = Keperluan input rendah
+trait-assisted-input = Pilihan input
+trait-heavy-input = Keperluan input tinggi
+trait-no-language = Tanpa bahasa
+trait-optional-language = Bahasa pilihan
+trait-low-language = Bahasa asas
+trait-assisted-language = Pilihan bahasa
+trait-heavy-language = Keperluan bahasa tinggi
+
+# Submit page
+submit-title = Tambah ke Daftar
+submit-lead = Tambah satu baris ke registry.csv di GitHub dan buka pull request.
+submit-open-github = Sunting registry.csv di GitHub

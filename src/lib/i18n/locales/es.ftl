@@ -157,8 +157,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = Buscar en el registro - VAIL
 search-empty-title = No se encontraron entradas
-search-empty-body = ¿No encuentras lo que buscas? Puedes añadir un juego, software o cosa a registry.csv en GitHub.
-search-empty-cta = Añadir en GitHub
+search-empty-body = ¿No encuentras lo que buscas?
+search-empty-cta = Añádelo tú mismo
 search-inspect-tag = Inspeccionar etiqueta VAIL
 search-pagination = Paginación
 search-prev = Anterior
@@ -237,3 +237,39 @@ quiz-back = Atrás
 quiz-start-over = Empezar de nuevo
 quiz-continue = Continuar
 quiz-finish = Finalizar
+quiz-add-to-registry = Añadir al registro
+
+# Registry item & trait pages
+item-meta-desc = Etiqueta de accesibilidad VAIL de { $title } ({ $category }): { $vail }.
+item-edit-entry = Editar en GitHub
+item-like-this-g = Juegos similares
+item-like-this-s = Software similar
+item-like-this-w = Sitios web similares
+item-like-this-v = Servicios similares
+item-like-this-e = Experiencias similares
+item-like-this-t = Cosas similares
+
+trait-across-categories = En todas las categorías ({ $count })
+trait-no-vision = No requiere vista
+trait-optional-vision = Vista opcional
+trait-low-vision = Poca exigencia visual
+trait-assisted-vision = Opciones de visión
+trait-heavy-vision = Mucha exigencia visual
+trait-no-audio = No requiere oído
+trait-optional-audio = Oído opcional
+trait-low-audio = Poca exigencia auditiva
+trait-assisted-audio = Opciones de sonido
+trait-heavy-audio = Mucha exigencia auditiva
+trait-low-input = Controles sencillos
+trait-assisted-input = Opciones de control
+trait-heavy-input = Controles intensos
+trait-no-language = Sin idioma
+trait-optional-language = Idioma opcional
+trait-low-language = Lenguaje sencillo
+trait-assisted-language = Opciones de idioma
+trait-heavy-language = Lenguaje exigente
+
+# Submit page
+submit-title = Añadir al registro
+submit-lead = Añade una línea a registry.csv en GitHub y abre una pull request.
+submit-open-github = Editar registry.csv en GitHub

@@ -168,8 +168,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = Тізілімнен іздеу - VAIL
 search-empty-title = Сәйкес жазбалар табылмады
-search-empty-body = Іздегеніңді таба алмадың ба? GitHub-тағы registry.csv файлына ойын, бағдарлама немесе зат қоса аласың.
-search-empty-cta = GitHub-қа қосу
+search-empty-body = Іздегеніңді таба алмадың ба?
+search-empty-cta = Өзің қос
 search-inspect-tag = VAIL белгісін қарау
 search-pagination = Беттеу
 search-prev = Алдыңғы
@@ -315,3 +315,39 @@ quiz-back = Артқа
 quiz-start-over = Қайта бастау
 quiz-continue = Жалғастыру
 quiz-finish = Аяқтау
+quiz-add-to-registry = Тізілімге қосу
+
+# Registry item & trait pages
+item-meta-desc = { $title } ({ $category }) VAIL қолжетімділік белгісі: { $vail }.
+item-edit-entry = GitHub-та өңдеу
+item-like-this-g = Осындай ойындар
+item-like-this-s = Осындай бағдарламалар
+item-like-this-w = Осындай веб-сайттар
+item-like-this-v = Осындай қызметтер
+item-like-this-e = Осындай тәжірибелер
+item-like-this-t = Осындай заттар
+
+trait-across-categories = Барлық санаттарда ({ $count })
+trait-no-vision = Көру қажет емес
+trait-optional-vision = Қосымша көру
+trait-low-vision = Көруге төмен талап
+trait-assisted-vision = Көру параметрлері
+trait-heavy-vision = Көруге жоғары талап
+trait-no-audio = Дыбыс қажет емес
+trait-optional-audio = Қосымша есту
+trait-low-audio = Дыбысқа төмен талап
+trait-assisted-audio = Дыбыс параметрлері
+trait-heavy-audio = Дыбысқа жоғары талап
+trait-low-input = Енгізуге төмен талап
+trait-assisted-input = Енгізу параметрлері
+trait-heavy-input = Енгізуге жоғары талап
+trait-no-language = Тілсіз
+trait-optional-language = Қосымша тіл
+trait-low-language = Қарапайым тіл
+trait-assisted-language = Тіл параметрлері
+trait-heavy-language = Күрделі тіл
+
+# Submit page
+submit-title = Тізілімге қосу
+submit-lead = GitHub-тағы registry.csv файлына жол қос та, pull request аш.
+submit-open-github = GitHub-та registry.csv файлын өңдеу

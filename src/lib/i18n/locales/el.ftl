@@ -164,8 +164,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = Αναζήτηση στο μητρώο - VAIL
 search-empty-title = Δεν βρέθηκαν αντίστοιχες καταχωρίσεις
-search-empty-body = Δεν βρίσκεις αυτό που χρειάζεσαι; Μπορείς να προσθέσεις ένα παιχνίδι, λογισμικό ή πράγμα στο registry.csv στο GitHub.
-search-empty-cta = Προσθήκη στο GitHub
+search-empty-body = Δεν βρίσκεις αυτό που χρειάζεσαι;
+search-empty-cta = Πρόσθεσέ το εσύ
 search-inspect-tag = Εξέταση ετικέτας VAIL
 search-pagination = Σελιδοποίηση
 search-prev = Προηγούμενη
@@ -259,3 +259,39 @@ quiz-back = Πίσω
 quiz-start-over = Ξεκίνημα από την αρχή
 quiz-continue = Συνέχεια
 quiz-finish = Τέλος
+quiz-add-to-registry = Προσθήκη στο μητρώο
+
+# Registry item & trait pages
+item-meta-desc = Ετικέτα προσβασιμότητας VAIL για { $title } ({ $category }): { $vail }.
+item-edit-entry = Επεξεργασία στο GitHub
+item-like-this-g = Παρόμοια παιχνίδια
+item-like-this-s = Παρόμοιο λογισμικό
+item-like-this-w = Παρόμοιοι ιστότοποι
+item-like-this-v = Παρόμοιες υπηρεσίες
+item-like-this-e = Παρόμοιες εμπειρίες
+item-like-this-t = Παρόμοια πράγματα
+
+trait-across-categories = Σε όλες τις κατηγορίες ({ $count })
+trait-no-vision = Δεν χρειάζεται όραση
+trait-optional-vision = Προαιρετική όραση
+trait-low-vision = Χαμηλές απαιτήσεις όρασης
+trait-assisted-vision = Επιλογές όρασης
+trait-heavy-vision = Υψηλές απαιτήσεις όρασης
+trait-no-audio = Δεν χρειάζεται ακοή
+trait-optional-audio = Προαιρετική ακοή
+trait-low-audio = Χαμηλές απαιτήσεις ακοής
+trait-assisted-audio = Επιλογές ήχου
+trait-heavy-audio = Υψηλές απαιτήσεις ακοής
+trait-low-input = Απλός χειρισμός
+trait-assisted-input = Επιλογές χειρισμού
+trait-heavy-input = Έντονος χειρισμός
+trait-no-language = Χωρίς γλώσσα
+trait-optional-language = Προαιρετική γλώσσα
+trait-low-language = Απλή γλώσσα
+trait-assisted-language = Επιλογές γλώσσας
+trait-heavy-language = Βαριά γλώσσα
+
+# Submit page
+submit-title = Προσθήκη στο μητρώο
+submit-lead = Πρόσθεσε μια γραμμή στο registry.csv στο GitHub και άνοιξε ένα pull request.
+submit-open-github = Επεξεργασία registry.csv στο GitHub

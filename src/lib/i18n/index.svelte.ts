@@ -1,34 +1,9 @@
 import { FluentBundle, FluentResource } from '@fluent/bundle';
 import { negotiateLanguages } from '@fluent/langneg';
 import enFtl from './en.ftl?raw';
+import { AI_LOCALES, HUMAN_LOCALES, type Locale } from './locales';
 
-export const HUMAN_LOCALES = ['en', 'de', 'tp'] as const;
-
-export const AI_LOCALES = [
-  'es', 'zh', 'ja', 'fr', 'pt', 'ru', 'ko', 'it', 'ar', 'hi',
-  'nl', 'pl', 'tr', 'vi', 'id', 'uk', 'sv', 'th', 'cs', 'ro',
-  'el', 'hu', 'da', 'fi', 'no', 'he', 'bn', 'ms', 'tl', 'fa',
-  'ur', 'ta', 'te', 'mr', 'pa', 'gu', 'kn', 'ml', 'sk', 'bg',
-  'hr', 'sr', 'ca', 'lt', 'sl', 'lv', 'et', 'sw', 'af', 'kk',
-  'uz', 'az', 'ka', 'hy', 'be', 'sq', 'mk', 'bs', 'is', 'ga',
-  'cy', 'eu', 'gl', 'mt', 'lb', 'eo', 'my', 'km', 'lo', 'si',
-  'ne', 'or', 'as', 'ps', 'ku', 'am', 'ha', 'yo', 'ig', 'zu',
-  'xh', 'so', 'om', 'ti', 'rw', 'mg', 'sn', 'mn', 'ky', 'tg',
-  'tk', 'ug', 'bo', 'jv', 'su', 'ht', 'qu', 'gn', 'ay', 'mi',
-  'sm', 'to', 'fj', 'gd', 'br', 'fy', 'fo', 'yi', 'la', 'sa',
-  'sd', 'ks', 'dv', 'dz', 'tt', 'ba', 'cv', 'ce', 'os', 'av',
-  'kv', 'nb', 'nn', 'se', 'rm', 'oc', 'co', 'sc', 'an', 'wa',
-  'gv', 'kw', 'ln', 'kg', 'lg', 'rn', 'sg', 'ny', 'tn', 'st',
-  'ss', 'ts', 've', 'nd', 'nr', 'bm', 'ff', 'wo', 'ak', 'ee',
-  'tw', 'ki', 'kr', 'hz', 'ng', 'kj', 'lu', 'ty', 'mh', 'ch',
-  'na', 'bi', 'ho', 'iu', 'ik', 'cr', 'oj', 'nv', 'kl', 'ab',
-  'aa', 'ia', 'ie', 'io', 'vo', 'ii', 'za', 'bh', 'pi', 'ae',
-  'cu', 'yue', 'wuu', 'nan', 'hak', 'ceb', 'ilo', 'hil', 'war', 'bcl',
-  'arz', 'ary', 'apc', 'acm', 'apd', 'arq', 'aeb', 'mai', 'bho', 'awa',
-  'mag'
-] as const;
-
-export type Locale = (typeof HUMAN_LOCALES)[number] | (typeof AI_LOCALES)[number];
+export { AI_LOCALES, HUMAN_LOCALES, type Locale };
 
 /** Optional native-name overrides for languages not in browser CLDR (e.g. conlangs). */
 const LANGUAGE_ENDONYMS: Partial<Record<Locale, string>> = {
@@ -101,8 +76,34 @@ class I18nStore {
     return id;
   }
 
-  async init() {
-    if (this.initialized || typeof window === 'undefined') return;
+  async loadLocale(next: Locale) {
+    let bundle = bundleCache.get(next);
+    if (!bundle) {
+      const loader = lazyLocaleLoaders[`./locales/${next}.ftl`];
+      if (loader) {
+        const source = await loader();
+        bundle = createBundle(next, source);
+        bundleCache.set(next, bundle);
+      } else {
+        bundle = enBundle;
+      }
+    }
+    this.locale = next;
+    this.activeBundle = bundle;
+  }
+
+  async init(options: { routeLocale?: Locale; isCoreRoute?: boolean } = {}) {
+    if (typeof window === 'undefined') return;
+    const { routeLocale, isCoreRoute = false } = options;
+
+    // URL locale prefix (e.g. /de/quiz/) always wins over browser/storage preferences.
+    if (routeLocale) {
+      this.initialized = true;
+      await this.setLocale(routeLocale, { persist: false });
+      return;
+    }
+
+    if (this.initialized) return;
     this.initialized = true;
 
     let target: Locale = 'en';
@@ -146,6 +147,22 @@ class I18nStore {
       await this.setLocale(target, { persist: fromUrl });
     } else {
       document.documentElement.lang = 'en';
+    }
+
+    if (isCoreRoute) {
+      this.syncCoreUrl(target);
+    }
+  }
+
+  syncCoreUrl(target: Locale) {
+    if (typeof window === 'undefined') return;
+    const { pathname, search, hash } = window.location;
+    const segments = pathname.split('/').filter(Boolean);
+    const first = segments[0];
+    const rest = first && isSupportedLocale(first) ? segments.slice(1) : segments;
+    const nextPath = `/${target}/${rest.length > 0 ? `${rest.join('/')}/` : ''}`;
+    if (nextPath !== pathname) {
+      window.history.replaceState(window.history.state, '', `${nextPath}${search}${hash}`);
     }
   }
 

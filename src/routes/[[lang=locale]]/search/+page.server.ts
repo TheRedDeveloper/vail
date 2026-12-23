@@ -1,14 +1,9 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import type { CategorySlug } from '#lib/vail';
+import { coreLocaleEntries } from '#lib/i18n/entries';
+import type { RegistryEntry } from '#lib/registry';
 
-export interface RegistryEntry {
-  title: string;
-  vail: string;
-  category: CategorySlug;
-  url: string;
-  image: string | null;
-}
+export const entries = coreLocaleEntries;
 
 const PAGE_SIZE = 48;
 

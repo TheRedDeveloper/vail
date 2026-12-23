@@ -154,8 +154,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = Register doorzoeken - VAIL
 search-empty-title = Geen overeenkomende items gevonden
-search-empty-body = Kun je niet vinden wat je zoekt? Je kunt een game, software of ding toevoegen aan registry.csv op GitHub.
-search-empty-cta = Toevoegen op GitHub
+search-empty-body = Kun je niet vinden wat je zoekt?
+search-empty-cta = Voeg het zelf toe
 search-inspect-tag = VAIL-tag bekijken
 search-pagination = Paginering
 search-prev = Vorige
@@ -234,3 +234,39 @@ quiz-back = Terug
 quiz-start-over = Opnieuw beginnen
 quiz-continue = Doorgaan
 quiz-finish = Voltooien
+quiz-add-to-registry = Toevoegen aan register
+
+# Registry item & trait pages
+item-meta-desc = VAIL-toegankelijkheidstag voor { $title } ({ $category }): { $vail }.
+item-edit-entry = Bewerken op GitHub
+item-like-this-g = Vergelijkbare spellen
+item-like-this-s = Vergelijkbare software
+item-like-this-w = Vergelijkbare websites
+item-like-this-v = Vergelijkbare diensten
+item-like-this-e = Vergelijkbare ervaringen
+item-like-this-t = Vergelijkbare dingen
+
+trait-across-categories = In alle categorieën ({ $count })
+trait-no-vision = Geen zicht nodig
+trait-optional-vision = Optioneel zicht
+trait-low-vision = Weinig zicht nodig
+trait-assisted-vision = Zichtopties
+trait-heavy-vision = Veel zicht nodig
+trait-no-audio = Geen geluid nodig
+trait-optional-audio = Optioneel gehoor
+trait-low-audio = Weinig gehoor nodig
+trait-assisted-audio = Geluidsopties
+trait-heavy-audio = Veel gehoor nodig
+trait-low-input = Eenvoudige bediening
+trait-assisted-input = Bedieningsopties
+trait-heavy-input = Veel bediening nodig
+trait-no-language = Taalvrij
+trait-optional-language = Optionele taal
+trait-low-language = Eenvoudige taal
+trait-assisted-language = Taalopties
+trait-heavy-language = Zware taal
+
+# Submit page
+submit-title = Toevoegen aan register
+submit-lead = Voeg een regel toe aan registry.csv op GitHub en open een pull request.
+submit-open-github = registry.csv bewerken op GitHub

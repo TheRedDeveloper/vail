@@ -249,8 +249,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = חיפוש במאגר - VAIL
 search-empty-title = לא נמצאו רשומות תואמות
-search-empty-body = לא מוצא את מה שצריך? אפשר להוסיף משחק, תוכנה או דבר ל-registry.csv ב-GitHub.
-search-empty-cta = הוסף ב-GitHub
+search-empty-body = לא מוצא את מה שצריך?
+search-empty-cta = הוסף בעצמך
 search-inspect-tag = בדוק תגית VAIL
 search-pagination = דפדוף
 search-prev = הקודם
@@ -381,3 +381,39 @@ quiz-back = חזרה
 quiz-start-over = התחל מחדש
 quiz-continue = המשך
 quiz-finish = סיום
+quiz-add-to-registry = הוסף למאגר
+
+# Registry item & trait pages
+item-meta-desc = { $title } ({ $category }) — תגית נגישות VAIL: { $vail }.
+item-edit-entry = ערוך ב-GitHub
+item-like-this-g = משחקים כאלה
+item-like-this-s = תוכנות כאלה
+item-like-this-w = אתרים כאלה
+item-like-this-v = שירותים כאלה
+item-like-this-e = חוויות כאלה
+item-like-this-t = דברים כאלה
+
+trait-across-categories = בכל הקטגוריות ({ $count })
+trait-no-vision = לא נדרשת ראייה
+trait-optional-vision = ראייה אופציונלית
+trait-low-vision = דרישת ראייה נמוכה
+trait-assisted-vision = אפשרויות ראייה
+trait-heavy-vision = דרישת ראייה גבוהה
+trait-no-audio = לא נדרש שמע
+trait-optional-audio = שמיעה אופציונלית
+trait-low-audio = דרישת שמע נמוכה
+trait-assisted-audio = אפשרויות שמע
+trait-heavy-audio = דרישת שמע גבוהה
+trait-low-input = דרישת שליטה נמוכה
+trait-assisted-input = אפשרויות שליטה
+trait-heavy-input = דרישת שליטה גבוהה
+trait-no-language = ללא שפה
+trait-optional-language = שפה אופציונלית
+trait-low-language = שפה פשוטה
+trait-assisted-language = אפשרויות שפה
+trait-heavy-language = שפה כבדה
+
+# Submit page
+submit-title = הוספה למאגר
+submit-lead = הוסף שורה ל-registry.csv ב-GitHub ופתח pull request.
+submit-open-github = ערוך את registry.csv ב-GitHub

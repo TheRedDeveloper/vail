@@ -171,8 +171,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = Chwilio'r Gofrestrfa - VAIL
 search-empty-title = Ni chanfuwyd unrhyw gofnodion yn cyfateb
-search-empty-body = Methu dod o hyd i'r hyn sydd ei angen arnat? Galli di ychwanegu gêm, meddalwedd neu beth at registry.csv ar GitHub.
-search-empty-cta = Ychwanegu ar GitHub
+search-empty-body = Methu dod o hyd i'r hyn sydd ei angen arnat?
+search-empty-cta = Ychwanega dy hun
 search-inspect-tag = Archwilio tag VAIL
 search-pagination = Tudalennaeth
 search-prev = Blaenorol
@@ -256,3 +256,39 @@ quiz-back = Nôl
 quiz-start-over = Dechrau eto
 quiz-continue = Parhau
 quiz-finish = Gorffen
+quiz-add-to-registry = Ychwanegu i'r gofrestrfa
+
+# Registry item & trait pages
+item-meta-desc = Tag hygyrchedd VAIL { $title } ({ $category }): { $vail }.
+item-edit-entry = Golygu ar GitHub
+item-like-this-g = Gemau fel hyn
+item-like-this-s = Meddalwedd fel hyn
+item-like-this-w = Gwefannau fel hyn
+item-like-this-v = Gwasanaethau fel hyn
+item-like-this-e = Profiadau fel hyn
+item-like-this-t = Pethau fel hyn
+
+trait-across-categories = Ar draws categorïau ({ $count })
+trait-no-vision = Dim angen golwg
+trait-optional-vision = Golwg dewisol
+trait-low-vision = Galw isel am olwg
+trait-assisted-vision = Opsiynau golwg
+trait-heavy-vision = Galw uchel am olwg
+trait-no-audio = Dim angen clyw
+trait-optional-audio = Clyw dewisol
+trait-low-audio = Galw isel am glyw
+trait-assisted-audio = Opsiynau sain
+trait-heavy-audio = Galw uchel am glyw
+trait-low-input = Rheolyddion syml
+trait-assisted-input = Opsiynau mewnbwn
+trait-heavy-input = Rheolyddion dwys
+trait-no-language = Heb iaith
+trait-optional-language = Iaith ddewisol
+trait-low-language = Iaith syml
+trait-assisted-language = Opsiynau iaith
+trait-heavy-language = Iaith anodd
+
+# Submit page
+submit-title = Ychwanegu i'r Gofrestrfa
+submit-lead = Ychwanega linell at registry.csv ar GitHub ac agor pull request.
+submit-open-github = Golygu registry.csv ar GitHub

@@ -157,8 +157,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = Kërko në Regjistër - VAIL
 search-empty-title = Nuk u gjetën regjistrime që përputhen
-search-empty-body = Nuk po gjen atë që të duhet? Mund të shtosh një lojë, softuer ose gjë te registry.csv në GitHub.
-search-empty-cta = Shto në GitHub
+search-empty-body = Nuk po gjen atë që të duhet?
+search-empty-cta = Shtoje vetë
 search-inspect-tag = Shiko etiketën VAIL
 search-pagination = Faqosja
 search-prev = E mëparshme
@@ -251,3 +251,39 @@ quiz-back = Prapa
 quiz-start-over = Fillo nga e para
 quiz-continue = Vazhdo
 quiz-finish = Përfundo
+quiz-add-to-registry = Shto në regjistër
+
+# Registry item & trait pages
+item-meta-desc = Etiketa e aksesueshmërisë VAIL për { $title } ({ $category }): { $vail }.
+item-edit-entry = Ndrysho në GitHub
+item-like-this-g = Lojëra si kjo
+item-like-this-s = Softuer si ky
+item-like-this-w = Faqe interneti si kjo
+item-like-this-v = Shërbime si ky
+item-like-this-e = Përvoja si kjo
+item-like-this-t = Gjëra si kjo
+
+trait-across-categories = Në të gjitha kategoritë ({ $count })
+trait-no-vision = Pa nevojë për shikim
+trait-optional-vision = Shikim opsional
+trait-low-vision = Kërkesë e ulët për shikim
+trait-assisted-vision = Opsione shikimi
+trait-heavy-vision = Kërkesë e lartë për shikim
+trait-no-audio = Pa nevojë për zë
+trait-optional-audio = Dëgjim opsional
+trait-low-audio = Kërkesë e ulët për dëgjim
+trait-assisted-audio = Opsione zëri
+trait-heavy-audio = Kërkesë e lartë për dëgjim
+trait-low-input = Kërkesë e ulët për hyrje
+trait-assisted-input = Opsione hyrjeje
+trait-heavy-input = Kërkesë e lartë për hyrje
+trait-no-language = Pa gjuhë
+trait-optional-language = Gjuhë opsionale
+trait-low-language = Gjuhë bazë
+trait-assisted-language = Opsione gjuhe
+trait-heavy-language = Kërkesë e lartë për gjuhë
+
+# Submit page
+submit-title = Shto në Regjistër
+submit-lead = Shto një rresht te registry.csv në GitHub dhe hap një pull request.
+submit-open-github = Ndrysho registry.csv në GitHub

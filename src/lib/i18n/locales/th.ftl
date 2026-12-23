@@ -151,8 +151,8 @@ extra-lang-list = ภาษาที่รองรับ: { $list }
 # Search page
 search-title = ค้นหาในทะเบียน - VAIL
 search-empty-title = ไม่พบรายการที่ตรงกัน
-search-empty-body = หาสิ่งที่ต้องการไม่เจอใช่ไหม? คุณสามารถเพิ่มเกม ซอฟต์แวร์ หรือสิ่งของลงใน registry.csv บน GitHub ได้
-search-empty-cta = เพิ่มบน GitHub
+search-empty-body = หาสิ่งที่ต้องการไม่เจอใช่ไหม?
+search-empty-cta = เพิ่มด้วยตัวเอง
 search-inspect-tag = ดูแท็ก VAIL
 search-pagination = การแบ่งหน้า
 search-prev = ก่อนหน้า
@@ -225,3 +225,39 @@ quiz-back = ย้อนกลับ
 quiz-start-over = เริ่มใหม่
 quiz-continue = ดำเนินการต่อ
 quiz-finish = เสร็จสิ้น
+quiz-add-to-registry = เพิ่มลงในทะเบียน
+
+# Registry item & trait pages
+item-meta-desc = แท็กการเข้าถึง VAIL ของ { $title } ({ $category }): { $vail }
+item-edit-entry = แก้ไขบน GitHub
+item-like-this-g = เกมที่คล้ายกัน
+item-like-this-s = ซอฟต์แวร์ที่คล้ายกัน
+item-like-this-w = เว็บไซต์ที่คล้ายกัน
+item-like-this-v = บริการที่คล้ายกัน
+item-like-this-e = ประสบการณ์ที่คล้ายกัน
+item-like-this-t = สิ่งของที่คล้ายกัน
+
+trait-across-categories = ข้ามทุกหมวดหมู่ ({ $count })
+trait-no-vision = ไม่ต้องใช้การมองเห็น
+trait-optional-vision = การมองเห็นเป็นตัวเลือกเสริม
+trait-low-vision = ใช้การมองเห็นน้อย
+trait-assisted-vision = ตัวเลือกด้านการมองเห็น
+trait-heavy-vision = ใช้การมองเห็นสูง
+trait-no-audio = ไม่ต้องใช้เสียง
+trait-optional-audio = การได้ยินเป็นตัวเลือกเสริม
+trait-low-audio = ใช้การได้ยินน้อย
+trait-assisted-audio = ตัวเลือกด้านเสียง
+trait-heavy-audio = ใช้การได้ยินสูง
+trait-low-input = ใช้การควบคุมน้อย
+trait-assisted-input = ตัวเลือกด้านการควบคุม
+trait-heavy-input = ใช้การควบคุมสูง
+trait-no-language = ไม่ใช้ภาษา
+trait-optional-language = ภาษาเป็นตัวเลือกเสริม
+trait-low-language = ภาษาพื้นฐาน
+trait-assisted-language = ตัวเลือกด้านภาษา
+trait-heavy-language = ใช้ภาษาสูง
+
+# Submit page
+submit-title = เพิ่มลงในทะเบียน
+submit-lead = เพิ่มหนึ่งบรรทัดลงใน registry.csv บน GitHub แล้วเปิด pull request
+submit-open-github = แก้ไข registry.csv บน GitHub

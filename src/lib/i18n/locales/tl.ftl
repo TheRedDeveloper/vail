@@ -157,8 +157,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = Maghanap sa Listahan - VAIL
 search-empty-title = Walang nakitang tumutugmang entry
-search-empty-body = Hindi mahanap ang kailangan mo? Maaari kang magdagdag ng laro, software, o bagay sa registry.csv sa GitHub.
-search-empty-cta = Idagdag sa GitHub
+search-empty-body = Hindi mahanap ang kailangan mo?
+search-empty-cta = Idagdag mo na lang
 search-inspect-tag = Suriin ang VAIL tag
 search-pagination = Paglalagay ng pahina
 search-prev = Nakaraan
@@ -279,3 +279,39 @@ quiz-back = Bumalik
 quiz-start-over = Magsimula Ulit
 quiz-continue = Magpatuloy
 quiz-finish = Tapusin
+quiz-add-to-registry = Idagdag sa listahan
+
+# Registry item & trait pages
+item-meta-desc = VAIL accessibility tag para sa { $title } ({ $category }): { $vail }.
+item-edit-entry = I-edit sa GitHub
+item-like-this-g = Mga laro na tulad nito
+item-like-this-s = Software na tulad nito
+item-like-this-w = Mga website na tulad nito
+item-like-this-v = Mga serbisyo na tulad nito
+item-like-this-e = Mga karanasan na tulad nito
+item-like-this-t = Mga bagay na tulad nito
+
+trait-across-categories = Sa lahat ng kategorya ({ $count })
+trait-no-vision = Hindi kailangan ng paningin
+trait-optional-vision = Opsyonal ang paningin
+trait-low-vision = Mababang pangangailangan sa paningin
+trait-assisted-vision = Mga opsyon sa paningin
+trait-heavy-vision = Mataas na pangangailangan sa paningin
+trait-no-audio = Hindi kailangan ng tunog
+trait-optional-audio = Opsyonal ang pandinig
+trait-low-audio = Mababang pangangailangan sa pandinig
+trait-assisted-audio = Mga opsyon sa tunog
+trait-heavy-audio = Mataas na pangangailangan sa pandinig
+trait-low-input = Mababang pangangailangan sa input
+trait-assisted-input = Mga opsyon sa input
+trait-heavy-input = Mataas na pangangailangan sa input
+trait-no-language = Walang wika
+trait-optional-language = Opsyonal ang wika
+trait-low-language = Simpleng wika
+trait-assisted-language = Mga opsyon sa wika
+trait-heavy-language = Mataas na pangangailangan sa wika
+
+# Submit page
+submit-title = Idagdag sa Listahan
+submit-lead = Magdagdag ng linya sa registry.csv sa GitHub at magbukas ng pull request.
+submit-open-github = I-edit ang registry.csv sa GitHub

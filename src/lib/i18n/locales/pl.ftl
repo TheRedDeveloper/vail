@@ -159,8 +159,8 @@ extra-lang-list = { $count ->
 # Search page
 search-title = Przeszukaj rejestr - VAIL
 search-empty-title = Nie znaleziono pasujących wpisów
-search-empty-body = Nie możesz znaleźć tego, czego szukasz? Możesz dodać grę, oprogramowanie lub rzecz do registry.csv na GitHubie.
-search-empty-cta = Dodaj na GitHubie
+search-empty-body = Nie możesz znaleźć tego, czego szukasz?
+search-empty-cta = Dodaj samodzielnie
 search-inspect-tag = Zobacz tag VAIL
 search-pagination = Stronicowanie
 search-prev = Poprzednia
@@ -255,3 +255,39 @@ quiz-back = Wstecz
 quiz-start-over = Zacznij od nowa
 quiz-continue = Dalej
 quiz-finish = Zakończ
+quiz-add-to-registry = Dodaj do rejestru
+
+# Registry item & trait pages
+item-meta-desc = { $title } ({ $category }) – tag dostępności VAIL: { $vail }.
+item-edit-entry = Edytuj na GitHubie
+item-like-this-g = Podobne gry
+item-like-this-s = Podobne oprogramowanie
+item-like-this-w = Podobne strony WWW
+item-like-this-v = Podobne usługi
+item-like-this-e = Podobne doświadczenia
+item-like-this-t = Podobne rzeczy
+
+trait-across-categories = We wszystkich kategoriach ({ $count })
+trait-no-vision = Wzrok niepotrzebny
+trait-optional-vision = Opcjonalny wzrok
+trait-low-vision = Niskie wymagania wzrokowe
+trait-assisted-vision = Opcje wzrokowe
+trait-heavy-vision = Wysokie wymagania wzrokowe
+trait-no-audio = Słuch niepotrzebny
+trait-optional-audio = Opcjonalny słuch
+trait-low-audio = Niskie wymagania słuchowe
+trait-assisted-audio = Opcje dźwiękowe
+trait-heavy-audio = Wysokie wymagania słuchowe
+trait-low-input = Niskie wymagania sterowania
+trait-assisted-input = Opcje sterowania
+trait-heavy-input = Wysokie wymagania sterowania
+trait-no-language = Bez języka
+trait-optional-language = Opcjonalny język
+trait-low-language = Podstawowy język
+trait-assisted-language = Opcje językowe
+trait-heavy-language = Wysokie wymagania językowe
+
+# Submit page
+submit-title = Dodaj do rejestru
+submit-lead = Dodaj wiersz do registry.csv na GitHubie i otwórz pull request.
+submit-open-github = Edytuj registry.csv na GitHubie

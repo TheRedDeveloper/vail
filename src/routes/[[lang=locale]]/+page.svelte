@@ -16,7 +16,7 @@
 
   function randomExampleHref(tag: string): string {
     const kind = pick(CATEGORY_SLUGS);
-    return `${resolve(`/${kind}`)}#${tag}`;
+    return `${resolve('/[[lang=locale]]/[category=category]', { lang: i18n.locale, category: kind })}#${tag}`;
   }
 
   onMount(() => {

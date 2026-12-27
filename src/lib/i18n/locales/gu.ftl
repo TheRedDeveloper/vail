@@ -5,8 +5,8 @@ skip-to-main = મુખ્ય સામગ્રી પર જાઓ
 nav-primary = મુખ્ય નેવિગેશન
 nav-create = બનાવો
 nav-create-aria = VAIL ટૅગ બનાવો
-nav-search = શોધો
-nav-search-aria = રજિસ્ટ્રીમાં શોધો
+nav-search = બ્રાઉઝ કરો
+nav-search-aria = રજિસ્ટ્રી બ્રાઉઝ કરો
 nav-search-placeholder = શીર્ષક અથવા VAIL ટૅગ દ્વારા શોધો (દા.ત. Celeste, L0, I!*)
 nav-a11y-aria = પ્રદર્શન અને વાંચન વિકલ્પો
 nav-lang-aria = ભાષા: { $name }
@@ -34,7 +34,11 @@ lang-empty = કોઈ મેળ ખાતી ભાષા નથી
 site-description = VAIL એ રમતો, સૉફ્ટવેર અને ઇન્ટરેક્ટિવ વસ્તુઓ માટે એક ટૂંકો, વાંચવામાં સરળ સુલભતા ટૅગ છે.
 home-lead = રમતો, સૉફ્ટવેર અને ઇન્ટરેક્ટિવ વસ્તુઓ માટે એક ટૂંકો સુલભતા ટૅગ. VAIL ટૅગ બતાવે છે કે કોઈ વસ્તુ તમારી દૃષ્ટિ, શ્રવણ, શારીરિક ઇનપુટ અને ભાષા પાસેથી શું માંગે છે.
 home-example = ઉદાહરણ:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = તેનો અર્થ જોવા માટે ક્લિક કરો અથવા
 home-example-aria = ઉદાહરણ VAIL ટૅગ { $tag } તપાસો
+home-browse-tags = ટૅગ્સ બ્રાઉઝ કરો
+home-create-own = તમારો પોતાનો બનાવો
 
 home-demands = જરૂરિયાતો
 pillar-vision = દૃષ્ટિ
@@ -48,16 +52,22 @@ pillar-language-desc = ભાષા કેટલી જટિલ છે અન�
 
 home-scale = માપદંડ
 tier-0-label = જરૂરી નથી
+tier-0-symbol-sr = ચિહ્ન 0:
 tier-0-desc = સંપૂર્ણ અનુભવ માટે જરૂરી નથી; તેના વિના કંઈ ગુમાવાતું નથી (દા.ત. `A0` શાંત અથવા સંપૂર્ણ કૅપ્શન સાથે, `L0` કોઈ શબ્દો નહીં).
 tier-1-label = વૈકલ્પિક
+tier-1-symbol-sr = ચિહ્ન 1:
 tier-1-desc = અર્થ, વાતાવરણ અથવા અનુભૂતિ ઉમેરે છે, પરંતુ તેના વિના પણ સંપૂર્ણ રીતે કામ કરે છે (દા.ત. `A1` માં સંગીત, `V1` માં દૃશ્યો).
 tier-low-label = ઓછું
+tier-low-symbol-sr = ચિહ્ન - (હાઇફન):
 tier-low-desc = ખૂબ હળવી જરૂરિયાત: મોટું UI, શાંત ગતિ અથવા ટૂંકા, સરળ લેબલ્સ.
 tier-std-label = સામાન્ય
+tier-std-symbol-sr = ખાલી (કોઈ ચિહ્ન નથી):
 tier-std-desc = સૉફ્ટવેર અથવા રમતો માટે સામાન્ય રોજિંદી અપેક્ષાઓ.
 tier-heavy-label = વધારે
+tier-heavy-symbol-sr = ચિહ્ન ! (ઉદ્ગાર ચિહ્ન):
 tier-heavy-desc = ઊંચી જરૂરિયાત: કડક ટાઈમર, ફરજિયાત અવાજ સંકેતો, ખૂબ નાનું UI અથવા ભારે ભાષા.
 tier-assisted-label = સહાયક
+tier-assisted-symbol-sr = ચિહ્ન * (ફુદડી):
 tier-assisted-desc = જ્યારે બિલ્ટ-ઇન સુલભતા વિકલ્પો સામેલ હોય ત્યારે કોઈપણ સ્તરમાં ઉમેરો.
 
 home-devices-title = ઇનપુટ ઉપકરણ કોડ્સ
@@ -154,8 +164,8 @@ extra-lang-list = સપોર્ટેડ { $count ->
    *[other] ભાષાઓ
 }: { $list }.
 
-# Search page
-search-title = રજિસ્ટ્રીમાં શોધો - VAIL
+# Browse page
+search-title = રજિસ્ટ્રી બ્રાઉઝ કરો - VAIL
 search-empty-title = કોઈ મેળ ખાતી એન્ટ્રી મળી નથી
 search-empty-body = તમને જે જોઈએ છે તે મળતું નથી?
 search-empty-cta = જાતે ઉમેરો

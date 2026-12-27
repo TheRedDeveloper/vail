@@ -5,8 +5,8 @@ skip-to-main = メインコンテンツへ移動
 nav-primary = メインナビゲーション
 nav-create = 作成
 nav-create-aria = VAILタグを作成
-nav-search = 検索
-nav-search-aria = レジストリを検索
+nav-search = 一覧
+nav-search-aria = レジストリを一覧表示
 nav-search-placeholder = タイトルやVAILタグで検索（例: Celeste, L0, I!*）
 nav-a11y-aria = 表示と読みやすさのオプション
 nav-lang-aria = 言語: { $name }
@@ -34,7 +34,11 @@ lang-empty = 一致する言語がありません
 site-description = VAILは、ゲームやソフトウェア、インタラクティブなもの向けの短くて読みやすいアクセシビリティタグです。
 home-lead = ゲームやソフトウェア、インタラクティブなもの向けの短いアクセシビリティタグです。VAILタグは、視覚・聴覚・操作・言語の面で何が必要かを示します。
 home-example = 例:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = クリックして意味を確認、または
 home-example-aria = 例のVAILタグ { $tag } を確認
+home-browse-tags = タグ一覧を見る
+home-create-own = 自分で作成
 
 home-demands = 必要な要素
 pillar-vision = 視覚
@@ -48,16 +52,22 @@ pillar-language-desc = 言葉の難しさと、対応している言語。
 
 home-scale = 段階
 tier-0-label = 不要
+tier-0-symbol-sr = 記号 0:
 tier-0-desc = 全体を体験するのに不要で、なくても何も失われません（例: `A0` 無音または完全字幕対応、`L0` 言葉なし）。
 tier-1-label = 任意
+tier-1-symbol-sr = 記号 1:
 tier-1-desc = 意味や雰囲気、手触りを加えますが、なくても完全に動作します（例: `A1` の音楽、`V1` の映像）。
 tier-low-label = 低
+tier-low-symbol-sr = 記号 - (ハイフン):
 tier-low-desc = 負担がとても軽い: 大きなUI、落ち着いたペース、短く簡単な言葉。
 tier-std-label = 標準
+tier-std-symbol-sr = なし (記号なし):
 tier-std-desc = 日常的なソフトウェアやゲームで一般的な水準。
 tier-heavy-label = 高
+tier-heavy-symbol-sr = 記号 ! (感嘆符):
 tier-heavy-desc = 負担が大きい: 厳しい制限時間、必須の音の手がかり、極小UI、難しい言葉。
 tier-assisted-label = 支援あり
+tier-assisted-symbol-sr = 記号 * (アスタリスク):
 tier-assisted-desc = 内蔵のアクセシビリティ機能がある場合に、どの段階にも付けられます。
 
 home-devices-title = 入力デバイスコード
@@ -151,8 +161,8 @@ extra-lang-list = { $count ->
    *[other] 対応言語
 }: { $list }。
 
-# Search page
-search-title = レジストリを検索 - VAIL
+# Browse page
+search-title = レジストリを一覧表示 - VAIL
 search-empty-title = 一致する項目が見つかりません
 search-empty-body = お探しのものが見つかりませんか？
 search-empty-cta = 自分で追加する

@@ -5,8 +5,8 @@ skip-to-main = Ir al contenido principal
 nav-primary = Navegación principal
 nav-create = Crear
 nav-create-aria = Crear etiqueta VAIL
-nav-search = Buscar
-nav-search-aria = Buscar en el registro
+nav-search = Explorar
+nav-search-aria = Explorar el registro
 nav-search-placeholder = Buscar por título o etiqueta VAIL (ej. Celeste, L0, I!*)
 nav-a11y-aria = Opciones de pantalla y lectura
 nav-lang-aria = Idioma: { $name }
@@ -34,7 +34,11 @@ lang-empty = No hay idiomas que coincidan
 site-description = VAIL es una etiqueta de accesibilidad corta y fácil de leer para juegos, software y cosas interactivas.
 home-lead = Una etiqueta de accesibilidad corta para juegos, software y cosas interactivas. Una etiqueta VAIL muestra lo que algo exige de tu vista, oído, control físico e idioma.
 home-example = Ejemplo:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = haz clic para ver qué significa o
 home-example-aria = Inspeccionar etiqueta VAIL de ejemplo { $tag }
+home-browse-tags = explora etiquetas
+home-create-own = crea la tuya
 
 home-demands = Exigencias
 pillar-vision = Vista
@@ -48,16 +52,22 @@ pillar-language-desc = Qué tan complejo es el idioma y qué idiomas están incl
 
 home-scale = Escala
 tier-0-label = No necesario
+tier-0-symbol-sr = Símbolo 0:
 tier-0-desc = No hace falta para la experiencia completa; no se pierde nada sin ello (ej. `A0` sin sonido o totalmente subtitulado, `L0` sin palabras).
 tier-1-label = Opcional
+tier-1-symbol-sr = Símbolo 1:
 tier-1-desc = Aporta significado, ambiente o sensación, pero funciona por completo sin ello (ej. música en `A1`, gráficos en `V1`).
 tier-low-label = Bajo
+tier-low-symbol-sr = Símbolo - (guion):
 tier-low-desc = Exigencia muy ligera: interfaz grande, ritmo tranquilo o textos cortos y simples.
 tier-std-label = Estándar
+tier-std-symbol-sr = Vacío (sin símbolo):
 tier-std-desc = Exigencias normales del día a día para software o juegos.
 tier-heavy-label = Alto
+tier-heavy-symbol-sr = Símbolo ! (signo de exclamación):
 tier-heavy-desc = Exigencia alta: límites de tiempo estrictos, pistas de sonido obligatorias, interfaz diminuta o lenguaje complejo.
 tier-assisted-label = Asistido
+tier-assisted-symbol-sr = Símbolo * (asterisco):
 tier-assisted-desc = Añádelo a cualquier nivel cuando incluye opciones de accesibilidad integradas.
 
 home-devices-title = Códigos de dispositivos de entrada
@@ -154,8 +164,8 @@ extra-lang-list = { $count ->
    *[other] Idiomas compatibles
 }: { $list }.
 
-# Search page
-search-title = Buscar en el registro - VAIL
+# Browse page
+search-title = Explorar el registro - VAIL
 search-empty-title = No se encontraron entradas
 search-empty-body = ¿No encuentras lo que buscas?
 search-empty-cta = Añádelo tú mismo

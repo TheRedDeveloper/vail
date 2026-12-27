@@ -5,8 +5,8 @@ skip-to-main = 跳到主要内容
 nav-primary = 主导航
 nav-create = 创建
 nav-create-aria = 创建 VAIL 标签
-nav-search = 搜索
-nav-search-aria = 搜索目录
+nav-search = 浏览
+nav-search-aria = 浏览目录
 nav-search-placeholder = 按名称或 VAIL 标签搜索（例如 Celeste、L0、I!*）
 nav-a11y-aria = 显示与阅读选项
 nav-lang-aria = 语言：{ $name }
@@ -34,7 +34,11 @@ lang-empty = 没有匹配的语言
 site-description = VAIL 是用于游戏、软件和互动事物的简短易读无障碍标签。
 home-lead = 用于游戏、软件和互动事物的简短无障碍标签。VAIL 标签可以显示某项内容对你的视觉、听觉、操作输入和语言的要求。
 home-example = 示例：
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = 点击查看含义，或
 home-example-aria = 查看示例 VAIL 标签 { $tag }
+home-browse-tags = 浏览标签
+home-create-own = 创建自己的标签
 
 home-demands = 要求维度
 pillar-vision = 视觉
@@ -48,16 +52,22 @@ pillar-language-desc = 语言有多复杂，以及包含哪些语言。
 
 home-scale = 等级刻度
 tier-0-label = 无需
+tier-0-symbol-sr = 符号 0：
 tier-0-desc = 完整体验不需要；没有它也不会损失任何内容（例如 `A0` 无声或全程字幕，`L0` 无文字或语音）。
 tier-1-label = 可选
+tier-1-symbol-sr = 符号 1：
 tier-1-desc = 能增添意义、氛围或感受，但没有它也能完整使用（例如 `A1` 中的音乐，`V1` 中的画面）。
 tier-low-label = 低
+tier-low-symbol-sr = 符号 -（连字符）：
 tier-low-desc = 要求很低：大界面、舒缓节奏或简短简单的词语。
 tier-std-label = 标准
+tier-std-symbol-sr = 空（无符号）：
 tier-std-desc = 日常软件或游戏的常见要求。
 tier-heavy-label = 高
+tier-heavy-symbol-sr = 符号 !（感叹号）：
 tier-heavy-desc = 要求较高：严格计时、必需声音提示、极小界面或复杂语言。
 tier-assisted-label = 辅助
+tier-assisted-symbol-sr = 符号 *（星号）：
 tier-assisted-desc = 当包含内置无障碍选项时，可附加到任意等级后。
 
 home-devices-title = 输入设备代码
@@ -151,8 +161,8 @@ extra-lang-list = { $count ->
    *[other] 支持的语言
 }：{ $list }。
 
-# Search page
-search-title = 搜索目录 - VAIL
+# Browse page
+search-title = 浏览目录 - VAIL
 search-empty-title = 未找到匹配条目
 search-empty-body = 找不到需要的内容？
 search-empty-cta = 自己添加

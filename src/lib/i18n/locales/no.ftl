@@ -5,8 +5,8 @@ skip-to-main = Hopp til hovedinnholdet
 nav-primary = Hovednavigasjon
 nav-create = Opprett
 nav-create-aria = Opprett VAIL-tagg
-nav-search = Søk
-nav-search-aria = Søk i registeret
+nav-search = Bla gjennom
+nav-search-aria = Bla gjennom registeret
 nav-search-placeholder = Søk på tittel eller VAIL-tagg (f.eks. Celeste, L0, I!*)
 nav-a11y-aria = Visnings- og lesealternativer
 nav-lang-aria = Språk: { $name }
@@ -34,7 +34,11 @@ lang-empty = Ingen matchende språk
 site-description = VAIL er en kort, lettlest tilgjengelighetsmerking for spill, programvare og interaktive ting.
 home-lead = En kort tilgjengelighetsmerking for spill, programvare og interaktive ting. En VAIL-tagg viser hva noe krever av synet ditt, hørselen, fysisk inndata og språk.
 home-example = Eksempel:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = klikk for å se hva den betyr, eller
 home-example-aria = Undersøk eksempel på VAIL-tagg { $tag }
+home-browse-tags = bla gjennom tagger
+home-create-own = lag din egen
 
 home-demands = Krav
 pillar-vision = Syn
@@ -48,16 +52,22 @@ pillar-language-desc = Hvor komplekst språket er og hvilke språk som følger m
 
 home-scale = Skala
 tier-0-label = Ikke nødvendig
+tier-0-symbol-sr = Symbol 0:
 tier-0-desc = Ikke nødvendig for hele opplevelsen; ingenting går tapt uten det (f.eks. `A0` lydløst eller fullt tekstet, `L0` uten ord).
 tier-1-label = Valgfritt
+tier-1-symbol-sr = Symbol 1:
 tier-1-desc = Tilfører mening, stemning eller følelse, men fungerer helt fint uten (f.eks. musikk i `A1`, grafikk i `V1`).
 tier-low-label = Lav
+tier-low-symbol-sr = Symbol - (bindestrek):
 tier-low-desc = Svært lite behov: stort grensesnitt, rolig tempo eller korte, enkle etiketter.
 tier-std-label = Standard
+tier-std-symbol-sr = Tomt (uten symbol):
 tier-std-desc = Vanlige hverdagsforventninger til programvare eller spill.
 tier-heavy-label = Høy
+tier-heavy-symbol-sr = Symbol ! (utropstegn):
 tier-heavy-desc = Høyt krav: stramme tidsfrister, påkrevde lydsignaler, knøttlite grensesnitt eller tungt språk.
 tier-assisted-label = Assistert
+tier-assisted-symbol-sr = Symbol * (stjerne):
 tier-assisted-desc = Legg til på hvilket som helst nivå når innebygde tilgjengelighetsvalg er inkludert.
 
 home-devices-title = Koder for inndataenheter
@@ -159,8 +169,8 @@ extra-lang-list = { $count ->
    *[other] Støttede språk
 }: { $list }.
 
-# Search page
-search-title = Søk i registeret - VAIL
+# Browse page
+search-title = Bla gjennom registeret - VAIL
 search-empty-title = Fant ingen matchende oppføringer
 search-empty-body = Finner du ikke det du trenger?
 search-empty-cta = Legg det til selv

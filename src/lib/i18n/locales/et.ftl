@@ -5,8 +5,8 @@ skip-to-main = Liigu põhisisu juurde
 nav-primary = Põhinavigatsioon
 nav-create = Loo
 nav-create-aria = Loo VAIL-silt
-nav-search = Otsi
-nav-search-aria = Otsi registrist
+nav-search = Sirvi
+nav-search-aria = Sirvi registrit
 nav-search-placeholder = Otsi pealkirja või VAIL-sildi järgi (nt Celeste, L0, I!*)
 nav-a11y-aria = Kuva- ja lugemisvalikud
 nav-lang-aria = Keel: { $name }
@@ -34,7 +34,11 @@ lang-empty = Sobivaid keeli ei leitud
 site-description = VAIL on lühike ja kergesti loetav ligipääsetavuse silt mängudele, tarkvarale ja interaktiivsetele asjadele.
 home-lead = Lühike ligipääsetavuse silt mängudele, tarkvarale ja interaktiivsetele asjadele. VAIL-silt näitab, mida miski nõuab sinu nägemiselt, kuulmiselt, füüsiliselt sisendilt ja keeleoskuselt.
 home-example = Näide:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = klõpsa, et näha, mida see tähendab, või
 home-example-aria = Uuri näidis-VAIL-silti { $tag }
+home-browse-tags = sirvi silte
+home-create-own = loo oma
 
 home-demands = Nõuded
 pillar-vision = Nägemine
@@ -48,16 +52,22 @@ pillar-language-desc = Kui keeruline on keel ja millised keeled on kaasas.
 
 home-scale = Skaala
 tier-0-label = Pole vajalik
+tier-0-symbol-sr = Sümbol 0:
 tier-0-desc = Täieliku kogemuse jaoks pole vaja; ilma selleta ei lähe midagi kaduma (nt `A0` hääletu või täielike subtiitritega, `L0` sõnadeta).
 tier-1-label = Valikuline
+tier-1-symbol-sr = Sümbol 1:
 tier-1-desc = Lisab tähendust, meeleolu või tunnetust, kuid töötab täielikult ka ilma selleta (nt muusika tasemel `A1`, visuaalid tasemel `V1`).
 tier-low-label = Madal
+tier-low-symbol-sr = Sümbol - (sidekriips):
 tier-low-desc = Väga väike nõue: suur kasutajaliides, rahulik tempo või lühikesed lihtsad sildid.
 tier-std-label = Tavaline
+tier-std-symbol-sr = Tühi (sümbol puudub):
 tier-std-desc = Tavalised igapäevased ootused tarkvarale või mängudele.
 tier-heavy-label = Kõrge
+tier-heavy-symbol-sr = Sümbol ! (hüüumärk):
 tier-heavy-desc = Suur nõue: ranged taimerid, kohustuslikud helisignaalid, pisike liides või nõudlik keel.
 tier-assisted-label = Toetatud
+tier-assisted-symbol-sr = Sümbol * (tärn):
 tier-assisted-desc = Lisa mis tahes tasemele, kui on sisseehitatud ligipääsetavuse valikud.
 
 home-devices-title = Sisendseadmete koodid
@@ -154,8 +164,8 @@ extra-lang-list = { $count ->
    *[other] Toetatud keeled
 }: { $list }.
 
-# Search page
-search-title = Otsi registrist - VAIL
+# Browse page
+search-title = Sirvi registrit - VAIL
 search-empty-title = Sobivaid kirjeid ei leitud
 search-empty-body = Ei leia otsitut?
 search-empty-cta = Lisa see ise

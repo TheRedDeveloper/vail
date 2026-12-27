@@ -5,8 +5,8 @@ skip-to-main = Ruka hadi maudhui makuu
 nav-primary = Uelekezaji mkuu
 nav-create = Unda
 nav-create-aria = Unda lebo ya VAIL
-nav-search = Tafuta
-nav-search-aria = Tafuta kwenye rejista
+nav-search = Vinjari
+nav-search-aria = Vinjari rejista
 nav-search-placeholder = Tafuta kwa jina au lebo ya VAIL (km. Celeste, L0, I!*)
 nav-a11y-aria = Chaguo za mwonekano na usomaji
 nav-lang-aria = Lugha: { $name }
@@ -34,7 +34,11 @@ lang-empty = Hakuna lugha zinazolingana
 site-description = VAIL ni lebo fupi, rahisi kusoma ya ufikivu kwa michezo, programu, na vitu shirikishi.
 home-lead = Lebo fupi ya ufikivu kwa michezo, programu, na vitu shirikishi. Lebo ya VAIL inaonyesha kile ambacho kitu kinahitaji kutoka kwa kuona kwako, kusikia, uingizaji wa kimwili, na lugha.
 home-example = Mfano:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = bofya uone maana yake au
 home-example-aria = Kagua mfano wa lebo ya VAIL { $tag }
+home-browse-tags = vinjari lebo
+home-create-own = unda yako
 
 home-demands = Mahitaji
 pillar-vision = Kuona
@@ -48,16 +52,22 @@ pillar-language-desc = Jinsi lugha ilivyo ngumu na lugha zipi zimejumuishwa.
 
 home-scale = Kipimo
 tier-0-label = Si lazima
+tier-0-symbol-sr = Alama 0:
 tier-0-desc = Haihitajiki kwa matumizi kamili; hakuna kinachopotea bila hiyo (km. `A0` kimya au yenye manukuu kamili, `L0` bila maneno).
 tier-1-label = Hiari
+tier-1-symbol-sr = Alama 1:
 tier-1-desc = Inaongeza maana, mazingira, au hisia, lakini inafanya kazi kikamilifu bila hiyo (km. muziki katika `A1`, picha katika `V1`).
 tier-low-label = Chini
+tier-low-symbol-sr = Alama - (kistari):
 tier-low-desc = Mahitaji mepesi sana: kiolesura kikubwa, mwendo wa utulivu, au lebo fupi na rahisi.
 tier-std-label = Kawaida
+tier-std-symbol-sr = Tupu (hakuna alama):
 tier-std-desc = Matarajio ya kawaida ya kila siku kwa programu au michezo.
 tier-heavy-label = Juu
+tier-heavy-symbol-sr = Alama ! (alama ya mshangao):
 tier-heavy-desc = Mahitaji makubwa: vipima muda vikali, ishara za sauti za lazima, kiolesura kidogo sana, au lugha ngumu.
 tier-assisted-label = Kwa Msaada
+tier-assisted-symbol-sr = Alama * (nyota):
 tier-assisted-desc = Ongeza kwa kiwango chochote wakati chaguo za ufikivu zilizojengewa ndani zimejumuishwa.
 
 home-devices-title = Misimbo ya Vifaa vya Uingizaji
@@ -238,8 +248,8 @@ extra-lang-list = { $count ->
    *[other] Lugha zinazotumika
 }: { $list }.
 
-# Search page
-search-title = Tafuta kwenye Rejista - VAIL
+# Browse page
+search-title = Vinjari Rejista - VAIL
 search-empty-title = Hakuna maingizo yanayolingana yaliyopatikana
 search-empty-body = Hupati unachotafuta?
 search-empty-cta = Kiongeze mwenyewe

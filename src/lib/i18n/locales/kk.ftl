@@ -5,8 +5,8 @@ skip-to-main = Негізгі мазмұнға өту
 nav-primary = Негізгі шарлау
 nav-create = Жасау
 nav-create-aria = VAIL белгісін жасау
-nav-search = Іздеу
-nav-search-aria = Тізілімнен іздеу
+nav-search = Шолу
+nav-search-aria = Тізілімді шолу
 nav-search-placeholder = Атауы немесе VAIL белгісі бойынша іздеу (мыс., Celeste, L0, I!*)
 nav-a11y-aria = Көрсету және оқу параметрлері
 nav-lang-aria = Тіл: { $name }
@@ -34,7 +34,11 @@ lang-empty = Сәйкес тілдер жоқ
 site-description = VAIL — ойындар, бағдарламалық жасақтама және интерактивті заттарға арналған қысқа, оңай оқылатын қолжетімділік белгісі.
 home-lead = Ойындар, бағдарламалық жасақтама және интерактивті заттарға арналған қысқа қолжетімділік белгісі. VAIL белгісі бір нәрсенің көру, есту, физикалық енгізу және тіл жағынан не талап ететінін көрсетеді.
 home-example = Мысал:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = мағынасын көру үшін басыңыз немесе
 home-example-aria = { $tag } мысал VAIL белгісін қарау
+home-browse-tags = белгілерді шолыңыз
+home-create-own = өзіңіздікін жасаңыз
 
 home-demands = Талаптар
 pillar-vision = Көру
@@ -48,16 +52,22 @@ pillar-language-desc = Тіл қаншалықты күрделі және қа�
 
 home-scale = Шкала
 tier-0-label = Қажет емес
+tier-0-symbol-sr = 0 таңбасы:
 tier-0-desc = Толық тәжірибе үшін қажет емес; онсыз ештеңе жоғалмайды (мыс., `A0` дыбыссыз немесе толық субтитрмен, `L0` сөзсіз).
 tier-1-label = Қосымша
+tier-1-symbol-sr = 1 таңбасы:
 tier-1-desc = Мағына, атмосфера немесе сезім қосады, бірақ онсыз да толық жұмыс істейді (мыс., `A1` ішіндегі музыка, `V1` ішіндегі көріністер).
 tier-low-label = Төмен
+tier-low-symbol-sr = - таңбасы (дефис):
 tier-low-desc = Өте жеңіл талап: үлкен интерфейс, баяу қарқын немесе қысқа, қарапайым жазулар.
 tier-std-label = Стандартты
+tier-std-symbol-sr = Бос (таңбасыз):
 tier-std-desc = Бағдарламалар немесе ойындар үшін әдеттегі күнделікті талаптар.
 tier-heavy-label = Жоғары
+tier-heavy-symbol-sr = ! таңбасы (леп белгісі):
 tier-heavy-desc = Жоғары талап: қатаң таймерлер, міндетті дыбыстық белгілер, өте ұсақ интерфейс немесе күрделі тіл.
 tier-assisted-label = Қолдау бар
+tier-assisted-symbol-sr = * таңбасы (жұлдызша):
 tier-assisted-desc = Кіріктірілген қолжетімділік параметрлері болған кезде кез келген деңгейге қос.
 
 home-devices-title = Енгізу құрылғыларының кодтары
@@ -165,8 +175,8 @@ extra-lang-list = { $count ->
    *[other] Қолдау көрсетілетін тілдер
 }: { $list }.
 
-# Search page
-search-title = Тізілімнен іздеу - VAIL
+# Browse page
+search-title = Тізілімді шолу - VAIL
 search-empty-title = Сәйкес жазбалар табылмады
 search-empty-body = Іздегеніңді таба алмадың ба?
 search-empty-cta = Өзің қос

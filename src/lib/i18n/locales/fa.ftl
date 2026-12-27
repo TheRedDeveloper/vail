@@ -5,8 +5,8 @@ skip-to-main = رفتن به محتوای اصلی
 nav-primary = ناوبری اصلی
 nav-create = ساختن
 nav-create-aria = ساخت برچسب VAIL
-nav-search = جستجو
-nav-search-aria = جستجو در فهرست
+nav-search = مرور
+nav-search-aria = مرور فهرست
 nav-search-placeholder = جستجو بر اساس عنوان یا برچسب VAIL (مثل Celeste، L0، I!*)
 nav-a11y-aria = گزینه‌های نمایش و خواندن
 nav-lang-aria = زبان: { $name }
@@ -34,7 +34,11 @@ lang-empty = زبانی پیدا نشد
 site-description = VAIL یک برچسب دسترسی‌پذیری کوتاه و ساده برای بازی‌ها، نرم‌افزارها و چیزهای تعاملی است.
 home-lead = یک برچسب دسترسی‌پذیری کوتاه برای بازی‌ها، نرم‌افزارها و چیزهای تعاملی. برچسب VAIL نشان می‌دهد چیزی از بینایی، شنوایی، ورودی فیزیکی و زبان شما چه انتظاری دارد.
 home-example = نمونه:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = برای دیدن معنی‌اش کلیک کن یا
 home-example-aria = بررسی برچسب VAIL نمونه { $tag }
+home-browse-tags = برچسب‌ها را مرور کن
+home-create-own = برچسب خودت را بساز
 
 home-demands = نیازها
 pillar-vision = بینایی
@@ -48,16 +52,22 @@ pillar-language-desc = چقدر زبان پیچیده است و چه زبان‌
 
 home-scale = مقیاس
 tier-0-label = غیرضروری
+tier-0-symbol-sr = نماد 0:
 tier-0-desc = برای تجربه کامل نیازی نیست؛ بدون آن چیزی از دست نمی‌رود (مثلاً `A0` بی‌صدا یا با زیرنویس کامل، `L0` بدون واژه).
 tier-1-label = اختیاری
+tier-1-symbol-sr = نماد 1:
 tier-1-desc = معنا، فضا یا حس اضافه می‌کند، اما بدون آن هم کاملاً کار می‌کند (مثلاً موسیقی در `A1`، تصویر در `V1`).
 tier-low-label = کم
+tier-low-symbol-sr = نماد - (خط تیره):
 tier-low-desc = نیاز بسیار سبک: رابط کاربری بزرگ، آهنگ آرام یا برچسب‌های کوتاه و ساده.
 tier-std-label = معمولی
+tier-std-symbol-sr = خالی (بدون نماد):
 tier-std-desc = انتظارات عادی روزمره برای نرم‌افزار یا بازی.
 tier-heavy-label = زیاد
+tier-heavy-symbol-sr = نماد ! (علامت تعجب):
 tier-heavy-desc = نیاز بالا: زمان‌بندی سخت‌گیرانه، نشانه‌های صوتی اجباری، رابط کاربری بسیار کوچک یا زبان سنگین.
 tier-assisted-label = کمکی
+tier-assisted-symbol-sr = نماد * (ستاره):
 tier-assisted-desc = وقتی گزینه‌های دسترسی‌پذیری داخلی وجود دارد، به هر سطحی اضافه کنید.
 
 home-devices-title = کد دستگاه‌های ورودی
@@ -151,8 +161,8 @@ extra-lang-list = { $count ->
    *[other] زبان‌های پشتیبانی‌شده
 }: { $list }.
 
-# Search page
-search-title = جستجو در فهرست - VAIL
+# Browse page
+search-title = مرور فهرست - VAIL
 search-empty-title = موردی پیدا نشد
 search-empty-body = چیزی را که دنبالش هستید پیدا نمی‌کنید؟
 search-empty-cta = خودتان اضافه کنید

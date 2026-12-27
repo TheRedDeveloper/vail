@@ -5,8 +5,8 @@ skip-to-main = Անցնել հիմնական բովանդակությանը
 nav-primary = Հիմնական նավիգացիա
 nav-create = Ստեղծել
 nav-create-aria = Ստեղծել VAIL պիտակ
-nav-search = Որոնել
-nav-search-aria = Որոնել գրանցամատյանում
+nav-search = Զննել
+nav-search-aria = Զննել գրանցամատյանը
 nav-search-placeholder = Որոնել ըստ անվանման կամ VAIL պիտակի (օր. Celeste, L0, I!*)
 nav-a11y-aria = Ցուցադրման և ընթերցման ընտրանքներ
 nav-lang-aria = Լեզու՝ { $name }
@@ -34,7 +34,11 @@ lang-empty = Համապատասխան լեզուներ չկան
 site-description = VAIL-ը կարճ, հեշտ ընթերցվող հասանելիության պիտակ է խաղերի, ծրագրերի և ինտերակտիվ բաների համար։
 home-lead = Կարճ հասանելիության պիտակ խաղերի, ծրագրերի և ինտերակտիվ բաների համար։ VAIL պիտակը ցույց է տալիս, թե ինչ է պահանջում տվյալ բանը քո տեսողությունից, լսողությունից, ֆիզիկական մուտքագրումից և լեզվից։
 home-example = Օրինակ՝
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = սեղմիր՝ տեսնելու, թե ինչ է նշանակում, կամ
 home-example-aria = Դիտել օրինակ VAIL պիտակը՝ { $tag }
+home-browse-tags = զննիր պիտակները
+home-create-own = ստեղծիր քոնը
 
 home-demands = Պահանջներ
 pillar-vision = Տեսողություն
@@ -48,16 +52,22 @@ pillar-language-desc = Որքան բարդ է լեզուն և որ լեզուն�
 
 home-scale = Սանդղակ
 tier-0-label = Անհրաժեշտ չէ
+tier-0-symbol-sr = 0 նշան՝
 tier-0-desc = Պարտադիր չէ լիարժեք փորձառության համար. առանց դրա ոչինչ չի կորչում (օր.՝ `A0` անձայն կամ լրիվ ենթագրերով, `L0` առանց բառերի)։
 tier-1-label = Լրացուցիչ
+tier-1-symbol-sr = 1 նշան՝
 tier-1-desc = Ավելացնում է իմաստ, մթնոլորտ կամ զգացողություն, բայց լիովին աշխատում է նաև առանց դրա (օր.՝ երաժշտություն `A1`-ում, պատկերներ `V1`-ում)։
 tier-low-label = Ցածր
+tier-low-symbol-sr = - նշան (գծիկ)՝
 tier-low-desc = Շատ թեթև պահանջ՝ մեծ միջերես, հանգիստ տեմպ կամ կարճ, պարզ գրություններ։
 tier-std-label = Ստանդարտ
+tier-std-symbol-sr = Դատարկ (առանց նշանի)՝
 tier-std-desc = Սովորական ամենօրյա ակնկալիքներ ծրագրերի կամ խաղերի համար։
 tier-heavy-label = Բարձր
+tier-heavy-symbol-sr = ! նշան (բացականչական նշան)՝
 tier-heavy-desc = Բարձր պահանջ՝ խիստ ժամանակաչափեր, պարտադիր ձայնային ազդանշաններ, շատ մանր միջերես կամ բարդ լեզու։
 tier-assisted-label = Աջակցությամբ
+tier-assisted-symbol-sr = * նշան (աստղանիշ)՝
 tier-assisted-desc = Ավելացրու ցանկացած մակարդակի, երբ ներառված են ներկառուցված հասանելիության ընտրանքներ։
 
 home-devices-title = Մուտքագրման սարքերի կոդեր
@@ -161,8 +171,8 @@ extra-lang-list = { $count ->
    *[other] Աջակցվող լեզուները
 }՝ { $list }։
 
-# Search page
-search-title = Որոնել գրանցամատյանում - VAIL
+# Browse page
+search-title = Զննել գրանցամատյանը - VAIL
 search-empty-title = Համապատասխան գրառումներ չեն գտնվել
 search-empty-body = Չե՞ս գտնում այն, ինչ փնտրում ես։
 search-empty-cta = Ինքդ ավելացրու

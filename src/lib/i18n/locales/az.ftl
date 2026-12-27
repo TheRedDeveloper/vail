@@ -5,8 +5,8 @@ skip-to-main = Əsas məzmuna keç
 nav-primary = Əsas naviqasiya
 nav-create = Yarat
 nav-create-aria = VAIL teqi yarat
-nav-search = Axtar
-nav-search-aria = Reyestrdə axtar
+nav-search = Gözdən keçir
+nav-search-aria = Reyestri gözdən keçir
 nav-search-placeholder = Ad və ya VAIL teqinə görə axtar (məs. Celeste, L0, I!*)
 nav-a11y-aria = Görüntü və oxu seçimləri
 nav-lang-aria = Dil: { $name }
@@ -34,7 +34,11 @@ lang-empty = Uyğun dil yoxdur
 site-description = VAIL oyunlar, proqram təminatı və interaktiv şeylər üçün qısa, oxunaqlı əlçatanlıq teqidir.
 home-lead = Oyunlar, proqram təminatı və interaktiv şeylər üçün qısa əlçatanlıq teqi. VAIL teqi bir şeyin görmə, eşitmə, fiziki daxiletmə və dilindən nə tələb etdiyini göstərir.
 home-example = Nümunə:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = nə demək olduğunu görmək üçün kliklə və ya
 home-example-aria = Nümunə VAIL teqini yoxla: { $tag }
+home-browse-tags = teqləri gözdən keçir
+home-create-own = öz teqini yarat
 
 home-demands = Tələblər
 pillar-vision = Görmə
@@ -48,16 +52,22 @@ pillar-language-desc = Dilin nə qədər mürəkkəb olması və hansı dilləri
 
 home-scale = Şkala
 tier-0-label = Lazım deyil
+tier-0-symbol-sr = Simvol 0:
 tier-0-desc = Tam təcrübə üçün lazım deyil; onsuz heç nə itirilmir (məs. `A0` səssiz və ya tam altyazılı, `L0` sözsüz).
 tier-1-label = İstəyə bağlı
+tier-1-symbol-sr = Simvol 1:
 tier-1-desc = Məna, atmosfer və ya hiss əlavə edir, lakin onsuz da tam işləyir (məs. `A1`-də musiqi, `V1`-də görüntülər).
 tier-low-label = Aşağı
+tier-low-symbol-sr = Simvol - (defis):
 tier-low-desc = Çox yüngül tələb: böyük interfeys, sakit temp və ya qısa, sadə yazılar.
 tier-std-label = Standart
+tier-std-symbol-sr = Boş (simvol yoxdur):
 tier-std-desc = Proqram təminatı və ya oyunlar üçün adi gündəlik gözləntilər.
 tier-heavy-label = Yüksək
+tier-heavy-symbol-sr = Simvol ! (nida işarəsi):
 tier-heavy-desc = Yüksək tələb: sərt taymerlər, məcburi səs siqnalları, xırda interfeys və ya çətin dil.
 tier-assisted-label = Dəstəkli
+tier-assisted-symbol-sr = Simvol * (ulduz):
 tier-assisted-desc = Daxili əlçatanlıq seçimləri olduqda istənilən səviyyəyə əlavə et.
 
 home-devices-title = Daxiletmə cihazı kodları
@@ -165,8 +175,8 @@ extra-lang-list = { $count ->
    *[other] Dəstəklənən dillər
 }: { $list }.
 
-# Search page
-search-title = Reyestrdə axtar - VAIL
+# Browse page
+search-title = Reyestri gözdən keçir - VAIL
 search-empty-title = Uyğun qeyd tapılmadı
 search-empty-body = Axtardığını tapmırsan?
 search-empty-cta = Özün əlavə et

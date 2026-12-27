@@ -5,8 +5,8 @@ skip-to-main = Перейти к основному содержанию
 nav-primary = Основная навигация
 nav-create = Создать
 nav-create-aria = Создать тег VAIL
-nav-search = Поиск
-nav-search-aria = Поиск по реестру
+nav-search = Обзор
+nav-search-aria = Обзор реестра
 nav-search-placeholder = Поиск по названию или тегу VAIL (напр. Celeste, L0, I!*)
 nav-a11y-aria = Настройки отображения и чтения
 nav-lang-aria = Язык: { $name }
@@ -34,7 +34,11 @@ lang-empty = Подходящих языков не найдено
 site-description = VAIL — это короткий, понятный тег доступности для игр, программ и интерактивных вещей.
 home-lead = Короткий тег доступности для игр, программ и интерактивных вещей. Тег VAIL показывает, что требуется от твоего зрения, слуха, управления и знания языка.
 home-example = Пример:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = нажми, чтобы узнать, что он значит, или
 home-example-aria = Изучить пример тега VAIL { $tag }
+home-browse-tags = полистай теги
+home-create-own = создай свой
 
 home-demands = Требования
 pillar-vision = Зрение
@@ -48,16 +52,22 @@ pillar-language-desc = Насколько сложен язык и какие я
 
 home-scale = Шкала
 tier-0-label = Не нужно
+tier-0-symbol-sr = Символ 0:
 tier-0-desc = Не требуется для полного опыта; без этого ничего не теряется (напр. `A0` без звука или с полными субтитрами, `L0` без слов).
 tier-1-label = Необязательно
+tier-1-symbol-sr = Символ 1:
 tier-1-desc = Добавляет смысл, атмосферу или ощущения, но полностью работает и без этого (напр. музыка в `A1`, графика в `V1`).
 tier-low-label = Низкий
+tier-low-symbol-sr = Символ - (дефис):
 tier-low-desc = Совсем лёгкие требования: крупный интерфейс, спокойный темп или короткие простые подписи.
 tier-std-label = Стандартный
+tier-std-symbol-sr = Пусто (без символа):
 tier-std-desc = Обычные повседневные требования для программ или игр.
 tier-heavy-label = Высокий
+tier-heavy-symbol-sr = Символ ! (восклицательный знак):
 tier-heavy-desc = Высокие требования: жёсткие таймеры, обязательные звуковые сигналы, мелкий интерфейс или сложный язык.
 tier-assisted-label = С поддержкой
+tier-assisted-symbol-sr = Символ * (звёздочка):
 tier-assisted-desc = Добавляется к любому уровню, если встроены настройки доступности.
 
 home-devices-title = Коды устройств ввода
@@ -151,8 +161,8 @@ extra-lang-list = { $count ->
    *[other] Поддерживаемые языки
 }: { $list }.
 
-# Search page
-search-title = Поиск по реестру - VAIL
+# Browse page
+search-title = Обзор реестра - VAIL
 search-empty-title = Подходящих записей не найдено
 search-empty-body = Не можешь найти то, что нужно?
 search-empty-cta = Добавь сам

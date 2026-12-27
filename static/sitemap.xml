@@ -9,7 +9,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/en/search/</loc>
+    <loc>https://vail.cc.cd/en/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -49,7 +49,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/af/search/</loc>
+    <loc>https://vail.cc.cd/af/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -89,7 +89,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/ar/search/</loc>
+    <loc>https://vail.cc.cd/ar/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -129,7 +129,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/az/search/</loc>
+    <loc>https://vail.cc.cd/az/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -169,7 +169,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/be/search/</loc>
+    <loc>https://vail.cc.cd/be/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -209,7 +209,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/bg/search/</loc>
+    <loc>https://vail.cc.cd/bg/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -249,7 +249,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/bn/search/</loc>
+    <loc>https://vail.cc.cd/bn/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -289,7 +289,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/bs/search/</loc>
+    <loc>https://vail.cc.cd/bs/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -329,7 +329,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/ca/search/</loc>
+    <loc>https://vail.cc.cd/ca/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -369,7 +369,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/cs/search/</loc>
+    <loc>https://vail.cc.cd/cs/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -409,7 +409,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/cy/search/</loc>
+    <loc>https://vail.cc.cd/cy/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -449,7 +449,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/da/search/</loc>
+    <loc>https://vail.cc.cd/da/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -489,7 +489,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/de/search/</loc>
+    <loc>https://vail.cc.cd/de/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -529,7 +529,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/el/search/</loc>
+    <loc>https://vail.cc.cd/el/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -569,7 +569,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/es/search/</loc>
+    <loc>https://vail.cc.cd/es/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -609,7 +609,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/et/search/</loc>
+    <loc>https://vail.cc.cd/et/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -649,7 +649,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/fa/search/</loc>
+    <loc>https://vail.cc.cd/fa/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -689,7 +689,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/fi/search/</loc>
+    <loc>https://vail.cc.cd/fi/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -729,7 +729,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/fr/search/</loc>
+    <loc>https://vail.cc.cd/fr/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -769,7 +769,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/ga/search/</loc>
+    <loc>https://vail.cc.cd/ga/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -809,7 +809,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/gu/search/</loc>
+    <loc>https://vail.cc.cd/gu/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -849,7 +849,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/he/search/</loc>
+    <loc>https://vail.cc.cd/he/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -889,7 +889,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/hi/search/</loc>
+    <loc>https://vail.cc.cd/hi/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -929,7 +929,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/hr/search/</loc>
+    <loc>https://vail.cc.cd/hr/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -969,7 +969,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/hu/search/</loc>
+    <loc>https://vail.cc.cd/hu/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1009,7 +1009,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/hy/search/</loc>
+    <loc>https://vail.cc.cd/hy/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1049,7 +1049,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/id/search/</loc>
+    <loc>https://vail.cc.cd/id/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1089,7 +1089,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/is/search/</loc>
+    <loc>https://vail.cc.cd/is/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1129,7 +1129,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/it/search/</loc>
+    <loc>https://vail.cc.cd/it/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1169,7 +1169,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/ja/search/</loc>
+    <loc>https://vail.cc.cd/ja/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1209,7 +1209,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/ka/search/</loc>
+    <loc>https://vail.cc.cd/ka/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1249,7 +1249,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/kk/search/</loc>
+    <loc>https://vail.cc.cd/kk/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1289,7 +1289,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/kn/search/</loc>
+    <loc>https://vail.cc.cd/kn/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1329,7 +1329,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/ko/search/</loc>
+    <loc>https://vail.cc.cd/ko/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1369,7 +1369,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/lt/search/</loc>
+    <loc>https://vail.cc.cd/lt/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1409,7 +1409,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/lv/search/</loc>
+    <loc>https://vail.cc.cd/lv/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1449,7 +1449,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/mk/search/</loc>
+    <loc>https://vail.cc.cd/mk/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1489,7 +1489,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/ml/search/</loc>
+    <loc>https://vail.cc.cd/ml/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1529,7 +1529,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/mr/search/</loc>
+    <loc>https://vail.cc.cd/mr/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1569,7 +1569,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/ms/search/</loc>
+    <loc>https://vail.cc.cd/ms/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1609,7 +1609,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/nl/search/</loc>
+    <loc>https://vail.cc.cd/nl/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1649,7 +1649,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/no/search/</loc>
+    <loc>https://vail.cc.cd/no/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1689,7 +1689,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/pa/search/</loc>
+    <loc>https://vail.cc.cd/pa/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1729,7 +1729,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/pl/search/</loc>
+    <loc>https://vail.cc.cd/pl/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1769,7 +1769,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/pt/search/</loc>
+    <loc>https://vail.cc.cd/pt/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1809,7 +1809,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/ro/search/</loc>
+    <loc>https://vail.cc.cd/ro/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1849,7 +1849,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/ru/search/</loc>
+    <loc>https://vail.cc.cd/ru/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1889,7 +1889,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/sk/search/</loc>
+    <loc>https://vail.cc.cd/sk/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1929,7 +1929,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/sl/search/</loc>
+    <loc>https://vail.cc.cd/sl/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1969,7 +1969,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/sq/search/</loc>
+    <loc>https://vail.cc.cd/sq/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -2009,7 +2009,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/sr/search/</loc>
+    <loc>https://vail.cc.cd/sr/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -2049,7 +2049,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/sv/search/</loc>
+    <loc>https://vail.cc.cd/sv/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -2089,7 +2089,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/sw/search/</loc>
+    <loc>https://vail.cc.cd/sw/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -2129,7 +2129,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/ta/search/</loc>
+    <loc>https://vail.cc.cd/ta/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -2169,7 +2169,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/te/search/</loc>
+    <loc>https://vail.cc.cd/te/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -2209,7 +2209,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/th/search/</loc>
+    <loc>https://vail.cc.cd/th/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -2249,7 +2249,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/tl/search/</loc>
+    <loc>https://vail.cc.cd/tl/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -2289,7 +2289,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/tp/search/</loc>
+    <loc>https://vail.cc.cd/tp/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -2329,7 +2329,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/tr/search/</loc>
+    <loc>https://vail.cc.cd/tr/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -2369,7 +2369,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/uk/search/</loc>
+    <loc>https://vail.cc.cd/uk/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -2409,7 +2409,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/ur/search/</loc>
+    <loc>https://vail.cc.cd/ur/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -2449,7 +2449,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/uz/search/</loc>
+    <loc>https://vail.cc.cd/uz/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -2489,7 +2489,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/vi/search/</loc>
+    <loc>https://vail.cc.cd/vi/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -2529,7 +2529,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/zh/search/</loc>
+    <loc>https://vail.cc.cd/zh/browse/</loc>
     <priority>0.6</priority>
   </url>
   <url>

@@ -5,8 +5,8 @@ skip-to-main = 본문으로 건너뛰기
 nav-primary = 기본 탐색
 nav-create = 만들기
 nav-create-aria = VAIL 태그 만들기
-nav-search = 검색
-nav-search-aria = 목록 검색
+nav-search = 둘러보기
+nav-search-aria = 목록 둘러보기
 nav-search-placeholder = 제목 또는 VAIL 태그로 검색 (예: Celeste, L0, I!*)
 nav-a11y-aria = 화면 및 읽기 옵션
 nav-lang-aria = 언어: { $name }
@@ -34,7 +34,11 @@ lang-empty = 일치하는 언어가 없습니다
 site-description = VAIL은 게임, 소프트웨어 및 상호작용 콘텐츠를 위한 짧고 읽기 쉬운 접근성 태그입니다.
 home-lead = 게임, 소프트웨어 및 상호작용 콘텐츠를 위한 짧은 접근성 태그입니다. VAIL 태그는 시각, 청각, 조작 입력, 언어 면에서 무엇이 필요한지 보여줍니다.
 home-example = 예시:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = 클릭해서 뜻 보기 또는
 home-example-aria = 예시 VAIL 태그 { $tag } 살펴보기
+home-browse-tags = 태그 둘러보기
+home-create-own = 직접 만들기
 
 home-demands = 요구 수준
 pillar-vision = 시각
@@ -48,16 +52,22 @@ pillar-language-desc = 언어가 얼마나 어려운지, 그리고 어떤 언어
 
 home-scale = 척도
 tier-0-label = 필요 없음
+tier-0-symbol-sr = 기호 0:
 tier-0-desc = 전체 경험에 필요하지 않으며, 없어도 놓치는 것이 없습니다(예: `A0` 무음 또는 전체 자막, `L0` 말이나 글 없음).
 tier-1-label = 선택 사항
+tier-1-symbol-sr = 기호 1:
 tier-1-desc = 의미나 분위기, 느낌을 더해주지만 없어도 완전히 작동합니다(예: `A1`의 음악, `V1`의 그래픽).
 tier-low-label = 낮음
+tier-low-symbol-sr = 기호 - (하이픈):
 tier-low-desc = 부담이 매우 적음: 큰 UI, 여유로운 속도, 짧고 쉬운 말.
 tier-std-label = 보통
+tier-std-symbol-sr = 비어 있음 (기호 없음):
 tier-std-desc = 일상적인 소프트웨어나 게임의 일반적인 수준.
 tier-heavy-label = 높음
+tier-heavy-symbol-sr = 기호 ! (느낌표):
 tier-heavy-desc = 부담이 큼: 엄격한 시간 제한, 필수 소리 단서, 아주 작은 UI, 어려운 언어.
 tier-assisted-label = 보조 있음
+tier-assisted-symbol-sr = 기호 * (별표):
 tier-assisted-desc = 내장 접근성 옵션이 포함된 경우 어느 단계에나 붙입니다.
 
 home-devices-title = 입력 장치 코드
@@ -151,8 +161,8 @@ extra-lang-list = { $count ->
    *[other] 지원 언어
 }: { $list }.
 
-# Search page
-search-title = 목록 검색 - VAIL
+# Browse page
+search-title = 목록 둘러보기 - VAIL
 search-empty-title = 일치하는 항목이 없습니다
 search-empty-body = 원하는 항목을 찾을 수 없나요?
 search-empty-cta = 직접 추가하기

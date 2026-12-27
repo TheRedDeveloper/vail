@@ -5,8 +5,8 @@ skip-to-main = Kalo te përmbajtja kryesore
 nav-primary = Navigimi kryesor
 nav-create = Krijo
 nav-create-aria = Krijo etiketë VAIL
-nav-search = Kërko
-nav-search-aria = Kërko në regjistër
+nav-search = Shfleto
+nav-search-aria = Shfleto regjistrin
 nav-search-placeholder = Kërko sipas titullit ose etiketës VAIL (p.sh. Celeste, L0, I!*)
 nav-a11y-aria = Opsionet e shfaqjes dhe leximit
 nav-lang-aria = Gjuha: { $name }
@@ -34,7 +34,11 @@ lang-empty = Nuk ka gjuhë që përputhen
 site-description = VAIL është një etiketë e shkurtër dhe e lehtë për t'u kuptuar e aksesueshmërisë për lojëra, softuer dhe gjëra interaktive.
 home-lead = Një etiketë e shkurtër aksesueshmërie për lojëra, softuer dhe gjëra interaktive. Një etiketë VAIL tregon çfarë kërkon diçka nga shikimi, dëgjimi, hyrja fizike dhe gjuha jote.
 home-example = Shembull:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = kliko për të parë çfarë do të thotë ose
 home-example-aria = Shiko etiketën shembull VAIL { $tag }
+home-browse-tags = shfleto etiketat
+home-create-own = krijo tënden
 
 home-demands = Kërkesat
 pillar-vision = Shikimi
@@ -48,16 +52,22 @@ pillar-language-desc = Sa komplekse është gjuha dhe cilat gjuhë përfshihen.
 
 home-scale = Shkalla
 tier-0-label = E panevojshme
+tier-0-symbol-sr = Simboli 0:
 tier-0-desc = Nuk nevojitet për përvojën e plotë; asgjë nuk humbet pa të (p.sh. `A0` pa zë ose me titra të plotë, `L0` pa fjalë).
 tier-1-label = Opsionale
+tier-1-symbol-sr = Simboli 1:
 tier-1-desc = Shton kuptim, atmosferë ose ndjesi, por funksionon plotësisht edhe pa të (p.sh. muzikë në `A1`, pamje në `V1`).
 tier-low-label = E ulët
+tier-low-symbol-sr = Simboli - (vizë):
 tier-low-desc = Nevojë shumë e lehtë: ndërfaqe e madhe, ritëm i qetë ose etiketa të shkurtra e të thjeshta.
 tier-std-label = Standarde
+tier-std-symbol-sr = Bosh (pa simbol):
 tier-std-desc = Pritshmëri të zakonshme të përditshme për softuer ose lojëra.
 tier-heavy-label = E lartë
+tier-heavy-symbol-sr = Simboli ! (pikëçuditëse):
 tier-heavy-desc = Kërkesë e lartë: kohëmatës të rreptë, sinjale të detyrueshme zanore, ndërfaqe e vogël ose gjuhë e vështirë.
 tier-assisted-label = Me ndihmë
+tier-assisted-symbol-sr = Simboli * (yll):
 tier-assisted-desc = Shtoje në çdo nivel kur përfshihen opsione të integruara aksesueshmërie.
 
 home-devices-title = Kodet e pajisjeve hyrëse
@@ -154,8 +164,8 @@ extra-lang-list = { $count ->
    *[other] Gjuhët e mbështetura
 }: { $list }.
 
-# Search page
-search-title = Kërko në Regjistër - VAIL
+# Browse page
+search-title = Shfleto Regjistrin - VAIL
 search-empty-title = Nuk u gjetën regjistrime që përputhen
 search-empty-body = Nuk po gjen atë që të duhet?
 search-empty-cta = Shtoje vetë

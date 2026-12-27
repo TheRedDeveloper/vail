@@ -5,8 +5,8 @@ skip-to-main = Ugrás a fő tartalomra
 nav-primary = Fő navigáció
 nav-create = Létrehozás
 nav-create-aria = VAIL-címke létrehozása
-nav-search = Keresés
-nav-search-aria = Keresés a jegyzékben
+nav-search = Böngészés
+nav-search-aria = Böngészés a jegyzékben
 nav-search-placeholder = Keresés cím vagy VAIL-címke alapján (pl. Celeste, L0, I!*)
 nav-a11y-aria = Megjelenítési és olvasási beállítások
 nav-lang-aria = Nyelv: { $name }
@@ -34,7 +34,11 @@ lang-empty = Nincs találat
 site-description = A VAIL egy rövid, könnyen érthető akadálymentességi címke játékokhoz, szoftverekhez és interaktív dolgokhoz.
 home-lead = Rövid akadálymentességi címke játékokhoz, szoftverekhez és interaktív dolgokhoz. A VAIL-címke megmutatja, mire van szüksége valaminek a látásodból, hallásodból, fizikai bevitelből és nyelvtudásból.
 home-example = Példa:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = kattints rá, hogy lásd, mit jelent, vagy
 home-example-aria = Példa VAIL-címke megtekintése: { $tag }
+home-browse-tags = böngéssz a címkék között
+home-create-own = hozz létre sajátot
 
 home-demands = Igények
 pillar-vision = Látás
@@ -48,16 +52,22 @@ pillar-language-desc = Mennyire összetett a nyelv, és milyen nyelvek érhetők
 
 home-scale = Skála
 tier-0-label = Nem szükséges
+tier-0-symbol-sr = 0 szimbólum:
 tier-0-desc = A teljes élményhez nem kell; semmi sem vész el nélküle (pl. `A0` hang nélkül vagy teljes feliratozással, `L0` szavak nélkül).
 tier-1-label = Opcionális
+tier-1-symbol-sr = 1 szimbólum:
 tier-1-desc = Jelentést, hangulatot vagy érzést ad hozzá, de nélküle is teljes értékűen működik (pl. zene az `A1`-ben, látvány a `V1`-ben).
 tier-low-label = Alacsony
+tier-low-symbol-sr = - szimbólum (kötőjel):
 tier-low-desc = Nagyon csekély igény: nagy felület, nyugodt tempó vagy rövid, egyszerű címkék.
 tier-std-label = Normál
+tier-std-symbol-sr = Üres (nincs szimbólum):
 tier-std-desc = Szokásos, mindennapi elvárások szoftvereknél vagy játékoknál.
 tier-heavy-label = Magas
+tier-heavy-symbol-sr = ! szimbólum (felkiáltójel):
 tier-heavy-desc = Nagy igénybevétel: szigorú időkorlátok, kötelező hangjelzések, apró felület vagy nehéz nyelvezet.
 tier-assisted-label = Támogatott
+tier-assisted-symbol-sr = * szimbólum (csillag):
 tier-assisted-desc = Add hozzá bármelyik szinthez, ha beépített akadálymentességi lehetőségek is vannak.
 
 home-devices-title = Beviteli eszközök kódjai
@@ -151,8 +161,8 @@ extra-lang-list = Támogatott { $count ->
    *[other] nyelvek
 }: { $list }.
 
-# Search page
-search-title = Keresés a jegyzékben - VAIL
+# Browse page
+search-title = Böngészés a jegyzékben - VAIL
 search-empty-title = Nincs találat
 search-empty-body = Nem találod, amit keresel?
 search-empty-cta = Add hozzá magad

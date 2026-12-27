@@ -5,8 +5,8 @@ skip-to-main = Langkau ke kandungan utama
 nav-primary = Navigasi utama
 nav-create = Cipta
 nav-create-aria = Cipta tag VAIL
-nav-search = Cari
-nav-search-aria = Cari dalam daftar
+nav-search = Layari
+nav-search-aria = Layari daftar
 nav-search-placeholder = Cari mengikut tajuk atau tag VAIL (cth. Celeste, L0, I!*)
 nav-a11y-aria = Pilihan paparan dan bacaan
 nav-lang-aria = Bahasa: { $name }
@@ -34,7 +34,11 @@ lang-empty = Tiada bahasa yang sepadan
 site-description = VAIL ialah tag kebolehcapaian yang ringkas dan mudah dibaca untuk permainan, perisian dan perkara interaktif.
 home-lead = Tag kebolehcapaian ringkas untuk permainan, perisian dan perkara interaktif. Tag VAIL menunjukkan apa yang diperlukan oleh sesuatu daripada penglihatan, pendengaran, input fizikal dan bahasa kamu.
 home-example = Contoh:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = klik untuk lihat maksudnya atau
 home-example-aria = Periksa contoh tag VAIL { $tag }
+home-browse-tags = layari tag
+home-create-own = cipta sendiri
 
 home-demands = Keperluan
 pillar-vision = Penglihatan
@@ -48,16 +52,22 @@ pillar-language-desc = Sejauh mana rumit bahasanya dan bahasa apa yang disertaka
 
 home-scale = Skala
 tier-0-label = Tidak perlu
+tier-0-symbol-sr = Simbol 0:
 tier-0-desc = Tidak diperlukan untuk pengalaman penuh; tiada yang hilang tanpanya (cth. `A0` senyap atau sari kata penuh, `L0` tiada perkataan).
 tier-1-label = Pilihan
+tier-1-symbol-sr = Simbol 1:
 tier-1-desc = Menambah makna, suasana atau rasa, tetapi berfungsi sepenuhnya tanpanya (cth. muzik dalam `A1`, visual dalam `V1`).
 tier-low-label = Rendah
+tier-low-symbol-sr = Simbol - (sengkang):
 tier-low-desc = Keperluan sangat ringan: antara muka besar, rentak santai atau label ringkas dan pendek.
 tier-std-label = Standard
+tier-std-symbol-sr = Kosong (tiada simbol):
 tier-std-desc = Jangkaan harian biasa untuk perisian atau permainan.
 tier-heavy-label = Tinggi
+tier-heavy-symbol-sr = Simbol ! (tanda seru):
 tier-heavy-desc = Keperluan tinggi: pemasa ketat, petunjuk bunyi wajib, antara muka sangat kecil atau bahasa berat.
 tier-assisted-label = Berbantu
+tier-assisted-symbol-sr = Simbol * (asterisk):
 tier-assisted-desc = Tambah pada mana-mana tahap apabila pilihan kebolehcapaian terbina dalam disertakan.
 
 home-devices-title = Kod Peranti Input
@@ -148,8 +158,8 @@ extra-no-lang = Tiada perkataan bertulis atau pertuturan.
 extra-lang-count = Menyokong { $count } bahasa.
 extra-lang-list = Bahasa yang disokong: { $list }.
 
-# Search page
-search-title = Cari dalam Daftar - VAIL
+# Browse page
+search-title = Layari Daftar - VAIL
 search-empty-title = Tiada entri yang sepadan ditemui
 search-empty-body = Tidak jumpa apa yang kamu cari?
 search-empty-cta = Tambah sendiri

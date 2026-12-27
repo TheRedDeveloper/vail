@@ -5,8 +5,8 @@ skip-to-main = Léim go dtí an príomhábhar
 nav-primary = Príomhnascleanúint
 nav-create = Cruthaigh
 nav-create-aria = Cruthaigh clib VAIL
-nav-search = Cuardaigh
-nav-search-aria = Cuardaigh sa chlárlann
+nav-search = Brabhsáil
+nav-search-aria = Brabhsáil an chlárlann
 nav-search-placeholder = Cuardaigh de réir teidil nó clibe VAIL (m.sh. Celeste, L0, I!*)
 nav-a11y-aria = Roghanna taispeána agus léitheoireachta
 nav-lang-aria = Teanga: { $name }
@@ -34,7 +34,11 @@ lang-empty = Níl aon teanga chomhoiriúnach ann
 site-description = Is clib inrochtaineachta ghearr, sholéite í VAIL do chluichí, do bhogearraí agus do rudaí idirghníomhacha.
 home-lead = Clib inrochtaineachta ghearr do chluichí, do bhogearraí agus do rudaí idirghníomhacha. Taispeánann clib VAIL cad a theastaíonn ó rud éigin ó do radharc, d'éisteacht, d'ionchur fisiciúil agus ó do theanga.
 home-example = Sampla:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = cliceáil chun a fheiceáil cad a chiallaíonn sé nó
 home-example-aria = Scrúdaigh clib shamplach VAIL { $tag }
+home-browse-tags = brabhsáil clibeanna
+home-create-own = cruthaigh do cheann féin
 
 home-demands = Éilimh
 pillar-vision = Radharc
@@ -48,16 +52,22 @@ pillar-language-desc = Cé chomh casta is atá an teanga agus cé na teangacha a
 
 home-scale = Scála
 tier-0-label = Neamhriachtanach
+tier-0-symbol-sr = Siombail 0:
 tier-0-desc = Ní gá don eispéireas iomlán é; ní chailltear aon ní dá uireasa (m.sh. `A0` ciúin nó le fotheidil iomlána, `L0` gan fhocail).
 tier-1-label = Roghnach
+tier-1-symbol-sr = Siombail 1:
 tier-1-desc = Cuireann sé brí, atmaisféar nó mothú leis, ach oibríonn sé go hiomlán dá uireasa (m.sh. ceol i `A1`, radhairc i `V1`).
 tier-low-label = Íseal
+tier-low-symbol-sr = Siombail - (fleiscín):
 tier-low-desc = Riachtanas an-éadrom: comhéadan mór, luas socair nó lipéid ghearra shimplí.
 tier-std-label = Caighdeánach
+tier-std-symbol-sr = Folamh (gan siombail):
 tier-std-desc = Gnáth-ionchais laethúla do bhogearraí nó do chluichí.
 tier-heavy-label = Ard
+tier-heavy-symbol-sr = Siombail ! (comhartha uaillbhreasa):
 tier-heavy-desc = Éileamh ard: amadóirí dochta, comharthaí fuaime riachtanacha, comhéadan bídeach nó teanga dhúshlánach.
 tier-assisted-label = Cuidithe
+tier-assisted-symbol-sr = Siombail * (réiltín):
 tier-assisted-desc = Cuir le haon leibhéal nuair a bhíonn roghanna inrochtaineachta ionsuite san áireamh.
 
 home-devices-title = Cóid Ghléasanna Ionchuir
@@ -234,8 +244,8 @@ extra-lang-list = { $count ->
    *[other] Teangacha tacaithe
 }: { $list }.
 
-# Search page
-search-title = Cuardaigh sa Chlárlann - VAIL
+# Browse page
+search-title = Brabhsáil an Chlárlann - VAIL
 search-empty-title = Níor aimsíodh aon iontráil chomhoiriúnach
 search-empty-body = Nach bhfaigheann tú an méid atá uait?
 search-empty-cta = Cuir tú féin leis é

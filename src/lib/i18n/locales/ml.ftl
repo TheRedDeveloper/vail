@@ -5,8 +5,8 @@ skip-to-main = പ്രധാന ഉള്ളടക്കത്തിലേക�
 nav-primary = പ്രധാന നാവിഗേഷൻ
 nav-create = സൃഷ്ടിക്കുക
 nav-create-aria = VAIL ടാഗ് സൃഷ്ടിക്കുക
-nav-search = തിരയുക
-nav-search-aria = രജിസ്ട്രിയിൽ തിരയുക
+nav-search = ബ്രൗസ് ചെയ്യുക
+nav-search-aria = രജിസ്ട്രി ബ്രൗസ് ചെയ്യുക
 nav-search-placeholder = പേര് അല്ലെങ്കിൽ VAIL ടാഗ് ഉപയോഗിച്ച് തിരയുക (ഉദാ. Celeste, L0, I!*)
 nav-a11y-aria = പ്രദർശനവും വായനാ ഓപ്ഷനുകളും
 nav-lang-aria = ഭാഷ: { $name }
@@ -34,7 +34,11 @@ lang-empty = പൊരുത്തപ്പെടുന്ന ഭാഷകളൊ
 site-description = ഗെയിമുകൾ, സോഫ്റ്റ്‌വെയർ, സംവേദനാത്മക വസ്തുക്കൾ എന്നിവയ്ക്കുള്ള ഹ്രസ്വവും എളുപ്പത്തിൽ മനസ്സിലാക്കാവുന്നതുമായ പ്രവേശനക്ഷമത ടാഗാണ് VAIL.
 home-lead = ഗെയിമുകൾ, സോഫ്റ്റ്‌വെയർ, സംവേദനാത്മക വസ്തുക്കൾ എന്നിവയ്ക്കുള്ള ഒരു ഹ്രസ്വ പ്രവേശനക്ഷമത ടാഗ്. നിങ്ങളുടെ കാഴ്ച, കേൾവി, ശാരീരിക ഇൻപുട്ട്, ഭാഷ എന്നിവയിൽ നിന്ന് ഒരു കാര്യം എന്താണ് ആവശ്യപ്പെടുന്നതെന്ന് VAIL ടാഗ് കാണിക്കുന്നു.
 home-example = ഉദാഹരണം:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = അർത്ഥം അറിയാൻ ക്ലിക്ക് ചെയ്യുക അല്ലെങ്കിൽ
 home-example-aria = ഉദാഹരണ VAIL ടാഗ് { $tag } പരിശോധിക്കുക
+home-browse-tags = ടാഗുകൾ ബ്രൗസ് ചെയ്യുക
+home-create-own = സ്വന്തമായി ഉണ്ടാക്കുക
 
 home-demands = ആവശ്യങ്ങൾ
 pillar-vision = കാഴ്ച
@@ -48,16 +52,22 @@ pillar-language-desc = ഭാഷ എത്ര സങ്കീർണ്ണമാ�
 
 home-scale = സ്കെയിൽ
 tier-0-label = ആവശ്യമില്ല
+tier-0-symbol-sr = ചിഹ്നം 0:
 tier-0-desc = പൂർണ്ണ അനുഭവത്തിന് ആവശ്യമില്ല; ഇതില്ലാതെ ഒന്നും നഷ്ടമാകില്ല (ഉദാ. `A0` നിശബ്ദം അല്ലെങ്കിൽ പൂർണ്ണ സബ്‌ടൈറ്റിലുകളോടെ, `L0` വാക്കുകളില്ല).
 tier-1-label = ഐച്ഛികം
+tier-1-symbol-sr = ചിഹ്നം 1:
 tier-1-desc = അർത്ഥമോ അന്തരീക്ഷമോ അനുഭവമോ നൽകുന്നു, എന്നാൽ ഇതില്ലാതെയും പൂർണ്ണമായി പ്രവർത്തിക്കുന്നു (ഉദാ. `A1`-ൽ സംഗീതം, `V1`-ൽ ദൃശ്യങ്ങൾ).
 tier-low-label = കുറവ്
+tier-low-symbol-sr = ചിഹ്നം - (ഹൈഫൻ):
 tier-low-desc = വളരെ ലഘുവായ ആവശ്യം: വലിയ UI, ശാന്തമായ വേഗത, അല്ലെങ്കിൽ ചെറിയ ലളിതമായ ലേബലുകൾ.
 tier-std-label = സാധാരണം
+tier-std-symbol-sr = ശൂന്യം (ചിഹ്നമില്ല):
 tier-std-desc = സോഫ്റ്റ്‌വെയറിനോ ഗെയിമുകൾക്കോ ഉള്ള സാധാരണ ദൈനംദിന പ്രതീക്ഷകൾ.
 tier-heavy-label = കൂടുതൽ
+tier-heavy-symbol-sr = ചിഹ്നം ! (ആശ്ചര്യചിഹ്നം):
 tier-heavy-desc = ഉയർന്ന ആവശ്യം: കർശനമായ ടൈമറുകൾ, നിർബന്ധിത ശബ്ദ സൂചനകൾ, വളരെ ചെറിയ UI, അല്ലെങ്കിൽ കഠിനമായ ഭാഷ.
 tier-assisted-label = സഹായത്തോടെ
+tier-assisted-symbol-sr = ചിഹ്നം * (നക്ഷത്രചിഹ്നം):
 tier-assisted-desc = ബിൽറ്റ്-ഇൻ പ്രവേശനക്ഷമത ഓപ്ഷനുകൾ ഉൾപ്പെടുത്തിയിട്ടുണ്ടെങ്കിൽ ഏത് നിലയിലും ചേർക്കുക.
 
 home-devices-title = ഇൻപുട്ട് ഉപകരണ കോഡുകൾ
@@ -203,8 +213,8 @@ extra-lang-list = പിന്തുണയ്ക്കുന്ന { $count ->
    *[other] ഭാഷകൾ
 }: { $list }.
 
-# Search page
-search-title = രജിസ്ട്രിയിൽ തിരയുക - VAIL
+# Browse page
+search-title = രജിസ്ട്രി ബ്രൗസ് ചെയ്യുക - VAIL
 search-empty-title = പൊരുത്തപ്പെടുന്ന എൻട്രികളൊന്നും കണ്ടെത്തിയില്ല
 search-empty-body = നിങ്ങൾക്ക് ആവശ്യമുള്ളത് കണ്ടെത്താനായില്ലേ?
 search-empty-cta = സ്വയം ചേർക്കുക

@@ -5,8 +5,8 @@ skip-to-main = Skip to main content
 nav-primary = Primary
 nav-create = Create
 nav-create-aria = Create VAIL tag
-nav-search = Search
-nav-search-aria = Search registry
+nav-search = Browse
+nav-search-aria = Browse registry
 nav-search-placeholder = Search by title or VAIL tag (e.g. Celeste, L0, I!*)
 nav-a11y-aria = Display and reading options
 nav-lang-aria = Language: { $name }
@@ -34,7 +34,11 @@ lang-empty = No matching languages
 site-description = VAIL is a short, easy-to-read accessibility tag for games, software, and interactive things.
 home-lead = A short accessibility tag for games, software, and interactive things. A VAIL tag shows what something needs from your sight, hearing, physical input, and language.
 home-example = Example:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = click to see what it means or
 home-example-aria = Inspect example VAIL tag { $tag }
+home-browse-tags = browse tags
+home-create-own = create your own
 
 home-demands = Demands
 pillar-vision = Vision
@@ -48,16 +52,22 @@ pillar-language-desc = How complex the language is and which languages are inclu
 
 home-scale = Scale
 tier-0-label = Unnecessary
+tier-0-symbol-sr = Symbol 0:
 tier-0-desc = Not needed for the full experience; nothing is lost without it (e.g. `A0` silent or fully captioned, `L0` no words).
 tier-1-label = Optional
+tier-1-symbol-sr = Symbol 1:
 tier-1-desc = Adds meaning, atmosphere, or feel, but works fully without it (e.g. music in `A1`, visuals in `V1`).
 tier-low-label = Low
+tier-low-symbol-sr = Symbol - (hyphen):
 tier-low-desc = Very light need: big UI, relaxed pace, or short simple labels.
 tier-std-label = Standard
+tier-std-symbol-sr = Empty (no symbol):
 tier-std-desc = Normal everyday expectations for software or games.
 tier-heavy-label = Heavy
+tier-heavy-symbol-sr = Symbol ! (exclamation mark):
 tier-heavy-desc = High demand: strict timers, required sound cues, tiny UI, or heavy language.
 tier-assisted-label = Assisted
+tier-assisted-symbol-sr = Symbol * (asterisk):
 tier-assisted-desc = Add to any level when built-in accessibility options are included.
 
 home-devices-title = Input Device Codes
@@ -151,8 +161,8 @@ extra-lang-list = Supported { $count ->
    *[other] languages
 }: { $list }.
 
-# Search page
-search-title = Search Registry - VAIL
+# Browse page
+search-title = Browse Registry - VAIL
 search-empty-title = No matching entries found
 search-empty-body = Can't find what you need?
 search-empty-cta = Add it yourself

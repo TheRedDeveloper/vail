@@ -5,8 +5,8 @@ skip-to-main = Pāriet uz galveno saturu
 nav-primary = Galvenā navigācija
 nav-create = Izveidot
 nav-create-aria = Izveidot VAIL birku
-nav-search = Meklēt
-nav-search-aria = Meklēt reģistrā
+nav-search = Pārlūkot
+nav-search-aria = Pārlūkot reģistru
 nav-search-placeholder = Meklēt pēc nosaukuma vai VAIL birkas (piem., Celeste, L0, I!*)
 nav-a11y-aria = Attēlošanas un lasīšanas opcijas
 nav-lang-aria = Valoda: { $name }
@@ -34,7 +34,11 @@ lang-empty = Nav atbilstošu valodu
 site-description = VAIL ir īsa, viegli lasāma piekļūstamības birka spēlēm, programmatūrai un interaktīvām lietām.
 home-lead = Īsa piekļūstamības birka spēlēm, programmatūrai un interaktīvām lietām. VAIL birka parāda, ko kaut kas prasa no tavas redzes, dzirdes, fiziskās ievades un valodas.
 home-example = Piemērs:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = noklikšķini, lai redzētu, ko tā nozīmē, vai
 home-example-aria = Apskatīt piemēra VAIL birku { $tag }
+home-browse-tags = pārlūko birkas
+home-create-own = izveido savu
 
 home-demands = Prasības
 pillar-vision = Redze
@@ -48,16 +52,22 @@ pillar-language-desc = Cik sarežģīta ir valoda un kādas valodas ir iekļauta
 
 home-scale = Skala
 tier-0-label = Nav nepieciešams
+tier-0-symbol-sr = Simbols 0:
 tier-0-desc = Nav nepieciešams pilnvērtīgai pieredzei; bez tā nekas netiek zaudēts (piem., `A0` bez skaņas vai ar pilniem subtitriem, `L0` bez vārdiem).
 tier-1-label = Pēc izvēles
+tier-1-symbol-sr = Simbols 1:
 tier-1-desc = Pievieno nozīmi, noskaņu vai sajūtu, bet pilnībā darbojas arī bez tā (piem., mūzika `A1`, vizuālie elementi `V1`).
 tier-low-label = Zems
+tier-low-symbol-sr = Simbols - (defise):
 tier-low-desc = Ļoti nelielas prasības: liels interfeiss, mierīgs temps vai īsi, vienkārši uzraksti.
 tier-std-label = Standarta
+tier-std-symbol-sr = Tukšs (bez simbola):
 tier-std-desc = Parastas ikdienas prasības programmatūrai vai spēlēm.
 tier-heavy-label = Augsts
+tier-heavy-symbol-sr = Simbols ! (izsaukuma zīme):
 tier-heavy-desc = Augstas prasības: stingri taimeri, obligāti skaņas signāli, ļoti sīks interfeiss vai sarežģīta valoda.
 tier-assisted-label = Ar atbalstu
+tier-assisted-symbol-sr = Simbols * (zvaigznīte):
 tier-assisted-desc = Pievieno jebkuram līmenim, ja ir iekļautas iebūvētas piekļūstamības opcijas.
 
 home-devices-title = Ievades ierīču kodi
@@ -232,8 +242,8 @@ extra-lang-list = { $count ->
    *[other] Atbalstītās valodas
 }: { $list }.
 
-# Search page
-search-title = Meklēt reģistrā - VAIL
+# Browse page
+search-title = Pārlūkot reģistru - VAIL
 search-empty-title = Atbilstoši ieraksti nav atrasti
 search-empty-body = Nevari atrast meklēto?
 search-empty-cta = Pievieno pats

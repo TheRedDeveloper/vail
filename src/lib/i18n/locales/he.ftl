@@ -5,8 +5,8 @@ skip-to-main = דלג לתוכן הראשי
 nav-primary = ניווט ראשי
 nav-create = צור
 nav-create-aria = צור תגית VAIL
-nav-search = חיפוש
-nav-search-aria = חיפוש במאגר
+nav-search = עיון
+nav-search-aria = עיון במאגר
 nav-search-placeholder = חיפוש לפי שם או תגית VAIL (למשל Celeste, L0, I!*)
 nav-a11y-aria = אפשרויות תצוגה וקריאה
 nav-lang-aria = שפה: { $name }
@@ -34,7 +34,11 @@ lang-empty = לא נמצאו שפות מתאימות
 site-description = VAIL היא תגית נגישות קצרה וקלה להבנה עבור משחקים, תוכנות ודברים אינטראקטיביים.
 home-lead = תגית נגישות קצרה למשחקים, תוכנות ודברים אינטראקטיביים. תגית VAIL מראה מה משהו דורש מהראייה, השמיעה, הקלט הפיזי והשפה שלך.
 home-example = דוגמה:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = לחץ כדי לראות מה זה אומר או
 home-example-aria = בדוק את תגית ה-VAIL לדוגמה { $tag }
+home-browse-tags = עיין בתגיות
+home-create-own = צור משלך
 
 home-demands = דרישות
 pillar-vision = ראייה
@@ -48,16 +52,22 @@ pillar-language-desc = כמה מורכבת השפה ואילו שפות כלול
 
 home-scale = סולם
 tier-0-label = לא נדרש
+tier-0-symbol-sr = סמל 0:
 tier-0-desc = לא נדרש לחוויה המלאה; שום דבר לא אובד בלעדיו (למשל `A0` ללא קול או עם כתוביות מלאות, `L0` ללא מילים).
 tier-1-label = אופציונלי
+tier-1-symbol-sr = סמל 1:
 tier-1-desc = מוסיף משמעות, אווירה או תחושה, אך עובד באופן מלא גם בלעדיו (למשל מוזיקה ב-`A1`, גרפיקה ב-`V1`).
 tier-low-label = נמוך
+tier-low-symbol-sr = סמל - (מקף):
 tier-low-desc = דרישה קלה מאוד: ממשק גדול, קצב רגוע או תוויות קצרות ופשוטות.
 tier-std-label = רגיל
+tier-std-symbol-sr = ריק (ללא סמל):
 tier-std-desc = ציפיות יומיומיות רגילות מתוכנה או ממשחק.
 tier-heavy-label = גבוה
+tier-heavy-symbol-sr = סמל ! (סימן קריאה):
 tier-heavy-desc = דרישה גבוהה: מגבלות זמן מחמירות, רמזי שמע חובה, ממשק זעיר או שפה כבדה.
 tier-assisted-label = מסייע
+tier-assisted-symbol-sr = סמל * (כוכבית):
 tier-assisted-desc = הוסף לכל רמה כשיש אפשרויות נגישות מובנות.
 
 home-devices-title = קודי התקני קלט
@@ -246,8 +256,8 @@ extra-lang-list = { $count ->
    *[other] שפות נתמכות
 }: { $list }.
 
-# Search page
-search-title = חיפוש במאגר - VAIL
+# Browse page
+search-title = עיון במאגר - VAIL
 search-empty-title = לא נמצאו רשומות תואמות
 search-empty-body = לא מוצא את מה שצריך?
 search-empty-cta = הוסף בעצמך

@@ -5,8 +5,8 @@ skip-to-main = ข้ามไปยังเนื้อหาหลัก
 nav-primary = การนำทางหลัก
 nav-create = สร้าง
 nav-create-aria = สร้างแท็ก VAIL
-nav-search = ค้นหา
-nav-search-aria = ค้นหาในทะเบียน
+nav-search = เรียกดู
+nav-search-aria = เรียกดูทะเบียน
 nav-search-placeholder = ค้นหาตามชื่อหรือแท็ก VAIL (เช่น Celeste, L0, I!*)
 nav-a11y-aria = ตัวเลือกการแสดงผลและการอ่าน
 nav-lang-aria = ภาษา: { $name }
@@ -34,7 +34,11 @@ lang-empty = ไม่พบภาษาที่ตรงกัน
 site-description = VAIL คือแท็กการเข้าถึงแบบสั้นและเข้าใจง่ายสำหรับเกม ซอฟต์แวร์ และสิ่งโต้ตอบต่างๆ
 home-lead = แท็กการเข้าถึงแบบสั้นสำหรับเกม ซอฟต์แวร์ และสิ่งโต้ตอบต่างๆ แท็ก VAIL จะบอกว่าสิ่งนั้นต้องการการมองเห็น การได้ยิน การควบคุมทางกายภาพ และภาษาของคุณมากแค่ไหน
 home-example = ตัวอย่าง:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = คลิกเพื่อดูความหมาย หรือ
 home-example-aria = ดูตัวอย่างแท็ก VAIL { $tag }
+home-browse-tags = เรียกดูแท็ก
+home-create-own = สร้างของคุณเอง
 
 home-demands = ความต้องการ
 pillar-vision = การมองเห็น
@@ -48,16 +52,22 @@ pillar-language-desc = ภาษาซับซ้อนแค่ไหน แ�
 
 home-scale = ระดับ
 tier-0-label = ไม่จำเป็น
+tier-0-symbol-sr = สัญลักษณ์ 0:
 tier-0-desc = ไม่จำเป็นสำหรับประสบการณ์ครบถ้วน ไม่มีสิ่งใดขาดหายไปเมื่อไม่มี (เช่น `A0` เงียบหรือมีคำบรรยายครบ `L0` ไม่มีคำพูดหรือข้อความ)
 tier-1-label = ตัวเลือกเสริม
+tier-1-symbol-sr = สัญลักษณ์ 1:
 tier-1-desc = ช่วยเพิ่มความหมาย บรรยากาศ หรือความรู้สึก แต่ใช้งานได้ครบถ้วนแม้ไม่มี (เช่น เพลงใน `A1`, ภาพใน `V1`)
 tier-low-label = ต่ำ
+tier-low-symbol-sr = สัญลักษณ์ - (ยัติภังค์):
 tier-low-desc = ต้องการน้อยมาก: หน้าจอใหญ่ จังหวะสบายๆ หรือป้ายคำสั้นและเข้าใจง่าย
 tier-std-label = มาตรฐาน
+tier-std-symbol-sr = ว่าง (ไม่มีสัญลักษณ์):
 tier-std-desc = ความคาดหวังทั่วไปในชีวิตประจำวันสำหรับซอฟต์แวร์หรือเกม
 tier-heavy-label = สูง
+tier-heavy-symbol-sr = สัญลักษณ์ ! (อัศเจรีย์):
 tier-heavy-desc = ต้องการสูง: จับเวลาเข้มงวด บังคับใช้สัญญาณเสียง หน้าจอเล็กมาก หรือภาษาซับซ้อน
 tier-assisted-label = มีตัวช่วย
+tier-assisted-symbol-sr = สัญลักษณ์ * (ดอกจัน):
 tier-assisted-desc = เพิ่มต่อท้ายระดับใดก็ได้เมื่อมีตัวเลือกการเข้าถึงในตัว
 
 home-devices-title = รหัสอุปกรณ์รับข้อมูล
@@ -148,8 +158,8 @@ extra-no-lang = ไม่มีคำเขียนหรือคำพูด
 extra-lang-count = รองรับ { $count } ภาษา
 extra-lang-list = ภาษาที่รองรับ: { $list }
 
-# Search page
-search-title = ค้นหาในทะเบียน - VAIL
+# Browse page
+search-title = เรียกดูทะเบียน - VAIL
 search-empty-title = ไม่พบรายการที่ตรงกัน
 search-empty-body = หาสิ่งที่ต้องการไม่เจอใช่ไหม?
 search-empty-cta = เพิ่มด้วยตัวเอง

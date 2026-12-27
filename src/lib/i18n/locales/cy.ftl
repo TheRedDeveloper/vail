@@ -5,8 +5,8 @@ skip-to-main = Neidio i'r prif gynnwys
 nav-primary = Prif lywio
 nav-create = Creu
 nav-create-aria = Creu tag VAIL
-nav-search = Chwilio
-nav-search-aria = Chwilio'r gofrestrfa
+nav-search = Pori
+nav-search-aria = Pori drwy'r gofrestrfa
 nav-search-placeholder = Chwilio yn ôl teitl neu dag VAIL (e.e. Celeste, L0, I!*)
 nav-a11y-aria = Opsiynau arddangos a darllen
 nav-lang-aria = Iaith: { $name }
@@ -34,7 +34,11 @@ lang-empty = Dim ieithoedd yn cyfateb
 site-description = Mae VAIL yn dag hygyrchedd byr a hawdd ei ddarllen ar gyfer gemau, meddalwedd a phethau rhyngweithiol.
 home-lead = Tag hygyrchedd byr ar gyfer gemau, meddalwedd a phethau rhyngweithiol. Mae tag VAIL yn dangos beth mae rhywbeth ei angen gan dy olwg, dy glyw, mewnbwn corfforol ac iaith.
 home-example = Enghraifft:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = clicia i weld beth mae'n ei olygu neu
 home-example-aria = Archwilio tag VAIL enghreifftiol { $tag }
+home-browse-tags = pora tagiau
+home-create-own = crea dy un dy hun
 
 home-demands = Gofynion
 pillar-vision = Golwg
@@ -48,16 +52,22 @@ pillar-language-desc = Pa mor gymhleth yw'r iaith a pha ieithoedd sydd wedi'u cy
 
 home-scale = Graddfa
 tier-0-label = Ddim yn angenrheidiol
+tier-0-symbol-sr = Symbol 0:
 tier-0-desc = Ddim yn angenrheidiol ar gyfer y profiad llawn; ni chollir dim hebddo (e.e. `A0` yn dawel neu gyda chapsiynau llawn, `L0` dim geiriau).
 tier-1-label = Dewisol
+tier-1-symbol-sr = Symbol 1:
 tier-1-desc = Yn ychwanegu ystyr, awyrgylch neu deimlad, ond mae'n gweithio'n llawn hebddo (e.e. cerddoriaeth yn `A1`, delweddau yn `V1`).
 tier-low-label = Isel
+tier-low-symbol-sr = Symbol - (cysylltnod):
 tier-low-desc = Angen ysgafn iawn: rhyngwyneb mawr, cyflymder hamddenol neu labeli byr, syml.
 tier-std-label = Safonol
+tier-std-symbol-sr = Gwag (dim symbol):
 tier-std-desc = Disgwyliadau bob dydd arferol ar gyfer meddalwedd neu gemau.
 tier-heavy-label = Trwm
+tier-heavy-symbol-sr = Symbol ! (ebychod):
 tier-heavy-desc = Galw uchel: amseryddion llym, arwyddion sain gorfodol, rhyngwyneb bach iawn neu iaith anodd.
 tier-assisted-label = Gyda chymorth
+tier-assisted-symbol-sr = Symbol * (seren):
 tier-assisted-desc = Ychwanega at unrhyw lefel pan fydd opsiynau hygyrchedd adeiledig wedi'u cynnwys.
 
 home-devices-title = Codau Dyfeisiau Mewnbwn
@@ -168,8 +178,8 @@ extra-lang-list = { $count ->
    *[other] Ieithoedd a gefnogir
 }: { $list }.
 
-# Search page
-search-title = Chwilio'r Gofrestrfa - VAIL
+# Browse page
+search-title = Pori drwy'r Gofrestrfa - VAIL
 search-empty-title = Ni chanfuwyd unrhyw gofnodion yn cyfateb
 search-empty-body = Methu dod o hyd i'r hyn sydd ei angen arnat?
 search-empty-cta = Ychwanega dy hun

@@ -70,6 +70,7 @@
         <a href={exampleHref} aria-label={i18n.t('home-example-aria', { tag: exampleTag })}>
           <VailTag tag={exampleTag} size="lg" />
         </a>
+        <span class="muted example-hint">({i18n.t('home-example-hint')} <a href={resolve('/[[lang=locale]]/browse', { lang: i18n.locale })}>{i18n.t('home-browse-tags')}</a> <span aria-hidden="true">/</span> <a href={resolve('/[[lang=locale]]/quiz', { lang: i18n.locale })}>{i18n.t('home-create-own')}</a>)</span>
       {/if}
     </div>
   </section>
@@ -102,42 +103,42 @@
       <div class="card tier-item">
         <span class="tier-badge tier-0" aria-hidden="true">0</span>
         <div>
-          <strong>{i18n.t('tier-0-label')}</strong>
+          <strong><span class="sr-only">{i18n.t('tier-0-symbol-sr')} </span>{i18n.t('tier-0-label')}</strong>
           <p class="muted"><RichText text={i18n.t('tier-0-desc')} /></p>
         </div>
       </div>
       <div class="card tier-item">
         <span class="tier-badge tier-1" aria-hidden="true">1</span>
         <div>
-          <strong>{i18n.t('tier-1-label')}</strong>
+          <strong><span class="sr-only">{i18n.t('tier-1-symbol-sr')} </span>{i18n.t('tier-1-label')}</strong>
           <p class="muted"><RichText text={i18n.t('tier-1-desc')} /></p>
         </div>
       </div>
       <div class="card tier-item">
         <span class="tier-badge tier-low" aria-hidden="true">-</span>
         <div>
-          <strong>{i18n.t('tier-low-label')}</strong>
+          <strong><span class="sr-only">{i18n.t('tier-low-symbol-sr')} </span>{i18n.t('tier-low-label')}</strong>
           <p class="muted"><RichText text={i18n.t('tier-low-desc')} /></p>
         </div>
       </div>
       <div class="card tier-item">
         <span class="tier-badge tier-std" aria-hidden="true">∅</span>
         <div>
-          <strong>{i18n.t('tier-std-label')}</strong>
+          <strong><span class="sr-only">{i18n.t('tier-std-symbol-sr')} </span>{i18n.t('tier-std-label')}</strong>
           <p class="muted"><RichText text={i18n.t('tier-std-desc')} /></p>
         </div>
       </div>
       <div class="card tier-item">
         <span class="tier-badge tier-heavy" aria-hidden="true">!</span>
         <div>
-          <strong>{i18n.t('tier-heavy-label')}</strong>
+          <strong><span class="sr-only">{i18n.t('tier-heavy-symbol-sr')} </span>{i18n.t('tier-heavy-label')}</strong>
           <p class="muted"><RichText text={i18n.t('tier-heavy-desc')} /></p>
         </div>
       </div>
       <div class="card tier-item tier-item-assisted">
         <span class="tier-badge tier-assisted" aria-hidden="true">*</span>
         <div>
-          <strong>{i18n.t('tier-assisted-label')}</strong>
+          <strong><span class="sr-only">{i18n.t('tier-assisted-symbol-sr')} </span>{i18n.t('tier-assisted-label')}</strong>
           <p class="muted"><RichText text={i18n.t('tier-assisted-desc')} /></p>
         </div>
       </div>
@@ -210,6 +211,10 @@
     flex-wrap: wrap;
     margin-top: 0.5rem;
     min-height: 2.6rem;
+  }
+
+  .example-hint {
+    font-size: 0.9rem;
   }
 
   .section {

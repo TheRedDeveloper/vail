@@ -5,8 +5,8 @@ skip-to-main = Премини на главната содржина
 nav-primary = Главна навигација
 nav-create = Создади
 nav-create-aria = Создади VAIL ознака
-nav-search = Пребарај
-nav-search-aria = Пребарај во регистарот
+nav-search = Разгледај
+nav-search-aria = Разгледај го регистарот
 nav-search-placeholder = Пребарај по наслов или VAIL ознака (на пр. Celeste, L0, I!*)
 nav-a11y-aria = Опции за приказ и читање
 nav-lang-aria = Јазик: { $name }
@@ -34,7 +34,11 @@ lang-empty = Нема соодветни јазици
 site-description = VAIL е кратка, лесно читлива ознака за пристапност за игри, софтвер и интерактивни нешта.
 home-lead = Кратка ознака за пристапност за игри, софтвер и интерактивни нешта. VAIL ознаката покажува што бара нешто од твојот вид, слух, физички внес и јазик.
 home-example = Пример:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = кликни за да видиш што значи или
 home-example-aria = Провери ја примерната VAIL ознака { $tag }
+home-browse-tags = разгледај ознаки
+home-create-own = создади своја
 
 home-demands = Барања
 pillar-vision = Вид
@@ -48,16 +52,22 @@ pillar-language-desc = Колку е сложен јазикот и кои ја�
 
 home-scale = Скала
 tier-0-label = Непотребно
+tier-0-symbol-sr = Симбол 0:
 tier-0-desc = Не е потребно за целосно искуство; без него ништо не се губи (на пр. `A0` без звук или со целосни титлови, `L0` без зборови).
 tier-1-label = Опционално
+tier-1-symbol-sr = Симбол 1:
 tier-1-desc = Додава значење, атмосфера или чувство, но целосно функционира и без него (на пр. музика во `A1`, визуели во `V1`).
 tier-low-label = Ниско
+tier-low-symbol-sr = Симбол - (цртичка):
 tier-low-desc = Многу лесно барање: голем интерфејс, мирен ритам или кратки, едноставни натписи.
 tier-std-label = Стандардно
+tier-std-symbol-sr = Празно (без симбол):
 tier-std-desc = Вообичаени секојдневни очекувања за софтвер или игри.
 tier-heavy-label = Високо
+tier-heavy-symbol-sr = Симбол ! (извичник):
 tier-heavy-desc = Високо барање: строги тајмери, задолжителни звучни сигнали, ситен интерфејс или тежок јазик.
 tier-assisted-label = Со поддршка
+tier-assisted-symbol-sr = Симбол * (ѕвездичка):
 tier-assisted-desc = Додај на кое било ниво кога има вградени опции за пристапност.
 
 home-devices-title = Кодови на уреди за внес
@@ -164,8 +174,8 @@ extra-lang-list = { $count ->
    *[other] Поддржани јазици
 }: { $list }.
 
-# Search page
-search-title = Пребарај во регистарот - VAIL
+# Browse page
+search-title = Разгледај го регистарот - VAIL
 search-empty-title = Не се пронајдени соодветни записи
 search-empty-body = Не можеш да го најдеш тоа што го бараш?
 search-empty-cta = Додај го сам

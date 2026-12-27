@@ -5,8 +5,8 @@ skip-to-main = Ga naar hoofdinhoud
 nav-primary = Hoofdnavigatie
 nav-create = Maken
 nav-create-aria = VAIL-tag maken
-nav-search = Zoeken
-nav-search-aria = Register doorzoeken
+nav-search = Bladeren
+nav-search-aria = Register doorbladeren
 nav-search-placeholder = Zoek op titel of VAIL-tag (bijv. Celeste, L0, I!*)
 nav-a11y-aria = Weergave- en leesopties
 nav-lang-aria = Taal: { $name }
@@ -34,7 +34,11 @@ lang-empty = Geen overeenkomende talen
 site-description = VAIL is een korte, makkelijk leesbare toegankelijkheidstag voor games, software en interactieve dingen.
 home-lead = Een korte toegankelijkheidstag voor games, software en interactieve dingen. Een VAIL-tag laat zien wat iets vraagt van je zicht, gehoor, bediening en taal.
 home-example = Voorbeeld:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = klik om te zien wat het betekent of
 home-example-aria = Bekijk voorbeeld-VAIL-tag { $tag }
+home-browse-tags = blader door tags
+home-create-own = maak er zelf een
 
 home-demands = Vereisten
 pillar-vision = Zicht
@@ -48,16 +52,22 @@ pillar-language-desc = Hoe moeilijk de taal is en welke talen er zijn inbegrepen
 
 home-scale = Schaal
 tier-0-label = Niet nodig
+tier-0-symbol-sr = Symbool 0:
 tier-0-desc = Niet nodig voor de volledige ervaring; er gaat niets verloren zonder (bijv. `A0` stil of volledig ondertiteld, `L0` zonder woorden).
 tier-1-label = Optioneel
+tier-1-symbol-sr = Symbool 1:
 tier-1-desc = Voegt betekenis, sfeer of gevoel toe, maar werkt volledig zonder (bijv. muziek bij `A1`, beeld bij `V1`).
 tier-low-label = Laag
+tier-low-symbol-sr = Symbool - (koppelteken):
 tier-low-desc = Heel lichte vereiste: grote interface, rustig tempo of korte, simpele woorden.
 tier-std-label = Standaard
+tier-std-symbol-sr = Leeg (geen symbool):
 tier-std-desc = Normale alledaagse verwachtingen voor software of games.
 tier-heavy-label = Hoog
+tier-heavy-symbol-sr = Symbool ! (uitroepteken):
 tier-heavy-desc = Hoge eis: strakke timers, verplichte geluidssignalen, piepkleine interface of moeilijke taal.
 tier-assisted-label = Ondersteund
+tier-assisted-symbol-sr = Symbool * (sterretje):
 tier-assisted-desc = Voeg toe aan elk niveau als er ingebouwde toegankelijkheidsopties zijn.
 
 home-devices-title = Codes voor invoerapparaten
@@ -151,8 +161,8 @@ extra-lang-list = { $count ->
    *[other] Ondersteunde talen
 }: { $list }.
 
-# Search page
-search-title = Register doorzoeken - VAIL
+# Browse page
+search-title = Register doorbladeren - VAIL
 search-empty-title = Geen overeenkomende items gevonden
 search-empty-body = Kun je niet vinden wat je zoekt?
 search-empty-cta = Voeg het zelf toe

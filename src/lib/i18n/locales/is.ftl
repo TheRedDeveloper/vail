@@ -5,8 +5,8 @@ skip-to-main = Fara í aðalefni
 nav-primary = Aðalleiðsögn
 nav-create = Búa til
 nav-create-aria = Búa til VAIL-merki
-nav-search = Leita
-nav-search-aria = Leita í skrá
+nav-search = Skoða
+nav-search-aria = Skoða skrá
 nav-search-placeholder = Leita eftir titli eða VAIL-merki (t.d. Celeste, L0, I!*)
 nav-a11y-aria = Skjá- og lestrarvalkostir
 nav-lang-aria = Tungumál: { $name }
@@ -34,7 +34,11 @@ lang-empty = Engin samsvarandi tungumál
 site-description = VAIL er stutt og auðlesið aðgengismerki fyrir leiki, hugbúnað og gagnvirka hluti.
 home-lead = Stutt aðgengismerki fyrir leiki, hugbúnað og gagnvirka hluti. VAIL-merki sýnir hvað eitthvað krefst af sjón þinni, heyrn, líkamlegu inntaki og tungumáli.
 home-example = Dæmi:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = smelltu til að sjá hvað það þýðir eða
 home-example-aria = Skoða dæmi um VAIL-merki { $tag }
+home-browse-tags = skoðaðu merki
+home-create-own = búðu til þitt eigið
 
 home-demands = Kröfur
 pillar-vision = Sjón
@@ -48,16 +52,22 @@ pillar-language-desc = Hversu flókið tungumálið er og hvaða tungumál eru i
 
 home-scale = Kvarði
 tier-0-label = Óþarft
+tier-0-symbol-sr = Tákn 0:
 tier-0-desc = Ekki þörf fyrir fulla upplifun; ekkert tapast án þess (t.d. `A0` hljóðlaust eða með fullum skjátexta, `L0` engin orð).
 tier-1-label = Valfrjálst
+tier-1-symbol-sr = Tákn 1:
 tier-1-desc = Bætir við merkingu, stemningu eða tilfinningu, en virkar að fullu án þess (t.d. tónlist í `A1`, myndefni í `V1`).
 tier-low-label = Lágt
+tier-low-symbol-sr = Tákn - (bandstrik):
 tier-low-desc = Mjög væg krafa: stórt viðmót, rólegur hraði eða stutt og einföld merki.
 tier-std-label = Hefðbundið
+tier-std-symbol-sr = Tómt (ekkert tákn):
 tier-std-desc = Venjulegar hversdagslegar væntingar til hugbúnaðar eða leikja.
 tier-heavy-label = Hátt
+tier-heavy-symbol-sr = Tákn ! (upphrópunarmerki):
 tier-heavy-desc = Mikil krafa: ströng tímamörk, nauðsynleg hljóðmerki, örsmátt viðmót eða krefjandi tungumál.
 tier-assisted-label = Með aðstoð
+tier-assisted-symbol-sr = Tákn * (stjarna):
 tier-assisted-desc = Bættu við hvaða stig sem er þegar innbyggðir aðgengisvalkostir eru til staðar.
 
 home-devices-title = Kóðar fyrir inntakstæki
@@ -161,8 +171,8 @@ extra-lang-list = { $count ->
    *[other] Studd tungumál
 }: { $list }.
 
-# Search page
-search-title = Leita í skrá - VAIL
+# Browse page
+search-title = Skoða skrá - VAIL
 search-empty-title = Engar samsvarandi færslur fundust
 search-empty-body = Finnurðu ekki það sem þig vantar?
 search-empty-cta = Bættu því við

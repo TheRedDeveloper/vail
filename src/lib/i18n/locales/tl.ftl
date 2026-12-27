@@ -5,8 +5,8 @@ skip-to-main = Lumaktaw sa pangunahing nilalaman
 nav-primary = Pangunahing nabigasyon
 nav-create = Gumawa
 nav-create-aria = Gumawa ng VAIL tag
-nav-search = Maghanap
-nav-search-aria = Maghanap sa listahan
+nav-search = Mag-browse
+nav-search-aria = Mag-browse sa listahan
 nav-search-placeholder = Maghanap ayon sa pamagat o VAIL tag (hal. Celeste, L0, I!*)
 nav-a11y-aria = Mga opsyon sa pagpapakita at pagbabasa
 nav-lang-aria = Wika: { $name }
@@ -34,7 +34,11 @@ lang-empty = Walang tumugmang wika
 site-description = Ang VAIL ay isang maikli at madaling basahing tag ng accessibility para sa mga laro, software, at mga bagay na interactive.
 home-lead = Isang maikling tag ng accessibility para sa mga laro, software, at mga bagay na interactive. Ipinapakita ng VAIL tag kung ano ang kailangan ng isang bagay mula sa iyong paningin, pandinig, pisikal na input, at wika.
 home-example = Halimbawa:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = i-click para makita ang ibig sabihin o
 home-example-aria = Suriin ang halimbawang VAIL tag na { $tag }
+home-browse-tags = mag-browse ng mga tag
+home-create-own = gumawa ng sarili mo
 
 home-demands = Mga Kailangan
 pillar-vision = Paningin
@@ -48,16 +52,22 @@ pillar-language-desc = Gaano kakumplikado ang wika at aling mga wika ang kasama.
 
 home-scale = Sukatan
 tier-0-label = Hindi kailangan
+tier-0-symbol-sr = Simbolo 0:
 tier-0-desc = Hindi kailangan para sa buong karanasan; walang nawawala kung wala ito (hal. `A0` walang tunog o may buong caption, `L0` walang mga salita).
 tier-1-label = Opsyonal
+tier-1-symbol-sr = Simbolo 1:
 tier-1-desc = Nagdadagdag ng kahulugan, damdamin, o pakiramdam, pero gumagana nang buo kahit wala ito (hal. musika sa `A1`, biswal sa `V1`).
 tier-low-label = Mababa
+tier-low-symbol-sr = Simbolo - (gitling):
 tier-low-desc = Napakagaan na kailangan: malaking UI, kalmadong takbo, o maiikli at simpleng label.
 tier-std-label = Karaniwan
+tier-std-symbol-sr = Walang laman (walang simbolo):
 tier-std-desc = Normal na pang-araw-araw na inaasahan para sa software o mga laro.
 tier-heavy-label = Mataas
+tier-heavy-symbol-sr = Simbolo ! (tandang padamdam):
 tier-heavy-desc = Mataas na kailangan: mahigpit na timer, kailangang pahiwatig na tunog, napakaliit na UI, o mabigat na wika.
 tier-assisted-label = May tulong
+tier-assisted-symbol-sr = Simbolo * (asterisk):
 tier-assisted-desc = Idagdag sa alinmang antas kapag may kasamang built-in na mga opsyon sa accessibility.
 
 home-devices-title = Mga Code ng Input Device
@@ -154,8 +164,8 @@ extra-lang-list = { $count ->
    *[other] Mga sinusuportahang wika
 }: { $list }.
 
-# Search page
-search-title = Maghanap sa Listahan - VAIL
+# Browse page
+search-title = Mag-browse sa Listahan - VAIL
 search-empty-title = Walang nakitang tumutugmang entry
 search-empty-body = Hindi mahanap ang kailangan mo?
 search-empty-cta = Idagdag mo na lang

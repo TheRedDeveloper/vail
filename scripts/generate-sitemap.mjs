@@ -10,7 +10,7 @@ const LOCALES_DIR = path.join(ROOT, 'src', 'lib', 'i18n', 'locales');
 const SITEMAP_PATH = path.join(ROOT, 'static', 'sitemap.xml');
 const SITE_URL = 'https://vail.cc.cd';
 
-const CORE_ROUTES = ['', 'quiz', 'search', 'submit', 'g', 's', 'w', 'v', 'e', 't'];
+const CORE_ROUTES = ['', 'quiz', 'browse', 'submit', 'g', 's', 'w', 'v', 'e', 't'];
 
 function escapeXml(value) {
   return value

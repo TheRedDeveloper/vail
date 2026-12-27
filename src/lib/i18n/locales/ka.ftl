@@ -5,8 +5,8 @@ skip-to-main = მთავარ შინაარსზე გადასვ
 nav-primary = მთავარი ნავიგაცია
 nav-create = შექმნა
 nav-create-aria = VAIL ტეგის შექმნა
-nav-search = ძებნა
-nav-search-aria = რეესტრში ძებნა
+nav-search = დათვალიერება
+nav-search-aria = რეესტრის დათვალიერება
 nav-search-placeholder = ძებნა სათაურით ან VAIL ტეგით (მაგ. Celeste, L0, I!*)
 nav-a11y-aria = ჩვენებისა და კითხვის პარამეტრები
 nav-lang-aria = ენა: { $name }
@@ -34,7 +34,11 @@ lang-empty = შესაბამისი ენები ვერ მოი�
 site-description = VAIL არის მოკლე, ადვილად წასაკითხი ხელმისაწვდომობის ტეგი თამაშებისთვის, პროგრამებისთვის და ინტერაქტიული ნივთებისთვის.
 home-lead = მოკლე ხელმისაწვდომობის ტეგი თამაშებისთვის, პროგრამებისთვის და ინტერაქტიული ნივთებისთვის. VAIL ტეგი აჩვენებს, რას მოითხოვს რამე შენი მხედველობისგან, სმენისგან, ფიზიკური შეყვანისგან და ენისგან.
 home-example = მაგალითი:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = დააწკაპუნე მნიშვნელობის სანახავად ან
 home-example-aria = ნიმუში VAIL ტეგის ნახვა: { $tag }
+home-browse-tags = დაათვალიერე ტეგები
+home-create-own = შექმენი შენი
 
 home-demands = მოთხოვნები
 pillar-vision = მხედველობა
@@ -48,16 +52,22 @@ pillar-language-desc = რამდენად რთულია ენა დ
 
 home-scale = სკალა
 tier-0-label = არ არის საჭირო
+tier-0-symbol-sr = სიმბოლო 0:
 tier-0-desc = არ არის საჭირო სრული გამოცდილებისთვის; მის გარეშე არაფერი იკარგება (მაგ. `A0` უხმო ან სრული სუბტიტრებით, `L0` სიტყვების გარეშე).
 tier-1-label = არასავალდებულო
+tier-1-symbol-sr = სიმბოლო 1:
 tier-1-desc = ამატებს მნიშვნელობას, ატმოსფეროს ან შეგრძნებას, მაგრამ მის გარეშეც სრულად მუშაობს (მაგ. მუსიკა `A1`-ში, ვიზუალი `V1`-ში).
 tier-low-label = დაბალი
+tier-low-symbol-sr = სიმბოლო - (დეფისი):
 tier-low-desc = ძალიან მსუბუქი მოთხოვნა: დიდი ინტერფეისი, მშვიდი ტემპი ან მოკლე, მარტივი წარწერები.
 tier-std-label = სტანდარტული
+tier-std-symbol-sr = ცარიელი (სიმბოლოს გარეშე):
 tier-std-desc = ჩვეულებრივი ყოველდღიური მოლოდინები პროგრამებისა და თამაშებისთვის.
 tier-heavy-label = მაღალი
+tier-heavy-symbol-sr = სიმბოლო ! (ძახილის ნიშანი):
 tier-heavy-desc = მაღალი მოთხოვნა: მკაცრი ტაიმერები, სავალდებულო ხმოვანი სიგნალები, ძალიან წვრილი ინტერფეისი ან რთული ენა.
 tier-assisted-label = დამხმარე
+tier-assisted-symbol-sr = სიმბოლო * (ვარსკვლავი):
 tier-assisted-desc = დაამატე ნებისმიერ დონეს, როცა ჩაშენებული ხელმისაწვდომობის პარამეტრებია გათვალისწინებული.
 
 home-devices-title = შეყვანის მოწყობილობების კოდები
@@ -228,8 +238,8 @@ extra-lang-list = { $count ->
    *[other] მხარდაჭერილი ენები
 }: { $list }.
 
-# Search page
-search-title = რეესტრში ძებნა - VAIL
+# Browse page
+search-title = რეესტრის დათვალიერება - VAIL
 search-empty-title = შესაბამისი ჩანაწერები ვერ მოიძებნა
 search-empty-body = ვერ პოულობ იმას, რასაც ეძებ?
 search-empty-cta = დაამატე შენ თვითონ

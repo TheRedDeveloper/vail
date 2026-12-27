@@ -5,8 +5,8 @@ skip-to-main = Pereiti prie pagrindinio turinio
 nav-primary = Pagrindinė navigacija
 nav-create = Sukurti
 nav-create-aria = Sukurti VAIL žymą
-nav-search = Ieškoti
-nav-search-aria = Ieškoti registre
+nav-search = Naršyti
+nav-search-aria = Naršyti registre
 nav-search-placeholder = Ieškoti pagal pavadinimą arba VAIL žymą (pvz., Celeste, L0, I!*)
 nav-a11y-aria = Rodymo ir skaitymo parinktys
 nav-lang-aria = Kalba: { $name }
@@ -34,7 +34,11 @@ lang-empty = Atitinkančių kalbų nėra
 site-description = VAIL yra trumpa, lengvai suprantama prieinamumo žyma žaidimams, programinei įrangai ir interaktyviems dalykams.
 home-lead = Trumpa prieinamumo žyma žaidimams, programinei įrangai ir interaktyviems dalykams. VAIL žyma parodo, ko kažkas reikalauja iš tavo regos, klausos, fizinės įvesties ir kalbos.
 home-example = Pavyzdys:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = spustelėk, kad pamatytum, ką reiškia, arba
 home-example-aria = Apžiūrėti pavyzdinę VAIL žymą { $tag }
+home-browse-tags = naršyk žymas
+home-create-own = susikurk savo
 
 home-demands = Reikalavimai
 pillar-vision = Rega
@@ -48,16 +52,22 @@ pillar-language-desc = Kokia sudėtinga kalba ir kokios kalbos įtrauktos.
 
 home-scale = Skalė
 tier-0-label = Nereikalinga
+tier-0-symbol-sr = Simbolis 0:
 tier-0-desc = Nereikalinga visavertei patirčiai; be to niekas neprarandama (pvz., `A0` be garso arba su pilnais subtitrais, `L0` be žodžių).
 tier-1-label = Pasirinktinai
+tier-1-symbol-sr = Simbolis 1:
 tier-1-desc = Prideda prasmės, atmosferos ar jausmo, bet visiškai veikia ir be to (pvz., muzika `A1`, vaizdai `V1`).
 tier-low-label = Žema
+tier-low-symbol-sr = Simbolis - (brūkšnelis):
 tier-low-desc = Labai mažas poreikis: didelė sąsaja, ramus tempas arba trumpi, paprasti užrašai.
 tier-std-label = Standartinė
+tier-std-symbol-sr = Tuščia (be simbolio):
 tier-std-desc = Įprasti kasdieniai lūkesčiai programinei įrangai ar žaidimams.
 tier-heavy-label = Aukšta
+tier-heavy-symbol-sr = Simbolis ! (šauktukas):
 tier-heavy-desc = Didelis poreikis: griežti laikmačiai, būtini garsiniai signalai, smulki sąsaja arba sudėtinga kalba.
 tier-assisted-label = Su pagalba
+tier-assisted-symbol-sr = Simbolis * (žvaigždutė):
 tier-assisted-desc = Pridėk prie bet kurio lygio, kai yra integruotos prieinamumo parinktys.
 
 home-devices-title = Įvesties įrenginių kodai
@@ -213,8 +223,8 @@ extra-lang-list = { $count ->
    *[other] Palaikomos kalbos
 }: { $list }.
 
-# Search page
-search-title = Ieškoti registre - VAIL
+# Browse page
+search-title = Naršyti registre - VAIL
 search-empty-title = Atitinkančių įrašų nerasta
 search-empty-body = Nerandi to, ko ieškai?
 search-empty-cta = Pridėk pats

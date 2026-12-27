@@ -39,7 +39,7 @@
   const routeLocale = $derived(
     page.params.lang && isSupportedLocale(page.params.lang) ? page.params.lang : undefined
   );
-  const isSearchPage = $derived(page.route.id === '/[[lang=locale]]/search');
+  const isSearchPage = $derived(page.route.id === '/[[lang=locale]]/browse');
   const isQuizPage = $derived(page.route.id === '/[[lang=locale]]/quiz');
   let searchInput = $state<HTMLInputElement | null>(null);
 
@@ -110,10 +110,10 @@
     closeMenu(true);
   }
 
-  function coreHref(subpath: '' | 'quiz' | 'search'): string {
+  function coreHref(subpath: '' | 'quiz' | 'browse'): string {
     const lang = routeLocale ?? i18n.locale;
     if (subpath === 'quiz') return resolve('/[[lang=locale]]/quiz', { lang });
-    if (subpath === 'search') return resolve('/[[lang=locale]]/search', { lang });
+    if (subpath === 'browse') return resolve('/[[lang=locale]]/browse', { lang });
     return resolve('/[[lang=locale]]', { lang });
   }
 
@@ -386,7 +386,7 @@
 
           {#if !isQuizPage}
             <a
-              class="nav-btn"
+              class="nav-btn nav-btn-primary"
               href={coreHref('quiz')}
               aria-label={i18n.t('nav-create-aria')}
               title={i18n.t('nav-create-aria')}
@@ -398,8 +398,8 @@
             </a>
           {/if}
           <a
-            class="nav-btn"
-            href={coreHref('search')}
+            class="nav-btn nav-btn-primary"
+            href={coreHref('browse')}
             aria-label={i18n.t('nav-search-aria')}
             title={i18n.t('nav-search-aria')}
           >
@@ -507,6 +507,18 @@
   .nav-btn:hover {
     background-color: var(--btn-hover);
     text-decoration: none;
+  }
+
+  .nav-btn-primary {
+    background-color: var(--surface-selected);
+    border-color: color-mix(in srgb, var(--link) 45%, var(--btn-border));
+    color: var(--text-strong);
+  }
+
+  .nav-btn-primary:hover {
+    background-color: var(--surface-selected);
+    border-color: var(--link);
+    color: var(--text-strong);
   }
 
   .nav-btn-icon {

@@ -5,8 +5,8 @@ skip-to-main = o tawa insa lipu
 nav-primary = nasin lawa
 nav-create = o pali
 nav-create-aria = o pali e sitelen VAIL
-nav-search = o alasa
-nav-search-aria = o alasa e sitelen VAIL lon lipu
+nav-search = o lukin
+nav-search-aria = o lukin e sitelen VAIL lon lipu
 nav-search-placeholder = o alasa kepeken nimi anu sitelen VAIL (sama: Celeste, L0, I!*)
 nav-a11y-aria = nasin lukin, nasin lipu
 nav-lang-aria = toki: { $name }
@@ -34,7 +34,11 @@ lang-empty = toki ni li lon ala
 site-description = VAIL li sitelen lili pi lukin pona tawa musi, tawa ilo, tawa ijo ante.
 home-lead = sitelen lili tawa musi, tawa ilo, tawa ijo ante. sitelen VAIL li pana e sona ni: ijo li wile e lukin seme, e kute seme, e nasin luka seme, e nasin toki seme.
 home-example = ijo lukin:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = o luka nena tan wile sona anu:
 home-example-aria = o lukin e sitelen VAIL { $tag }
+home-browse-tags = o lukin e sitelen
+home-create-own = o pali e sitelen
 
 home-demands = wile
 pillar-vision = lukin
@@ -48,16 +52,22 @@ pillar-language-desc = ona li wile e ken toki pi suli seme. toki seme li lon.
 
 home-scale = suli wile
 tier-0-label = wile ala
+tier-0-symbol-sr = sitelen 0:
 tier-0-desc = kepeken ala ni la, sina ken sona e ale; ijo ala li weka (sama: `A0` kalama ala anu ken sitelen kalama ale, `L0` nimi ala).
 tier-1-label = ken
+tier-1-symbol-sr = sitelen 1:
 tier-1-desc = ni li pana e kon anu pilin, taso kepeken ala ni la, sina ken kepeken ale (sama: kalama musi lon `A1`, sitelen lon `V1`).
 tier-low-label = lili
+tier-low-symbol-sr = sitelen - (palisa):
 tier-low-desc = wile lili taso: sitelen suli, tenpo pona, anu nimi lili.
 tier-std-label = meso
+tier-std-symbol-sr = ala (sitelen ala):
 tier-std-desc = wile pi tenpo ale tawa ilo anu musi.
 tier-heavy-label = suli
+tier-heavy-symbol-sr = sitelen ! (sitelen wawa):
 tier-heavy-desc = wile wawa: tenpo lili taso, kalama wile, sitelen lili mute, anu toki suli.
 tier-assisted-label = pona
+tier-assisted-symbol-sr = sitelen * (sitelen mun):
 tier-assisted-desc = nasin pi pona kepeken li lon la, o pana e ni lon suli wile ale.
 
 home-devices-title = sitelen pi ilo luka
@@ -148,8 +158,8 @@ extra-no-lang = nimi sitelen en nimi uta li lon ala.
 extra-lang-count = ona li kepeken toki { $count }.
 extra-lang-list = toki: { $list }.
 
-# Search page
-search-title = lipu alasa - VAIL
+# Browse page
+search-title = lipu lukin - VAIL
 search-empty-title = mi ken ala lukin e ijo sina
 search-empty-body = sina ken ala lukin e ijo wile sina anu seme?
 search-empty-cta = o pana e ona

@@ -5,8 +5,8 @@ skip-to-main = اصل مواد پر جائیں
 nav-primary = بنیادی نیویگیشن
 nav-create = بنائیں
 nav-create-aria = VAIL ٹیگ بنائیں
-nav-search = تلاش کریں
-nav-search-aria = رجسٹری میں تلاش کریں
+nav-search = براؤز کریں
+nav-search-aria = رجسٹری براؤز کریں
 nav-search-placeholder = عنوان یا VAIL ٹیگ سے تلاش کریں (مثلاً Celeste، L0، I!*)
 nav-a11y-aria = ڈسپلے اور پڑھنے کے اختیارات
 nav-lang-aria = زبان: { $name }
@@ -34,7 +34,11 @@ lang-empty = کوئی مماثل زبان نہیں ملی
 site-description = VAIL گیمز، سافٹ ویئر اور انٹرایکٹو چیزوں کے لیے ایک مختصر اور آسان رسائی ٹیگ ہے۔
 home-lead = گیمز، سافٹ ویئر اور انٹرایکٹو چیزوں کے لیے ایک مختصر رسائی ٹیگ۔ VAIL ٹیگ بتاتا ہے کہ کسی چیز کو آپ کی بینائی، سماعت، جسمانی ان پٹ اور زبان سے کیا درکار ہے۔
 home-example = مثال:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = مطلب دیکھنے کے لیے کلک کریں یا
 home-example-aria = مثالی VAIL ٹیگ { $tag } دیکھیں
+home-browse-tags = ٹیگز براؤز کریں
+home-create-own = اپنا ٹیگ بنائیں
 
 home-demands = تقاضے
 pillar-vision = بینائی
@@ -48,16 +52,22 @@ pillar-language-desc = زبان کتنی پیچیدہ ہے اور کون سی ز
 
 home-scale = پیمانہ
 tier-0-label = غیر ضروری
+tier-0-symbol-sr = علامت 0:
 tier-0-desc = مکمل تجربے کے لیے ضروری نہیں؛ اس کے بغیر کچھ بھی ضائع نہیں ہوتا (مثلاً `A0` خاموش یا مکمل کیپشن کے ساتھ، `L0` بغیر الفاظ کے)۔
 tier-1-label = اختیاری
+tier-1-symbol-sr = علامت 1:
 tier-1-desc = مفہوم، ماحول یا احساس شامل کرتا ہے، لیکن اس کے بغیر بھی مکمل طور پر کام کرتا ہے (مثلاً `A1` میں موسیقی، `V1` میں بصری عناصر)۔
 tier-low-label = کم
+tier-low-symbol-sr = علامت - (ہائفن):
 tier-low-desc = بہت ہلکی ضرورت: بڑا UI، پرسکون رفتار، یا مختصر اور سادہ لیبلز۔
 tier-std-label = معیاری
+tier-std-symbol-sr = خالی (کوئی علامت نہیں):
 tier-std-desc = سافٹ ویئر یا گیمز کے لیے روزمرہ کی عام توقعات۔
 tier-heavy-label = زیادہ
+tier-heavy-symbol-sr = علامت ! (علامتِ تعجب):
 tier-heavy-desc = زیادہ تقاضا: سخت ٹائمرز، لازمی صوتی اشارے، بہت چھوٹا UI، یا مشکل زبان۔
 tier-assisted-label = معاونت یافتہ
+tier-assisted-symbol-sr = علامت * (ستارہ):
 tier-assisted-desc = جب بلٹ ان رسائی کے اختیارات شامل ہوں تو کسی بھی سطح میں شامل کریں۔
 
 home-devices-title = ان پٹ ڈیوائس کوڈز
@@ -204,8 +214,8 @@ extra-lang-list = { $count ->
    *[other] سپورٹ کی جانے والی زبانیں
 }: { $list }۔
 
-# Search page
-search-title = رجسٹری میں تلاش کریں - VAIL
+# Browse page
+search-title = رجسٹری براؤز کریں - VAIL
 search-empty-title = کوئی مماثل اندراج نہیں ملا
 search-empty-body = جو آپ ڈھونڈ رہے ہیں وہ نہیں مل رہا؟
 search-empty-cta = خود شامل کریں

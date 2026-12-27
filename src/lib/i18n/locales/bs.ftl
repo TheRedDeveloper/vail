@@ -5,8 +5,8 @@ skip-to-main = Preskoči na glavni sadržaj
 nav-primary = Glavna navigacija
 nav-create = Napravi
 nav-create-aria = Napravi VAIL oznaku
-nav-search = Pretraži
-nav-search-aria = Pretraži registar
+nav-search = Pregledaj
+nav-search-aria = Pregledaj registar
 nav-search-placeholder = Pretraži po nazivu ili VAIL oznaci (npr. Celeste, L0, I!*)
 nav-a11y-aria = Opcije prikaza i čitanja
 nav-lang-aria = Jezik: { $name }
@@ -34,7 +34,11 @@ lang-empty = Nema podudarajućih jezika
 site-description = VAIL je kratka, lako čitljiva oznaka pristupačnosti za igre, softver i interaktivne stvari.
 home-lead = Kratka oznaka pristupačnosti za igre, softver i interaktivne stvari. VAIL oznaka pokazuje šta nešto traži od tvog vida, sluha, fizičkog unosa i jezika.
 home-example = Primjer:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = klikni da vidiš šta znači ili
 home-example-aria = Pregledaj primjer VAIL oznake { $tag }
+home-browse-tags = pregledaj oznake
+home-create-own = napravi svoju
 
 home-demands = Zahtjevi
 pillar-vision = Vid
@@ -48,16 +52,22 @@ pillar-language-desc = Koliko je jezik složen i koji jezici su uključeni.
 
 home-scale = Skala
 tier-0-label = Nepotrebno
+tier-0-symbol-sr = Simbol 0:
 tier-0-desc = Nije potrebno za puno iskustvo; bez toga se ništa ne gubi (npr. `A0` bez zvuka ili s potpunim titlovima, `L0` bez riječi).
 tier-1-label = Opciono
+tier-1-symbol-sr = Simbol 1:
 tier-1-desc = Dodaje značenje, atmosferu ili osjećaj, ali u potpunosti radi i bez toga (npr. muzika u `A1`, vizuali u `V1`).
 tier-low-label = Nisko
+tier-low-symbol-sr = Simbol - (crtica):
 tier-low-desc = Veoma blagi zahtjevi: veliki interfejs, miran tempo ili kratke, jednostavne oznake.
 tier-std-label = Standardno
+tier-std-symbol-sr = Prazno (bez simbola):
 tier-std-desc = Uobičajena svakodnevna očekivanja za softver ili igre.
 tier-heavy-label = Visoko
+tier-heavy-symbol-sr = Simbol ! (uzvičnik):
 tier-heavy-desc = Visoki zahtjevi: strogi tajmeri, obavezni zvučni signali, sitan interfejs ili zahtjevan jezik.
 tier-assisted-label = Uz podršku
+tier-assisted-symbol-sr = Simbol * (zvjezdica):
 tier-assisted-desc = Dodaj bilo kojem nivou kada su uključene ugrađene opcije pristupačnosti.
 
 home-devices-title = Kodovi ulaznih uređaja
@@ -163,8 +173,8 @@ extra-lang-list = { $count ->
    *[other] Podržani jezici
 }: { $list }.
 
-# Search page
-search-title = Pretraži registar - VAIL
+# Browse page
+search-title = Pregledaj registar - VAIL
 search-empty-title = Nema pronađenih unosa
 search-empty-body = Ne možeš pronaći što tražiš?
 search-empty-cta = Dodaj sam

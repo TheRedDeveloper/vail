@@ -5,8 +5,8 @@ skip-to-main = Siirry pääsisältöön
 nav-primary = Päävalikko
 nav-create = Luo
 nav-create-aria = Luo VAIL-tunniste
-nav-search = Hae
-nav-search-aria = Hae rekisteristä
+nav-search = Selaa
+nav-search-aria = Selaa rekisteriä
 nav-search-placeholder = Hae nimellä tai VAIL-tunnisteella (esim. Celeste, L0, I!*)
 nav-a11y-aria = Näyttö- ja lukuasetukset
 nav-lang-aria = Kieli: { $name }
@@ -34,7 +34,11 @@ lang-empty = Ei vastaavia kieliä
 site-description = VAIL on lyhyt, helppolukuinen saavutettavuustunniste peleille, ohjelmistoille ja vuorovaikutteisille asioille.
 home-lead = Lyhyt saavutettavuustunniste peleille, ohjelmistoille ja vuorovaikutteisille asioille. VAIL-tunniste kertoo, mitä jokin vaatii näöltäsi, kuuloltasi, fyysiseltä ohjaukselta ja kieleltä.
 home-example = Esimerkki:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = klikkaa nähdäksesi mitä se tarkoittaa tai
 home-example-aria = Tutki esimerkkikohteen VAIL-tunnistetta { $tag }
+home-browse-tags = selaa tunnisteita
+home-create-own = luo omasi
 
 home-demands = Vaatimukset
 pillar-vision = Näkö
@@ -48,16 +52,22 @@ pillar-language-desc = Miten vaikeaa kieli on ja mitkä kielet ovat mukana.
 
 home-scale = Asteikko
 tier-0-label = Ei tarvita
+tier-0-symbol-sr = Symboli 0:
 tier-0-desc = Ei tarvita täyteen kokemukseen; mitään ei menetetä ilman sitä (esim. `A0` äänetön tai täysin tekstitetty, `L0` ilman sanoja).
 tier-1-label = Valinnainen
+tier-1-symbol-sr = Symboli 1:
 tier-1-desc = Tuo merkitystä, tunnelmaa tai tuntumaa, mutta toimii täysin ilman sitä (esim. musiikki `A1`:ssä, grafiikka `V1`:ssä).
 tier-low-label = Matala
+tier-low-symbol-sr = Symboli - (yhdysmerkki):
 tier-low-desc = Hyvin kevyt tarve: iso käyttöliittymä, rauhallinen tahti tai lyhyet, yksinkertaiset tekstit.
 tier-std-label = Normaali
+tier-std-symbol-sr = Tyhjä (ei symbolia):
 tier-std-desc = Tavanomaiset arkiset vaatimukset ohjelmistoille tai peleille.
 tier-heavy-label = Korkea
+tier-heavy-symbol-sr = Symboli ! (huutomerkki):
 tier-heavy-desc = Suuri vaatimus: tiukat aikarajat, pakolliset äänivihjeet, pikkuruinen käyttöliittymä tai vaativa kieli.
 tier-assisted-label = Tuettu
+tier-assisted-symbol-sr = Symboli * (tähtimerkki):
 tier-assisted-desc = Lisää mille tahansa tasolle, kun mukana on sisäänrakennettuja saavutettavuusasetuksia.
 
 home-devices-title = Syöttölaitteiden koodit
@@ -151,8 +161,8 @@ extra-lang-list = { $count ->
    *[other] Tuetut kielet
 }: { $list }.
 
-# Search page
-search-title = Hae rekisteristä - VAIL
+# Browse page
+search-title = Selaa rekisteriä - VAIL
 search-empty-title = Vastaavia kohteita ei löytynyt
 search-empty-body = Etkö löydä etsimääsi?
 search-empty-cta = Lisää se itse

@@ -5,8 +5,8 @@ skip-to-main = Prejsť na hlavný obsah
 nav-primary = Hlavná navigácia
 nav-create = Vytvoriť
 nav-create-aria = Vytvoriť značku VAIL
-nav-search = Hľadať
-nav-search-aria = Hľadať v registri
+nav-search = Prehliadať
+nav-search-aria = Prehliadať register
 nav-search-placeholder = Hľadať podľa názvu alebo značky VAIL (napr. Celeste, L0, I!*)
 nav-a11y-aria = Možnosti zobrazenia a čítania
 nav-lang-aria = Jazyk: { $name }
@@ -34,7 +34,11 @@ lang-empty = Žiadne zodpovedajúce jazyky
 site-description = VAIL je krátka, ľahko čitateľná značka prístupnosti pre hry, softvér a interaktívne veci.
 home-lead = Krátka značka prístupnosti pre hry, softvér a interaktívne veci. Značka VAIL ukazuje, čo niečo vyžaduje od tvojho zraku, sluchu, ovládania a jazyka.
 home-example = Príklad:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = klikni a zisti, čo znamená, alebo
 home-example-aria = Preskúmať ukážkovú značku VAIL { $tag }
+home-browse-tags = prehliadaj značky
+home-create-own = vytvor vlastnú
 
 home-demands = Nároky
 pillar-vision = Zrak
@@ -48,16 +52,22 @@ pillar-language-desc = Aký zložitý je jazyk a ktoré jazyky sú zahrnuté.
 
 home-scale = Stupnica
 tier-0-label = Nepotrebné
+tier-0-symbol-sr = Symbol 0:
 tier-0-desc = Nepotrebné pre plný zážitok; bez toho sa nič nestratí (napr. `A0` bez zvuku alebo s úplnými titulkami, `L0` bez slov).
 tier-1-label = Voliteľné
+tier-1-symbol-sr = Symbol 1:
 tier-1-desc = Pridáva význam, atmosféru alebo pocit, ale funguje naplno aj bez toho (napr. hudba v `A1`, grafika vo `V1`).
 tier-low-label = Nízke
+tier-low-symbol-sr = Symbol - (spojovník):
 tier-low-desc = Veľmi malé nároky: veľké rozhranie, pokojné tempo alebo krátke, jednoduché popisy.
 tier-std-label = Štandardné
+tier-std-symbol-sr = Prázdne (bez symbolu):
 tier-std-desc = Bežné každodenné očakávania pre softvér alebo hry.
 tier-heavy-label = Vysoké
+tier-heavy-symbol-sr = Symbol ! (výkričník):
 tier-heavy-desc = Vysoké nároky: prísne časové limity, povinné zvukové signály, drobné rozhranie alebo náročný jazyk.
 tier-assisted-label = S podporou
+tier-assisted-symbol-sr = Symbol * (hviezdička):
 tier-assisted-desc = Pridaj ku ktorejkoľvek úrovni, ak sú súčasťou vstavané možnosti prístupnosti.
 
 home-devices-title = Kódy vstupných zariadení
@@ -156,8 +166,8 @@ extra-lang-list = { $count ->
    *[other] Podporované jazyky
 }: { $list }.
 
-# Search page
-search-title = Hľadať v registri - VAIL
+# Browse page
+search-title = Prehliadať register - VAIL
 search-empty-title = Nenašli sa žiadne zodpovedajúce položky
 search-empty-body = Nevieš nájsť, čo hľadáš?
 search-empty-cta = Pridaj to sám

@@ -5,8 +5,8 @@ skip-to-main = Ana içeriğe geç
 nav-primary = Ana gezinme
 nav-create = Oluştur
 nav-create-aria = VAIL etiketi oluştur
-nav-search = Ara
-nav-search-aria = Kayıtta ara
+nav-search = Göz at
+nav-search-aria = Kayda göz at
 nav-search-placeholder = Başlık veya VAIL etiketine göre ara (ör. Celeste, L0, I!*)
 nav-a11y-aria = Görünüm ve okuma seçenekleri
 nav-lang-aria = Dil: { $name }
@@ -34,7 +34,11 @@ lang-empty = Eşleşen dil yok
 site-description = VAIL; oyunlar, yazılımlar ve etkileşimli şeyler için kısa, kolay okunan bir erişilebilirlik etiketidir.
 home-lead = Oyunlar, yazılımlar ve etkileşimli şeyler için kısa bir erişilebilirlik etiketi. VAIL etiketi, bir şeyin görme, işitme, fiziksel girdi ve dil açısından senden ne istediğini gösterir.
 home-example = Örnek:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = ne anlama geldiğini görmek için tıkla veya
 home-example-aria = Örnek VAIL etiketini incele: { $tag }
+home-browse-tags = etiketlere göz at
+home-create-own = kendi etiketini oluştur
 
 home-demands = Gereksinimler
 pillar-vision = Görme
@@ -48,16 +52,22 @@ pillar-language-desc = Dilin ne kadar karmaşık olduğu ve hangi dillerin bulun
 
 home-scale = Ölçek
 tier-0-label = Gerekli değil
+tier-0-symbol-sr = Sembol 0:
 tier-0-desc = Tam deneyim için gerekmez; onsuz hiçbir şey eksilmez (ör. `A0` sessiz veya tam altyazılı, `L0` sözsüz).
 tier-1-label = İsteğe bağlı
+tier-1-symbol-sr = Sembol 1:
 tier-1-desc = Anlam, atmosfer veya his katar ama onsuz da eksiksiz çalışır (ör. `A1`'de müzik, `V1`'de görseller).
 tier-low-label = Düşük
+tier-low-symbol-sr = Sembol - (kısa çizgi):
 tier-low-desc = Çok hafif gereksinim: büyük arayüz, sakin tempo veya kısa, basit ifadeler.
 tier-std-label = Standart
+tier-std-symbol-sr = Boş (sembol yok):
 tier-std-desc = Yazılımlar veya oyunlar için normal gündelik beklentiler.
 tier-heavy-label = Yüksek
+tier-heavy-symbol-sr = Sembol ! (ünlem işareti):
 tier-heavy-desc = Yüksek gereksinim: sıkı zamanlayıcılar, zorunlu ses ipuçları, çok küçük arayüz veya ağır dil.
 tier-assisted-label = Destekli
+tier-assisted-symbol-sr = Sembol * (yıldız):
 tier-assisted-desc = Yerleşik erişilebilirlik seçenekleri varsa herhangi bir düzeye ekle.
 
 home-devices-title = Girdi Cihazı Kodları
@@ -151,8 +161,8 @@ extra-lang-list = { $count ->
    *[other] Desteklenen diller
 }: { $list }.
 
-# Search page
-search-title = Kayıtta Ara - VAIL
+# Browse page
+search-title = Kayda Göz At - VAIL
 search-empty-title = Eşleşen kayıt bulunamadı
 search-empty-body = Aradığını bulamıyor musun?
 search-empty-cta = Kendin ekle

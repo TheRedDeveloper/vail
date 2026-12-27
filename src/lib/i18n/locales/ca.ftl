@@ -5,8 +5,8 @@ skip-to-main = Ves al contingut principal
 nav-primary = Navegació principal
 nav-create = Crea
 nav-create-aria = Crea una etiqueta VAIL
-nav-search = Cerca
-nav-search-aria = Cerca al registre
+nav-search = Explora
+nav-search-aria = Explora el registre
 nav-search-placeholder = Cerca per títol o etiqueta VAIL (p. ex. Celeste, L0, I!*)
 nav-a11y-aria = Opcions de visualització i lectura
 nav-lang-aria = Idioma: { $name }
@@ -34,7 +34,11 @@ lang-empty = Cap idioma coincident
 site-description = VAIL és una etiqueta d'accessibilitat curta i fàcil de llegir per a jocs, programari i coses interactives.
 home-lead = Una etiqueta d'accessibilitat curta per a jocs, programari i coses interactives. Una etiqueta VAIL mostra què requereix una cosa de la teva vista, oïda, entrada física i llenguatge.
 home-example = Exemple:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = fes clic per veure què vol dir o
 home-example-aria = Inspecciona l'etiqueta VAIL d'exemple { $tag }
+home-browse-tags = explora les etiquetes
+home-create-own = crea la teva
 
 home-demands = Exigències
 pillar-vision = Vista
@@ -48,16 +52,22 @@ pillar-language-desc = Com de complex és el llenguatge i quins idiomes s'inclou
 
 home-scale = Escala
 tier-0-label = Innecessari
+tier-0-symbol-sr = Símbol 0:
 tier-0-desc = No cal per a l'experiència completa; no es perd res sense això (p. ex. `A0` en silenci o amb subtítols complets, `L0` sense paraules).
 tier-1-label = Opcional
+tier-1-symbol-sr = Símbol 1:
 tier-1-desc = Afegeix significat, ambient o sensació, però funciona del tot sense això (p. ex. música a `A1`, gràfics a `V1`).
 tier-low-label = Baix
+tier-low-symbol-sr = Símbol - (guionet):
 tier-low-desc = Necessitat molt lleu: interfície gran, ritme tranquil o etiquetes curtes i senzilles.
 tier-std-label = Estàndard
+tier-std-symbol-sr = Buit (sense símbol):
 tier-std-desc = Expectatives quotidianes habituals per a programari o jocs.
 tier-heavy-label = Alt
+tier-heavy-symbol-sr = Símbol ! (signe d'exclamació):
 tier-heavy-desc = Exigència alta: temporitzadors estrictes, senyals sonors obligatoris, interfície minúscula o llenguatge exigent.
 tier-assisted-label = Assistit
+tier-assisted-symbol-sr = Símbol * (asterisc):
 tier-assisted-desc = Afegeix-ho a qualsevol nivell quan s'incloguin opcions d'accessibilitat integrades.
 
 home-devices-title = Codis de dispositius d'entrada
@@ -154,8 +164,8 @@ extra-lang-list = { $count ->
    *[other] Idiomes admesos
 }: { $list }.
 
-# Search page
-search-title = Cerca al registre - VAIL
+# Browse page
+search-title = Explora el registre - VAIL
 search-empty-title = No s'han trobat entrades coincidents
 search-empty-body = No trobes el que busques?
 search-empty-cta = Afegeix-ho tu mateix

@@ -5,8 +5,8 @@ skip-to-main = ప్రధాన కంటెంట్‌కు వెళ్ళ
 nav-primary = ప్రధాన నావిగేషన్
 nav-create = సృష్టించు
 nav-create-aria = VAIL ట్యాగ్‌ను సృష్టించు
-nav-search = వెతుకు
-nav-search-aria = రిజిస్ట్రీలో వెతుకు
+nav-search = చూడు
+nav-search-aria = రిజిస్ట్రీని చూడు
 nav-search-placeholder = పేరు లేదా VAIL ట్యాగ్ ద్వారా వెతుకు (ఉదా. Celeste, L0, I!*)
 nav-a11y-aria = ప్రదర్శన మరియు పఠన ఎంపికలు
 nav-lang-aria = భాష: { $name }
@@ -34,7 +34,11 @@ lang-empty = సరిపోలే భాషలు లేవు
 site-description = VAIL అనేది గేమ్‌లు, సాఫ్ట్‌వేర్ మరియు ఇంటరాక్టివ్ వస్తువుల కోసం ఒక చిన్న, సులభంగా అర్థమయ్యే యాక్సెసిబిలిటీ ట్యాగ్.
 home-lead = గేమ్‌లు, సాఫ్ట్‌వేర్ మరియు ఇంటరాక్టివ్ వస్తువుల కోసం ఒక చిన్న యాక్సెసిబిలిటీ ట్యాగ్. మీ చూపు, వినికిడి, శారీరక ఇన్‌పుట్ మరియు భాష నుండి ఒక వస్తువు ఏమి కోరుతుందో VAIL ట్యాగ్ చూపిస్తుంది.
 home-example = ఉదాహరణ:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = దాని అర్థం చూడటానికి క్లిక్ చేయి లేదా
 home-example-aria = ఉదాహరణ VAIL ట్యాగ్ { $tag } ను పరిశీలించు
+home-browse-tags = ట్యాగ్‌లను చూడు
+home-create-own = నీదే సృష్టించు
 
 home-demands = అవసరాలు
 pillar-vision = చూపు
@@ -48,16 +52,22 @@ pillar-language-desc = భాష ఎంత సంక్లిష్టంగా 
 
 home-scale = స్కేల్
 tier-0-label = అవసరం లేదు
+tier-0-symbol-sr = గుర్తు 0:
 tier-0-desc = పూర్తి అనుభవానికి అవసరం లేదు; ఇది లేకుండా ఏమీ కోల్పోరు (ఉదా. `A0` నిశ్శబ్దం లేదా పూర్తి క్యాప్షన్‌లతో, `L0` పదాలు లేవు).
 tier-1-label = ఐచ్ఛికం
+tier-1-symbol-sr = గుర్తు 1:
 tier-1-desc = అర్థం, వాతావరణం లేదా అనుభూతిని జోడిస్తుంది, కానీ ఇది లేకుండా కూడా పూర్తిగా పనిచేస్తుంది (ఉదా. `A1` లో సంగీతం, `V1` లో దృశ్యాలు).
 tier-low-label = తక్కువ
+tier-low-symbol-sr = గుర్తు - (హైఫన్):
 tier-low-desc = చాలా తేలికపాటి అవసరం: పెద్ద UI, ప్రశాంతమైన వేగం, లేదా చిన్న, సరళమైన లేబుల్‌లు.
 tier-std-label = సాధారణం
+tier-std-symbol-sr = ఖాళీ (గుర్తు లేదు):
 tier-std-desc = సాఫ్ట్‌వేర్ లేదా గేమ్‌ల కోసం సాధారణ రోజువారీ అంచనాలు.
 tier-heavy-label = ఎక్కువ
+tier-heavy-symbol-sr = గుర్తు ! (ఆశ్చర్యార్థకం):
 tier-heavy-desc = ఎక్కువ అవసరం: కఠినమైన టైమర్‌లు, తప్పనిసరి శబ్ద సంకేతాలు, చాలా చిన్న UI, లేదా కష్టమైన భాష.
 tier-assisted-label = సహాయంతో
+tier-assisted-symbol-sr = గుర్తు * (నక్షత్రం గుర్తు):
 tier-assisted-desc = అంతర్నిర్మిత యాక్సెసిబిలిటీ ఎంపికలు ఉన్నప్పుడు ఏ స్థాయికైనా జోడించండి.
 
 home-devices-title = ఇన్‌పుట్ పరికర కోడ్‌లు
@@ -175,8 +185,8 @@ extra-lang-list = మద్దతు ఉన్న { $count ->
    *[other] భాషలు
 }: { $list }.
 
-# Search page
-search-title = రిజిస్ట్రీలో వెతుకు - VAIL
+# Browse page
+search-title = రిజిస్ట్రీని చూడు - VAIL
 search-empty-title = సరిపోలే ఎంట్రీలు కనుగొనబడలేదు
 search-empty-body = మీకు కావలసింది దొరకడం లేదా?
 search-empty-cta = మీరే జోడించండి

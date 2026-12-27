@@ -5,8 +5,8 @@ skip-to-main = Μετάβαση στο κύριο περιεχόμενο
 nav-primary = Κύρια πλοήγηση
 nav-create = Δημιουργία
 nav-create-aria = Δημιουργία ετικέτας VAIL
-nav-search = Αναζήτηση
-nav-search-aria = Αναζήτηση στο μητρώο
+nav-search = Περιήγηση
+nav-search-aria = Περιήγηση στο μητρώο
 nav-search-placeholder = Αναζήτηση βάσει τίτλου ή ετικέτας VAIL (π.χ. Celeste, L0, I!*)
 nav-a11y-aria = Επιλογές εμφάνισης και ανάγνωσης
 nav-lang-aria = Γλώσσα: { $name }
@@ -34,7 +34,11 @@ lang-empty = Δεν βρέθηκαν γλώσσες
 site-description = Το VAIL είναι μια σύντομη, ευανάγνωστη ετικέτα προσβασιμότητας για παιχνίδια, λογισμικό και διαδραστικά πράγματα.
 home-lead = Μια σύντομη ετικέτα προσβασιμότητας για παιχνίδια, λογισμικό και διαδραστικά πράγματα. Μια ετικέτα VAIL δείχνει τι απαιτεί κάτι από την όραση, την ακοή, τον χειρισμό και τη γλώσσα σου.
 home-example = Παράδειγμα:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = κάνε κλικ για να δεις τι σημαίνει ή
 home-example-aria = Εξέταση παραδείγματος ετικέτας VAIL { $tag }
+home-browse-tags = περιηγήσου στις ετικέτες
+home-create-own = φτιάξε τη δική σου
 
 home-demands = Απαιτήσεις
 pillar-vision = Όραση
@@ -48,16 +52,22 @@ pillar-language-desc = Πόσο σύνθετη είναι η γλώσσα και
 
 home-scale = Κλίμακα
 tier-0-label = Δεν χρειάζεται
+tier-0-symbol-sr = Σύμβολο 0:
 tier-0-desc = Δεν απαιτείται για την πλήρη εμπειρία· τίποτα δεν χάνεται χωρίς αυτό (π.χ. `A0` χωρίς ήχο ή με πλήρεις υπότιτλους, `L0` χωρίς λέξεις).
 tier-1-label = Προαιρετικό
+tier-1-symbol-sr = Σύμβολο 1:
 tier-1-desc = Προσθέτει νόημα, ατμόσφαιρα ή αίσθηση, αλλά λειτουργεί πλήρως και χωρίς αυτό (π.χ. μουσική στο `A1`, γραφικά στο `V1`).
 tier-low-label = Χαμηλό
+tier-low-symbol-sr = Σύμβολο - (παύλα):
 tier-low-desc = Πολύ ελαφριά απαίτηση: μεγάλο περιβάλλον, ήρεμος ρυθμός ή σύντομες απλές ετικέτες.
 tier-std-label = Κανονικό
+tier-std-symbol-sr = Κενό (χωρίς σύμβολο):
 tier-std-desc = Συνήθεις καθημερινές προσδοκίες για λογισμικό ή παιχνίδια.
 tier-heavy-label = Υψηλό
+tier-heavy-symbol-sr = Σύμβολο ! (θαυμαστικό):
 tier-heavy-desc = Υψηλή απαίτηση: αυστηρά χρονόμετρα, υποχρεωτικά ηχητικά σήματα, πολύ μικρό περιβάλλον ή βαριά γλώσσα.
 tier-assisted-label = Με υποβοήθηση
+tier-assisted-symbol-sr = Σύμβολο * (αστερίσκος):
 tier-assisted-desc = Πρόσθεσέ το σε οποιοδήποτε επίπεδο όταν περιλαμβάνονται ενσωματωμένες επιλογές προσβασιμότητας.
 
 home-devices-title = Κωδικοί συσκευών εισόδου
@@ -161,8 +171,8 @@ extra-lang-list = { $count ->
    *[other] Υποστηριζόμενες γλώσσες
 }: { $list }.
 
-# Search page
-search-title = Αναζήτηση στο μητρώο - VAIL
+# Browse page
+search-title = Περιήγηση στο μητρώο - VAIL
 search-empty-title = Δεν βρέθηκαν αντίστοιχες καταχωρίσεις
 search-empty-body = Δεν βρίσκεις αυτό που χρειάζεσαι;
 search-empty-cta = Πρόσθεσέ το εσύ

@@ -5,8 +5,8 @@ skip-to-main = الانتقال إلى المحتوى الرئيسي
 nav-primary = التنقل الرئيسي
 nav-create = إنشاء
 nav-create-aria = إنشاء وسم VAIL
-nav-search = بحث
-nav-search-aria = البحث في السجل
+nav-search = تصفح
+nav-search-aria = تصفح السجل
 nav-search-placeholder = ابحث بالعنوان أو وسم VAIL (مثل Celeste، L0، I!*)
 nav-a11y-aria = خيارات العرض والقراءة
 nav-lang-aria = اللغة: { $name }
@@ -34,7 +34,11 @@ lang-empty = لا توجد لغات مطابقة
 site-description = VAIL هو وسم سهولة وصول قصير وسهل القراءة للألعاب والبرمجيات والأشياء التفاعلية.
 home-lead = وسم سهولة وصول قصير للألعاب والبرمجيات والأشياء التفاعلية. يوضح وسم VAIL ما يتطلبه الشيء من البصر والسمع والإدخال الحركي واللغة.
 home-example = مثال:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = اضغط لمعرفة معناه أو
 home-example-aria = فحص مثال وسم VAIL { $tag }
+home-browse-tags = تصفح الوسوم
+home-create-own = أنشئ وسمك الخاص
 
 home-demands = المتطلبات
 pillar-vision = البصر
@@ -48,16 +52,22 @@ pillar-language-desc = مدى تعقيد اللغة واللغات المتوف�
 
 home-scale = المقياس
 tier-0-label = غير مطلوب
+tier-0-symbol-sr = الرمز 0:
 tier-0-desc = غير مطلوب للتجربة الكاملة؛ لا يُفقد أي شيء بدونه (مثل `A0` صامت أو مترجم نصياً بالكامل، و`L0` بلا كلمات).
 tier-1-label = اختياري
+tier-1-symbol-sr = الرمز 1:
 tier-1-desc = يضيف معنى أو أجواءً أو إحساساً، لكنه يعمل بالكامل بدونه (مثل الموسيقى في `A1`، والرسوم في `V1`).
 tier-low-label = منخفض
+tier-low-symbol-sr = الرمز - (شرطة):
 tier-low-desc = متطلب خفيف جداً: واجهة كبيرة، أو وتيرة هادئة، أو تسميات قصيرة وبسيطة.
 tier-std-label = قياسي
+tier-std-symbol-sr = فارغ (بدون رمز):
 tier-std-desc = التوقعات اليومية المعتادة للبرمجيات أو الألعاب.
 tier-heavy-label = مرتفع
+tier-heavy-symbol-sr = الرمز ! (علامة تعجب):
 tier-heavy-desc = متطلب عالٍ: مؤقتات صارمة، أو إشارات صوتية إلزامية، أو واجهة صغيرة جداً، أو لغة صعبة.
 tier-assisted-label = مدعوم
+tier-assisted-symbol-sr = الرمز * (نجمة):
 tier-assisted-desc = يُضاف إلى أي مستوى عند توفر خيارات سهولة وصول مدمجة.
 
 home-devices-title = رموز أجهزة الإدخال
@@ -273,8 +283,8 @@ extra-lang-list = { $count ->
    *[other] اللغات المدعومة
 }: { $list }.
 
-# Search page
-search-title = البحث في السجل - VAIL
+# Browse page
+search-title = تصفح السجل - VAIL
 search-empty-title = لم يتم العثور على نتائج مطابقة
 search-empty-body = ألا تجد ما تحتاج إليه؟
 search-empty-cta = أضفه بنفسك

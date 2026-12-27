@@ -5,8 +5,8 @@ skip-to-main = Chuyển đến nội dung chính
 nav-primary = Điều hướng chính
 nav-create = Tạo
 nav-create-aria = Tạo thẻ VAIL
-nav-search = Tìm kiếm
-nav-search-aria = Tìm trong danh mục
+nav-search = Duyệt
+nav-search-aria = Duyệt danh mục
 nav-search-placeholder = Tìm theo tên hoặc thẻ VAIL (vd. Celeste, L0, I!*)
 nav-a11y-aria = Tùy chọn hiển thị và đọc
 nav-lang-aria = Ngôn ngữ: { $name }
@@ -34,7 +34,11 @@ lang-empty = Không có ngôn ngữ phù hợp
 site-description = VAIL là thẻ trợ năng ngắn gọn, dễ đọc dành cho trò chơi, phần mềm và các sản phẩm tương tác.
 home-lead = Thẻ trợ năng ngắn gọn cho trò chơi, phần mềm và các sản phẩm tương tác. Thẻ VAIL cho biết một thứ cần gì ở thị giác, thính giác, thao tác vật lý và ngôn ngữ của bạn.
 home-example = Ví dụ:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = nhấn để xem ý nghĩa hoặc
 home-example-aria = Xem thẻ VAIL ví dụ { $tag }
+home-browse-tags = duyệt thẻ
+home-create-own = tạo thẻ của bạn
 
 home-demands = Yêu cầu
 pillar-vision = Thị giác
@@ -48,16 +52,22 @@ pillar-language-desc = Độ phức tạp của ngôn ngữ và những ngôn ng
 
 home-scale = Thang đo
 tier-0-label = Không cần
+tier-0-symbol-sr = Ký hiệu 0:
 tier-0-desc = Không cần cho trải nghiệm trọn vẹn; không mất gì nếu thiếu (vd. `A0` im lặng hoặc có phụ đề đầy đủ, `L0` không có từ ngữ).
 tier-1-label = Tùy chọn
+tier-1-symbol-sr = Ký hiệu 1:
 tier-1-desc = Tăng thêm ý nghĩa, không khí hoặc cảm giác, nhưng vẫn hoạt động đầy đủ nếu thiếu (vd. nhạc ở `A1`, hình ảnh ở `V1`).
 tier-low-label = Thấp
+tier-low-symbol-sr = Ký hiệu - (dấu gạch nối):
 tier-low-desc = Yêu cầu rất nhẹ: giao diện lớn, nhịp độ chậm hoặc nhãn ngắn gọn, đơn giản.
 tier-std-label = Chuẩn
+tier-std-symbol-sr = Trống (không có ký hiệu):
 tier-std-desc = Mức yêu cầu thông thường hằng ngày đối với phần mềm hoặc trò chơi.
 tier-heavy-label = Cao
+tier-heavy-symbol-sr = Ký hiệu ! (dấu chấm than):
 tier-heavy-desc = Yêu cầu cao: bộ đếm thời gian gắt, bắt buộc tín hiệu âm thanh, giao diện rất nhỏ hoặc ngôn ngữ nặng.
 tier-assisted-label = Có hỗ trợ
+tier-assisted-symbol-sr = Ký hiệu * (dấu hoa thị):
 tier-assisted-desc = Thêm vào bất kỳ mức nào khi có sẵn các tùy chọn trợ năng tích hợp.
 
 home-devices-title = Mã thiết bị đầu vào
@@ -151,8 +161,8 @@ extra-lang-list = { $count ->
    *[other] Các ngôn ngữ hỗ trợ
 }: { $list }.
 
-# Search page
-search-title = Tìm trong danh mục - VAIL
+# Browse page
+search-title = Duyệt danh mục - VAIL
 search-empty-title = Không tìm thấy mục nào phù hợp
 search-empty-body = Không thấy thứ bạn cần?
 search-empty-cta = Tự thêm

@@ -5,8 +5,8 @@ skip-to-main = Zum Hauptinhalt springen
 nav-primary = Hauptnavigation
 nav-create = Erstellen
 nav-create-aria = VAIL-Tag erstellen
-nav-search = Suche
-nav-search-aria = Verzeichnis durchsuchen
+nav-search = Stöbern
+nav-search-aria = Im Verzeichnis stöbern
 nav-search-placeholder = Nach Titel oder VAIL-Tag suchen (z. B. Celeste, L0, I!*)
 nav-a11y-aria = Anzeige- und Leseoptionen
 nav-lang-aria = Sprache: { $name }
@@ -34,7 +34,11 @@ lang-empty = Keine passenden Sprachen
 site-description = VAIL ist ein kurzer, leicht lesbarer Tag für Barrierefreiheit bei Spielen, Software und interaktiven Dingen.
 home-lead = Ein kompakter Tag für Barrierefreiheit bei Spielen, Software und interaktiven Dingen. Ein VAIL-Tag zeigt dir vorab, was etwas von deinem Sehen, Hören, deiner Eingabe und deinem Sprachverständnis erwartet.
 home-example = Beispiel:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = klicke um zu sehen was das bedeutet oder
 home-example-aria = Beispiel-VAIL-Tag { $tag } ansehen
+home-browse-tags = Tags durchstöbern
+home-create-own = selber erstellen
 
 home-demands = Anforderungen
 pillar-vision = Sehen
@@ -48,16 +52,22 @@ pillar-language-desc = Wie komplex die Sprache ist und welche Sprachen enthalten
 
 home-scale = Skala
 tier-0-label = Nicht nötig
+tier-0-symbol-sr = Symbol 0:
 tier-0-desc = Für das volle Erlebnis nicht nötig; nichts geht verloren (z. B. `A0` lautlos oder vollständig untertitelt, `L0` ohne Wörter).
 tier-1-label = Optional
+tier-1-symbol-sr = Symbol 1:
 tier-1-desc = Fügt Bedeutung, Atmosphäre oder Spielgefühl hinzu, funktioniert aber komplett ohne (z. B. Musik bei `A1`, Grafik bei `V1`).
 tier-low-label = Gering
+tier-low-symbol-sr = Symbol - (Bindestrich):
 tier-low-desc = Sehr wenig nötig: große Oberfläche, ruhiges Tempo oder kurze, einfache Wörter.
 tier-std-label = Standard
+tier-std-symbol-sr = Leer (kein Symbol):
 tier-std-desc = Normale Anforderungen für alltägliche Software oder Spiele.
 tier-heavy-label = Hoch
+tier-heavy-symbol-sr = Symbol ! (Ausrufezeichen):
 tier-heavy-desc = Hohe Anforderung: knappe Timer, nötige Soundhinweise, winzige Oberfläche oder komplexe Sprache.
 tier-assisted-label = Unterstützt
+tier-assisted-symbol-sr = Symbol * (Sternchen):
 tier-assisted-desc = Überall anhängen, wenn eingebaute Barrierefreiheits-Optionen vorhanden sind.
 
 home-devices-title = Eingabegeräte-Codes
@@ -151,8 +161,8 @@ extra-lang-list = Unterstützte { $count ->
    *[other] Sprachen
 }: { $list }.
 
-# Search page
-search-title = Verzeichnis durchsuchen - VAIL
+# Browse page
+search-title = Im Verzeichnis stöbern - VAIL
 search-empty-title = Keine passenden Einträge gefunden
 search-empty-body = Nicht gefunden, wonach du suchst?
 search-empty-cta = Selbst hinzufügen

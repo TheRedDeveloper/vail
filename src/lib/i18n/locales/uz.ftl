@@ -5,8 +5,8 @@ skip-to-main = Asosiy mazmunga o'tish
 nav-primary = Asosiy navigatsiya
 nav-create = Yaratish
 nav-create-aria = VAIL tegini yaratish
-nav-search = Qidirish
-nav-search-aria = Reyestrdan qidirish
+nav-search = Ko'rib chiqish
+nav-search-aria = Reyestrni ko'rib chiqish
 nav-search-placeholder = Nomi yoki VAIL tegi bo'yicha qidirish (masalan, Celeste, L0, I!*)
 nav-a11y-aria = Ko'rinish va o'qish parametrlari
 nav-lang-aria = Til: { $name }
@@ -34,7 +34,11 @@ lang-empty = Mos keladigan tillar yo'q
 site-description = VAIL — o'yinlar, dasturlar va interaktiv narsalar uchun qisqa, o'qishga oson qulaylik tegi.
 home-lead = O'yinlar, dasturlar va interaktiv narsalar uchun qisqa qulaylik tegi. VAIL tegi biror narsa ko'rishing, eshitishing, jismoniy kiritishing va tilingdan nima talab qilishini ko'rsatadi.
 home-example = Misol:
+# Assembled inline next to the example tag as: ({home-example-hint} {home-browse-tags} / {home-create-own})
+home-example-hint = ma'nosini bilish uchun bosing yoki
 home-example-aria = Namuna VAIL tegini ko'rish: { $tag }
+home-browse-tags = teglarni ko'rib chiqing
+home-create-own = o'zingiznikini yarating
 
 home-demands = Talablar
 pillar-vision = Ko'rish
@@ -48,16 +52,22 @@ pillar-language-desc = Til qanchalik murakkab va qaysi tillar kiritilgan.
 
 home-scale = Shkala
 tier-0-label = Kerak emas
+tier-0-symbol-sr = Belgi 0:
 tier-0-desc = To'liq tajriba uchun shart emas; usiz hech narsa yo'qotilmaydi (masalan, `A0` ovozsiz yoki to'liq subtitrlar bilan, `L0` so'zlarsiz).
 tier-1-label = Ixtiyoriy
+tier-1-symbol-sr = Belgi 1:
 tier-1-desc = Ma'no, muhit yoki his qo'shadi, lekin usiz ham to'liq ishlaydi (masalan, `A1` dagi musiqa, `V1` dagi tasvirlar).
 tier-low-label = Past
+tier-low-symbol-sr = Belgi - (chiziqcha):
 tier-low-desc = Juda yengil talab: katta interfeys, sokin sur'at yoki qisqa, oddiy yozuvlar.
 tier-std-label = Standart
+tier-std-symbol-sr = Bo'sh (belgisiz):
 tier-std-desc = Dasturlar yoki o'yinlar uchun odatiy kundalik talablar.
 tier-heavy-label = Yuqori
+tier-heavy-symbol-sr = Belgi ! (undov belgisi):
 tier-heavy-desc = Yuqori talab: qat'iy taymerlar, majburiy ovozli signallar, juda kichik interfeys yoki qiyin til.
 tier-assisted-label = Yordamli
+tier-assisted-symbol-sr = Belgi * (yulduzcha):
 tier-assisted-desc = O'rnatilgan qulaylik parametrlari mavjud bo'lganda istalgan darajaga qo'sh.
 
 home-devices-title = Kiritish qurilmalari kodlari
@@ -165,8 +175,8 @@ extra-lang-list = { $count ->
    *[other] Qo'llab-quvvatlanadigan tillar
 }: { $list }.
 
-# Search page
-search-title = Reyestrdan qidirish - VAIL
+# Browse page
+search-title = Reyestrni ko'rib chiqish - VAIL
 search-empty-title = Mos keladigan yozuvlar topilmadi
 search-empty-body = Kerakli narsani topa olmayapsanmi?
 search-empty-cta = O'zing qo'sh

@@ -1,0 +1,1 @@
+import{t as e}from"./taIwpYGu.js";function t(){return[{},...e.map(e=>({lang:e}))]}export{t};

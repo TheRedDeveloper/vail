@@ -1,1 +1,0 @@
-import{t as e}from"./CsNAFKfw.js";function t(){return[{},...e.map(e=>({lang:e}))]}export{t};

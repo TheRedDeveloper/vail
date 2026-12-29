@@ -122,7 +122,7 @@
         </div>
       </div>
       <div class="card tier-item">
-        <span class="tier-badge tier-std" aria-hidden="true">∅</span>
+        <span class="tier-badge tier-std" aria-hidden="true"></span>
         <div>
           <strong><span class="sr-only">{i18n.t('tier-std-symbol-sr')} </span>{i18n.t('tier-std-label')}</strong>
           <p class="muted"><RichText text={i18n.t('tier-std-desc')} /></p>

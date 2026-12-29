@@ -604,7 +604,7 @@
             aria-checked={vTier === tier}
             onclick={() => (vTier = tier)}
           >
-            <span class="tier-badge {TIER_CLASS[tier]}" aria-hidden="true">{tier === '' ? '∅' : tier}</span>
+            <span class="tier-badge {TIER_CLASS[tier]}" aria-hidden="true">{tier}</span>
             <div>
               <strong>{getTierLabel(tier)}</strong>
               <p class="muted">{tierDescription('V', tier)}</p>
@@ -658,7 +658,7 @@
             aria-checked={aTier === tier}
             onclick={() => (aTier = tier)}
           >
-            <span class="tier-badge {TIER_CLASS[tier]}" aria-hidden="true">{tier === '' ? '∅' : tier}</span>
+            <span class="tier-badge {TIER_CLASS[tier]}" aria-hidden="true">{tier}</span>
             <div>
               <strong>{getTierLabel(tier)}</strong>
               <p class="muted">{tierDescription('A', tier)}</p>
@@ -713,7 +713,7 @@
             aria-checked={iTier === tier}
             onclick={() => (iTier = tier)}
           >
-            <span class="tier-badge {TIER_CLASS[tier]}" aria-hidden="true">{tier === '' ? '∅' : tier}</span>
+            <span class="tier-badge {TIER_CLASS[tier]}" aria-hidden="true">{tier}</span>
             <div>
               <strong>{getTierLabel(tier)}</strong>
               <p class="muted">{tierDescription('I', tier)}</p>
@@ -812,7 +812,7 @@
             aria-checked={lTier === tier}
             onclick={() => selectLTier(tier)}
           >
-            <span class="tier-badge {TIER_CLASS[tier]}" aria-hidden="true">{tier === '' ? '∅' : tier}</span>
+            <span class="tier-badge {TIER_CLASS[tier]}" aria-hidden="true">{tier}</span>
             <div>
               <strong>{getTierLabel(tier)}</strong>
               <p class="muted">{tierDescription('L', tier)}</p>

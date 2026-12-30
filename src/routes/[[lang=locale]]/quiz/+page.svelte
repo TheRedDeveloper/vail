@@ -33,7 +33,6 @@
     | 'l-codes'
     | 'result';
 
-  const STORAGE_KEY = 'vail-quiz-state-v1';
   const ALL_TIERS: Tier[] = ['0', '1', '-', '', '!'];
   const INPUT_TIERS: Tier[] = ['-', '', '!'];
   const DEVICE_CODES = Object.keys(INPUT_DEVICES);
@@ -273,105 +272,272 @@
     const aria = i18n.t('tag-aria', { tag: generatedTag }).replace(/"/g, '&quot;');
     return `<a href="${explainerUrl}" aria-label="${aria}" style="display:inline-block;font-family:ui-monospace,monospace;font-weight:600;letter-spacing:0.02em;color:${activePalette.colon};background:${activePalette.bg};border:1px solid ${activePalette.border};border-radius:4px;padding:0.15em 0.45em;text-decoration:none;white-space:nowrap">${spans}</a>`;
   });
+  const itchTokens = $derived.by(() => {
+    const tokens: Array<{ text: string; color: string }> = [];
+    htmlParts.forEach((p, idx) => {
+      if (idx > 0) tokens.push({ text: ':', color: activePalette.colon });
+      tokens.push({ text: p.part, color: p.color });
+    });
+    return tokens;
+  });
+  const itchHtmlSnippet = $derived.by(() => {
+    const spans = itchTokens
+      .map((t) => `<span style="color:${t.color}"><code>${t.text}</code></span>`)
+      .join('');
+    return `<a href="${explainerUrl}" target="_blank" rel="noopener" style="color:${activePalette.bg};background:${activePalette.bg};border:1px solid ${activePalette.border}">&nbsp;${spans}&nbsp;</a>`;
+  });
 
   function isTier(value: unknown, allowed: readonly Tier[]): value is Tier {
     return typeof value === 'string' && allowed.includes(value as Tier);
   }
 
-  function isBoolOrNull(value: unknown): value is boolean | null {
-    return typeof value === 'boolean' || value === null;
+  function encodeAssisted(value: boolean | null): string {
+    return value === true ? '*' : value === null ? '?' : '';
+  }
+
+  function inferStepIndex(): number {
+    if (!categoryChoice) return 0;
+    if (vTier === null) return 1;
+    if (vAssisted === null) return 2;
+    if (aTier === null) return 3;
+    if (aAssisted === null) return 4;
+    if (iTier === null) return 5;
+    if (iAssisted === null) return 6;
+    if (!inputMethods.some((m) => m.length > 0)) return 7;
+    if (lTier === null) return 8;
+    if (lTier === '0') return steps.length - 1;
+    if (lAssisted === null) return 9;
+    const count = parsedLangCount;
+    if (count === null || count < 1) return 10;
+    if (count <= 3 && selectedLangs.length < count) return 11;
+    return steps.length - 1;
+  }
+
+  function buildHash(): string {
+    if (!categoryChoice && vTier === null && aTier === null && iTier === null && lTier === null) {
+      return stepIndex > 0 ? `#@${stepIndex}` : '';
+    }
+
+    const slots: string[] = [];
+    if (vTier !== null) slots.push(`V${vTier}${encodeAssisted(vAssisted)}`);
+    else slots.push('_');
+
+    if (aTier !== null) slots.push(`A${aTier}${encodeAssisted(aAssisted)}`);
+    else slots.push('_');
+
+    if (iTier !== null) {
+      const devices = inputMethods
+        .map((m) => m.join(''))
+        .filter(Boolean)
+        .join('/');
+      slots.push(`I${iTier}${encodeAssisted(iAssisted)}${devices}`);
+    } else {
+      slots.push('_');
+    }
+
+    if (lTier !== null) {
+      let suffix = '';
+      if (lTier !== '0') {
+        const count = parsedLangCount;
+        if (count !== null && count > 3) {
+          suffix = `(${count})`;
+        } else if (selectedLangs.length > 0) {
+          suffix = selectedLangs.join('/');
+        } else if (count !== null && count > 1) {
+          suffix = `(${count})`;
+        }
+      }
+      const assist = lTier === '0' ? '' : encodeAssisted(lAssisted);
+      slots.push(`L${lTier}${assist}${suffix}`);
+    } else {
+      slots.push('_');
+    }
+
+    while (slots.length > 0 && slots[slots.length - 1] === '_') {
+      slots.pop();
+    }
+
+    const cat = categoryChoice ?? '_';
+    const body = slots.length > 0 ? `${cat}/${slots.join(':')}` : cat;
+    const inferred = inferStepIndex();
+    return `#${body}${stepIndex !== inferred ? `@${stepIndex}` : ''}`;
+  }
+
+  let applyingHash = false;
+
+  function parseTierAndAssist(
+    raw: string,
+    allowed: readonly Tier[]
+  ): { tier: Tier; assisted: boolean | null; rest: string } | null {
+    let rest = raw;
+    let tier: Tier = '';
+    if (rest.length > 0 && ['0', '1', '-', '!'].includes(rest[0])) {
+      tier = rest[0] as Tier;
+      rest = rest.slice(1);
+    }
+    if (!isTier(tier, allowed)) return null;
+    let assisted: boolean | null = false;
+    if (rest.startsWith('*')) {
+      assisted = true;
+      rest = rest.slice(1);
+    } else if (rest.startsWith('?')) {
+      assisted = null;
+      rest = rest.slice(1);
+    }
+    return { tier, assisted, rest };
+  }
+
+  function applyHashFromLocation() {
+    if (typeof window === 'undefined') return;
+    applyingHash = true;
+
+    const raw = window.location.hash.startsWith('#')
+      ? window.location.hash.slice(1)
+      : window.location.hash;
+    let decoded = raw;
+    try {
+      decoded = decodeURIComponent(raw);
+    } catch {
+      // keep raw
+    }
+
+    let explicitStep: number | null = null;
+    let body = decoded.trim();
+    const atIdx = body.lastIndexOf('@');
+    if (atIdx !== -1) {
+      const parsed = Number(body.slice(atIdx + 1));
+      if (Number.isInteger(parsed) && parsed >= 0) explicitStep = parsed;
+      body = body.slice(0, atIdx);
+    }
+
+    // Reset state before applying hash
+    categoryChoice = null;
+    vTier = null;
+    vAssisted = null;
+    aTier = null;
+    aAssisted = null;
+    iTier = null;
+    iAssisted = null;
+    inputMethods = [[]];
+    lTier = null;
+    lAssisted = null;
+    langCountInput = '1';
+    selectedLangs = [];
+
+    if (body) {
+      const slashIdx = body.indexOf('/');
+      const catPart = (slashIdx === -1 ? body : body.slice(0, slashIdx)).toLowerCase();
+      if (
+        catPart === 'g' ||
+        catPart === 's' ||
+        catPart === 'w' ||
+        catPart === 'v' ||
+        catPart === 'e' ||
+        catPart === 't'
+      ) {
+        categoryChoice = catPart;
+      }
+
+      if (slashIdx !== -1) {
+        const slots = body.slice(slashIdx + 1).split(':');
+        const vRaw = slots[0];
+        if (vRaw && vRaw !== '_' && vRaw[0].toUpperCase() === 'V') {
+          const parsed = parseTierAndAssist(vRaw.slice(1), ALL_TIERS);
+          if (parsed) {
+            vTier = parsed.tier;
+            vAssisted = parsed.assisted;
+          }
+        }
+
+        const aRaw = slots[1];
+        if (aRaw && aRaw !== '_' && aRaw[0].toUpperCase() === 'A') {
+          const parsed = parseTierAndAssist(aRaw.slice(1), ALL_TIERS);
+          if (parsed) {
+            aTier = parsed.tier;
+            aAssisted = parsed.assisted;
+          }
+        }
+
+        const iRaw = slots[2];
+        if (iRaw && iRaw !== '_' && iRaw[0].toUpperCase() === 'I') {
+          const parsed = parseTierAndAssist(iRaw.slice(1), INPUT_TIERS);
+          if (parsed) {
+            iTier = parsed.tier;
+            iAssisted = parsed.assisted;
+            if (parsed.rest) {
+              const groups = parsed.rest
+                .split('/')
+                .map((g) => [...g].filter((ch) => ch in INPUT_DEVICES))
+                .filter((g) => g.length > 0);
+              inputMethods = groups.length > 0 ? groups : [[]];
+            }
+          }
+        }
+
+        const lRaw = slots[3];
+        if (lRaw && lRaw !== '_' && lRaw[0].toUpperCase() === 'L') {
+          const parsed = parseTierAndAssist(lRaw.slice(1), ALL_TIERS);
+          if (parsed) {
+            lTier = parsed.tier;
+            lAssisted = parsed.tier === '0' ? false : parsed.assisted;
+            if (parsed.rest) {
+              const countMatch = parsed.rest.match(/^\((\d+)\)$/);
+              if (countMatch) {
+                langCountInput = countMatch[1];
+              } else {
+                const codes = [
+                  ...new Set(parsed.rest.toLowerCase().split('/').filter((c) => languageByCode.has(c)))
+                ];
+                if (codes.length > 0) {
+                  selectedLangs = codes;
+                  langCountInput = String(codes.length);
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    const inferred = inferStepIndex();
+    stepIndex = explicitStep !== null ? explicitStep : inferred;
+    applyingHash = false;
+  }
+
+  function writeHash(mode: 'replace' | 'push' = 'replace') {
+    if (typeof window === 'undefined' || applyingHash) return;
+    const nextHash = buildHash();
+    if (window.location.hash === nextHash) return;
+    const nextUrl = `${window.location.pathname}${window.location.search}${nextHash}`;
+    if (mode === 'push') {
+      window.history.pushState(window.history.state, '', nextUrl);
+    } else {
+      window.history.replaceState(window.history.state, '', nextUrl);
+    }
   }
 
   onMount(() => {
     origin = window.location.origin;
-
-    try {
-      const raw = localStorage.getItem(STORAGE_KEY);
-      if (raw) {
-        const saved = JSON.parse(raw) as Record<string, unknown>;
-        if (
-          saved.categoryChoice === 'g' ||
-          saved.categoryChoice === 's' ||
-          saved.categoryChoice === 'w' ||
-          saved.categoryChoice === 'v' ||
-          saved.categoryChoice === 'e' ||
-          saved.categoryChoice === 't' ||
-          saved.categoryChoice === null
-        ) {
-          categoryChoice = saved.categoryChoice;
-        }
-
-        if (isTier(saved.vTier, ALL_TIERS)) vTier = saved.vTier;
-        if (isBoolOrNull(saved.vAssisted)) vAssisted = saved.vAssisted;
-
-        if (isTier(saved.aTier, ALL_TIERS)) aTier = saved.aTier;
-        if (isBoolOrNull(saved.aAssisted)) aAssisted = saved.aAssisted;
-
-        if (isTier(saved.iTier, INPUT_TIERS)) iTier = saved.iTier;
-        if (isBoolOrNull(saved.iAssisted)) iAssisted = saved.iAssisted;
-        if (
-          Array.isArray(saved.inputMethods) &&
-          saved.inputMethods.length > 0 &&
-          saved.inputMethods.every(
-            (m) => Array.isArray(m) && m.every((c) => typeof c === 'string' && c in INPUT_DEVICES)
-          )
-        ) {
-          inputMethods = saved.inputMethods;
-        }
-
-        if (isTier(saved.lTier, ALL_TIERS)) lTier = saved.lTier;
-        if (isBoolOrNull(saved.lAssisted)) lAssisted = saved.lAssisted;
-        if (typeof saved.langCountInput === 'string' || typeof saved.langCountInput === 'number') {
-          langCountInput = String(saved.langCountInput);
-        }
-        if (
-          Array.isArray(saved.selectedLangs) &&
-          saved.selectedLangs.every((v) => typeof v === 'string' && languageByCode.has(v))
-        ) {
-          selectedLangs = [...new Set(saved.selectedLangs)];
-        }
-
-        if (typeof saved.stepIndex === 'number' && Number.isInteger(saved.stepIndex)) {
-          stepIndex = Math.max(0, saved.stepIndex);
-        }
-      }
-    } catch {
-      // ignore corrupted storage
-    }
-
+    applyHashFromLocation();
     hydrated = true;
   });
 
   $effect(() => {
-    if (!hydrated) return;
-    if (currentStep === 'result') {
-      try {
-        localStorage.removeItem(STORAGE_KEY);
-      } catch {
-        // ignore
-      }
-      return;
-    }
-    const payload = {
-      stepIndex,
-      categoryChoice,
-      vTier,
-      vAssisted,
-      aTier,
-      aAssisted,
-      iTier,
-      iAssisted,
-      inputMethods,
-      lTier,
-      lAssisted,
-      langCountInput: String(langCountInput ?? ''),
-      selectedLangs
-    };
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
-    } catch {
-      // ignore storage quota / private mode errors
-    }
+    if (!hydrated || applyingHash) return;
+    void stepIndex;
+    void categoryChoice;
+    void vTier;
+    void vAssisted;
+    void aTier;
+    void aAssisted;
+    void iTier;
+    void iAssisted;
+    void inputMethods;
+    void lTier;
+    void lAssisted;
+    void langCountInput;
+    void selectedLangs;
+    writeHash('replace');
   });
 
   async function focusStepHeading() {
@@ -383,6 +549,7 @@
     if (!canContinue) return;
     if (stepIndex < steps.length - 1) {
       stepIndex += 1;
+      writeHash('push');
       await focusStepHeading();
     }
   }
@@ -390,6 +557,7 @@
   async function prevStep() {
     if (stepIndex > 0) {
       stepIndex -= 1;
+      writeHash('push');
       await focusStepHeading();
     }
   }
@@ -410,11 +578,7 @@
     langSearch = '';
     selectedLangs = [];
     copiedKey = null;
-    try {
-      localStorage.removeItem(STORAGE_KEY);
-    } catch {
-      // ignore
-    }
+    writeHash('push');
     await focusStepHeading();
   }
 
@@ -483,6 +647,8 @@
     ).demandText;
   }
 </script>
+
+<svelte:window onpopstate={applyHashFromLocation} onhashchange={applyHashFromLocation} />
 
 <svelte:head>
   <title>{i18n.t('quiz-title')}</title>
@@ -986,6 +1152,45 @@
             >
               {#each htmlParts as p, idx}{#if idx > 0}:{/if}<span style={`color:${p.color}`}>{p.part}</span>{/each}
             </a>
+          </div>
+        </div>
+
+        <div class="snippet-block">
+          <div class="snippet-header">
+            <div class="snippet-header-left">
+              <strong>itch.io</strong>
+              <div class="snippet-themes" role="radiogroup" aria-label={i18n.t('a11y-theme-label')}>
+                {#each SNIPPET_THEME_OPTIONS as opt}
+                  {@const active = snippetTheme === opt.value}
+                  <button
+                    type="button"
+                    class="btn btn-sm snippet-theme-btn"
+                    class:active
+                    role="radio"
+                    aria-checked={active}
+                    onclick={() => (snippetThemeOverride = opt.value)}
+                  >
+                    {i18n.t(opt.labelKey)}
+                  </button>
+                {/each}
+              </div>
+            </div>
+            <button
+              type="button"
+              class="btn btn-sm"
+              onclick={() => copyText('itch', itchHtmlSnippet)}
+            >
+              {copiedKey === 'itch' ? i18n.t('quiz-copied') : i18n.t('quiz-copy')}
+            </button>
+          </div>
+          <pre class="snippet-code"><code>{itchHtmlSnippet}</code></pre>
+          <div class="snippet-preview">
+            <a
+              href={explainerUrl}
+              target="_blank"
+              rel="noopener"
+              style={`color:${activePalette.bg};background:${activePalette.bg};border:1px solid ${activePalette.border}`}
+            >&nbsp;{#each itchTokens as t}<span style={`color:${t.color}`}><code>{t.text}</code></span>{/each}&nbsp;</a>
           </div>
         </div>
 

@@ -2561,6 +2561,10 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://vail.cc.cd/any/optional-audio/</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://vail.cc.cd/any/assisted-audio/</loc>
     <priority>0.6</priority>
   </url>
@@ -2589,10 +2593,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/any/optional-audio/</loc>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://vail.cc.cd/any/heavy-input/</loc>
     <priority>0.6</priority>
   </url>
@@ -2613,6 +2613,10 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://vail.cc.cd/any/low-audio/</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://vail.cc.cd/any/keyboard/</loc>
     <priority>0.6</priority>
   </url>
@@ -2630,10 +2634,6 @@
   </url>
   <url>
     <loc>https://vail.cc.cd/any/voice/</loc>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://vail.cc.cd/any/low-audio/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -2673,6 +2673,10 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://vail.cc.cd/g/optional-audio/</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://vail.cc.cd/g/assisted-audio/</loc>
     <priority>0.6</priority>
   </url>
@@ -2690,10 +2694,6 @@
   </url>
   <url>
     <loc>https://vail.cc.cd/g/assisted-vision/</loc>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://vail.cc.cd/g/optional-audio/</loc>
     <priority>0.6</priority>
   </url>
   <url>
@@ -2721,11 +2721,11 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/g/keyboard/</loc>
+    <loc>https://vail.cc.cd/g/low-audio/</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://vail.cc.cd/g/low-audio/</loc>
+    <loc>https://vail.cc.cd/g/keyboard/</loc>
     <priority>0.6</priority>
   </url>
   <url>
